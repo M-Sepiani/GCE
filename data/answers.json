@@ -8815,13 +8815,15 @@
     ],
     "reasoning_en": "Independent determination agrees with the official key. The current final Constitution sets the presidential minimum age at 40.",
     "option_explanations": {
-      "?": "Being an adult is insufficient; the minimum is 40."
+      "ა": "The Constitution sets a minimum age of 40, so the age is not unrestricted.",
+      "ბ": "A candidate must be at least 40; 35 is below that minimum.",
+      "დ": "Being an adult is not enough; the Constitution requires age 40."
     },
     "checks": [
       "official_key",
       "independent"
     ],
-    "independent_answer": "?"
+    "independent_answer": "გ"
   },
   {
     "id": "LAW-002",

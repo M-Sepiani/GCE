@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "exam-history-pdf",
+      "title": "Georgian History citizenship exam question bank",
+      "type": "owner-designated official exam bank PDF",
+      "authority": "Project owner designated this exam file as the source of official question and answer markings.",
+      "local_path": "questions/pdf files/Georgian_History.pdf",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "exam-history-markdown",
+      "title": "Georgian History Markdown conversion",
+      "type": "conversion of official exam bank PDF",
+      "authority": "Parsing aid; PDF remains authoritative.",
+      "local_path": "questions/markdown files/Georgian_History.md",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "exam-language-pdf",
+      "title": "Georgian Language citizenship exam question bank",
+      "type": "owner-designated official exam bank PDF",
+      "authority": "Project owner designated this exam file as the source of official question and answer markings.",
+      "local_path": "questions/pdf files/Georgian_Language.pdf",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "exam-language-markdown",
+      "title": "Georgian Language Markdown conversion",
+      "type": "conversion of official exam bank PDF",
+      "authority": "Parsing aid; PDF remains authoritative.",
+      "local_path": "questions/markdown files/Georgian_Language.md",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "exam-law-pdf",
+      "title": "Georgian Law citizenship exam question bank",
+      "type": "owner-designated official exam bank PDF",
+      "authority": "Project owner designated this exam file as the source of official question and answer markings.",
+      "local_path": "questions/pdf files/Georgian_Law.pdf",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "exam-law-markdown",
+      "title": "Georgian Law Markdown conversion",
+      "type": "conversion of official exam bank PDF",
+      "authority": "Parsing aid; PDF remains authoritative.",
+      "local_path": "questions/markdown files/Georgian_Law.md",
+      "url": null,
+      "retrieval_date": "2026-12-04",
+      "hash_manifest": "docs/bank_manifest.md"
+    },
+    {
+      "id": "georgia-constitution-30346",
+      "title": "Constitution of Georgia, consolidated version (final)",
+      "type": "official legislation",
+      "authority": "Legislative Herald of Georgia (Matsne)",
+      "local_path": null,
+      "url": "https://matsne.gov.ge/en/document/view/30346",
+      "retrieval_date": "2026-12-04",
+      "locator": "Article 50(2)"
+    }
+  ]
+}

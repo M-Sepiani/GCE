@@ -17,9 +17,13 @@ def fail(msg: str) -> None:
 def main() -> int:
     errors = []
     qpath, kpath = ROOT/"data/questions.json", ROOT/"data/official_key.json"
+    apath, epath, spath = ROOT/"data/answers.json", ROOT/"data/explanations.json", ROOT/"data/source_registry.json"
     try:
         questions = json.loads(qpath.read_text(encoding="utf-8"))
         keys = json.loads(kpath.read_text(encoding="utf-8"))
+        answers = json.loads(apath.read_text(encoding="utf-8"))
+        explanations = json.loads(epath.read_text(encoding="utf-8"))
+        registry = json.loads(spath.read_text(encoding="utf-8"))
     except Exception as exc:
         print(f"ERROR: invalid JSON: {exc}"); return 1
     counts = Counter(q.get("section") for q in questions)
@@ -48,6 +52,47 @@ def main() -> int:
     qmap = {q["id"]: q for q in questions}
     if set(keys) != set(qmap):
         errors.append("official key IDs do not exactly cover the full bank")
+    answer_map = {a.get("id"): a for a in answers}
+    if len(answer_map) != len(answers) or set(answer_map) != set(qmap):
+        errors.append("answer records must uniquely cover the full bank")
+    source_ids = {source.get("id") for source in registry.get("sources", [])}
+    if len(source_ids) != len(registry.get("sources", [])):
+        errors.append("source registry IDs are not unique")
+    detail_items = explanations.get("items", {})
+    if set(detail_items) - set(qmap):
+        errors.append("explanations reference unknown questions")
+    for qid, q in qmap.items():
+        answer = answer_map.get(qid)
+        if not answer:
+            continue
+        key_value = keys.get(qid)
+        official = key_value.get("answer") if isinstance(key_value, dict) else key_value
+        if answer.get("correct") != official:
+            errors.append(f"{qid}: answer record changed the official key")
+        if answer.get("answer_origin") != "official_key":
+            errors.append(f"{qid}: answer origin must remain official_key")
+        if answer.get("status") not in ("verified", "needs_review", "conflict"):
+            errors.append(f"{qid}: invalid answer status")
+        if answer.get("confidence") not in ("high", "medium", "low", "none"):
+            errors.append(f"{qid}: invalid answer confidence")
+        independent = answer.get("independent_answer")
+        if independent is not None and independent not in q.get("options_ka", {}):
+            errors.append(f"{qid}: independent answer is not an option label")
+        if answer.get("status") == "verified" and (independent != official or "independent" not in answer.get("checks", [])):
+            errors.append(f"{qid}: verified status lacks an agreeing independent check")
+        if not answer.get("evidence"):
+            errors.append(f"{qid}: missing answer evidence")
+        option_notes = answer.get("option_explanations", {})
+        if set(option_notes) - (set(q.get("options_ka", {})) - {official}):
+            errors.append(f"{qid}: explanation key is invalid or explains the correct option as wrong")
+        for label, note in option_notes.items():
+            if not isinstance(note, str) or not note.strip():
+                errors.append(f"{qid}: empty explanation for option {label}")
+        detail = detail_items.get(qid)
+        if (detail or {}).get("options", {}) != option_notes:
+            errors.append(f"{qid}: explanations.json differs from answers.json")
+        if detail and detail.get("source_registry_id") not in source_ids:
+            errors.append(f"{qid}: explanation references unknown source registry ID")
     docs = {}
     for section in ("history", "language", "law"):
         pdfname = f"Georgian_{section.title()}.pdf"
@@ -95,7 +140,7 @@ def main() -> int:
     if errors:
         for error in errors: fail(error)
         print(f"FAILED: {len(errors)} issue(s)"); return 1
-    print("PASSED: schema, counts, uniqueness, options, key references, provenance, PDF key markers")
+    print("PASSED: schema, counts, uniqueness, options, official and independent answers, explanations, source registry, provenance, PDF key markers")
     return 0
 
 if __name__ == "__main__": sys.exit(main())

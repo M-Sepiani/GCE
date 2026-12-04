@@ -23,7 +23,7 @@ The supplied bank and SDA rules take precedence. This project is an unofficial s
 
 The app includes the dashboard, question bank, short bank-only section drills, measured answer-position summaries, a mistake notebook, progress backup/import, untimed practice, and the timed Real Exam simulator. Question-bank, notebook, and final-review lists show at most 10 questions per page. Practice and the live exam show one question at a time.
 
-The current Course screen is a question-bank drill, not a complete language/history/law curriculum. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Detailed per-option explanations, topic quizzes, spaced repetition, optional practice timers, option shuffling, and the full A2 lessons remain unfinished; no unsourced teaching claims are filled in to simulate that content.
+The current Course screen is a question-bank drill, not a complete language/history/law curriculum. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Only the LAW-001 option explanations are currently sourced and included; the remaining explanations, topic quizzes, spaced repetition, optional practice timers, option shuffling, and full A2 lessons remain unfinished. No unsourced teaching claims are filled in to simulate that content.
 
 ## Exam rules
 
@@ -34,6 +34,8 @@ The real exam mode samples 10 questions from each section, in language, history,
 - `data/questions.json`: parsed question text and options.
 - `data/official_key.json`: marked answers and PDF provenance.
 - `data/answers.json`: answer origin, status, confidence, and review notes.
+- `data/explanations.json`: sourced option explanations that have been authored and checked; currently only verified explanations are included.
+- `data/source_registry.json`: the exam bank and authoritative sources used by answer records and explanations.
 - `docs/`: source manifest, answer format, and validation/verification reports.
 - `analysis/findings.md`: reproducible counts from `scripts/analyze_bank.py`; literal substring and surface-form counts are not semantic or grammatical classifications.
 

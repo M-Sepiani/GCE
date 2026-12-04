@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "items": {
+    "LAW-001": {
+      "source_registry_id": "georgia-constitution-30346",
+      "retrieved": "2026-12-04",
+      "locator": "Article 50(2)",
+      "options": {
+        "ა": "The Constitution sets a minimum age of 40, so the age is not unrestricted.",
+        "ბ": "A candidate must be at least 40; 35 is below that minimum.",
+        "დ": "Being an adult is not enough; the Constitution requires age 40."
+      }
+    }
+  }
+}
