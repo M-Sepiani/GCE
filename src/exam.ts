@@ -7,3 +7,5 @@ export function seededSample<T>(items:T[],n:number,seed:number):T[]{if(n>items.l
 export function pageSlice<T>(items:T[],page:number,pageSize=10):T[]{if(!Number.isInteger(page)||page<1||!Number.isInteger(pageSize)||pageSize<1)throw new Error('Invalid pagination values');return items.slice((page-1)*pageSize,page*pageSize)}
 export type Grade={correct:number;wrong:number;ungraded:number;min:number;max:number;result:'pass'|'fail'|'pending'};
 export function grade(items:Item[],responses:Record<string,string>,passMark=7):Grade{let correct=0,wrong=0,ungraded=0;for(const q of items){if(q.answer.correct===null){ungraded++;continue}if(responses[q.id]===q.answer.correct)correct++;else wrong++}const min=correct,max=correct+ungraded;return{correct,wrong,ungraded,min,max,result:min>=passMark?'pass':max<passMark?'fail':'pending'}}
+export type ExamResult='pass'|'fail'|'pending';
+export function aggregateResult(results:ExamResult[]):ExamResult{if(results.length===0)return'pending';if(results.every(result=>result==='pass'))return'pass';if(results.some(result=>result==='fail'))return'fail';return'pending'}
