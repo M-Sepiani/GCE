@@ -1,5 +1,7 @@
 import {describe,expect,it} from 'vitest';
-import {aggregateResult,grade,pageSlice,seededSample,type Item} from './exam';
+import {aggregateResult,composeExam,grade,pageSlice,seededSample,type Item} from './exam';
+import {EXAM_CONFIG} from './timing';
+import {isReviewDue,scheduleLeitner} from './scheduler';
 const item=(id:string,correct:string|null):Item=>({id,section:'law',number_in_source:1,question_ka:'q',options_ka:{'ა':'1','ბ':'2','გ':'3','დ':'4'},source_pdf:'bank.pdf',source_markdown:'bank.md',source_page:1,extraction_status:'clean',answer:{id,correct,answer_origin:'official_key',status:'verified',confidence:'high'}});
 describe('exam core',()=>{
  it('samples exactly n distinct records reproducibly',()=>{const bank=Array.from({length:50},(_,i)=>item(String(i),'ა'));expect(seededSample(bank,10,42)).toEqual(seededSample(bank,10,42));expect(new Set(seededSample(bank,10,42).map(x=>x.id)).size).toBe(10)});
@@ -9,4 +11,8 @@ describe('exam core',()=>{
  it('limits each question page to ten items and does not repeat across pages',()=>{const xs=Array.from({length:30},(_,i)=>i);expect(pageSlice(xs,1)).toHaveLength(10);expect(pageSlice(xs,2)).toEqual(xs.slice(10,20));expect(pageSlice(xs,3)).toEqual(xs.slice(20,30));expect(new Set([...pageSlice(xs,1),...pageSlice(xs,2),...pageSlice(xs,3)]).size).toBe(30)});
  it('returns a short final page and rejects invalid page numbers',()=>{expect(pageSlice([1,2,3],1)).toEqual([1,2,3]);expect(()=>pageSlice([1],0)).toThrow()});
  it('requires all three sections to pass for an overall pass',()=>{expect(aggregateResult(['pass','pass','pass'])).toBe('pass');expect(aggregateResult(['pass','fail','pass'])).toBe('fail');expect(aggregateResult(['pass','pending','pass'])).toBe('pending');expect(aggregateResult([])).toBe('pending')});
+ it('composes exactly ten distinct questions per section reproducibly',()=>{const order=['language','history','law'] as const;const bank=order.flatMap(section=>Array.from({length:12},(_,i)=>({...item(`${section}-${i}`,'ა'),section})));const run=composeExam(bank,order,10,42);expect(run).toHaveLength(30);expect(new Set(run.map(q=>q.id)).size).toBe(30);for(const section of order)expect(run.filter(q=>q.section===section)).toHaveLength(10);expect(run).toEqual(composeExam(bank,order,10,42))});
+ it('uses the owner-confirmed section order and timer limits',()=>{expect(EXAM_CONFIG.sectionOrder).toEqual(['language','history','law']);expect(EXAM_CONFIG.questionsPerSection).toBe(10);expect(EXAM_CONFIG.sectionSeconds).toBe(20*60);expect(EXAM_CONFIG.totalSeconds).toBe(60*60);expect(EXAM_CONFIG.passMark).toBe(7)});
+ it('does not define a default practice timer',()=>{expect(EXAM_CONFIG).not.toHaveProperty('practiceSeconds');expect(EXAM_CONFIG).not.toHaveProperty('practiceTimer')});
+ it('moves remembered cards forward and missed cards back to immediate review',()=>{const day=24*60*60*1000;expect(scheduleLeitner(0,true,100)).toEqual({box:1,dueAt:100+day});expect(scheduleLeitner(4,true,100).box).toBe(5);expect(scheduleLeitner(4,false,100)).toEqual({box:0,dueAt:100});expect(isReviewDue(100,100)).toBe(true);expect(isReviewDue(101,100)).toBe(false);expect(()=>scheduleLeitner(6,true,0)).toThrow()});
 });

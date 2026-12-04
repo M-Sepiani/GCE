@@ -21,9 +21,9 @@ The supplied bank and SDA rules take precedence. This project is an unofficial s
 
 ## Available study tools
 
-The app includes the dashboard, question bank, short bank-only section drills, measured answer-position summaries, a mistake notebook, progress backup/import, untimed practice, and the timed Real Exam simulator. Question-bank, notebook, and final-review lists show at most 10 questions per page. Practice and the live exam show one question at a time.
+The app includes the dashboard, question bank, short bank-only section drills, measured answer-position summaries, a Leitner-scheduled mistake notebook, progress backup/import, untimed practice sets of 10, 20, or all 200 questions, and the timed Real Exam simulator. Practice and exam runs use a seeded sample; the seed is shown on the results screen. Question-bank, notebook, and final-review lists show at most 10 questions per page. Practice and the live exam show one question at a time.
 
-The current Course screen is a question-bank drill, not a complete language/history/law curriculum. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Only the LAW-001 option explanations are currently sourced and included; the remaining explanations, topic quizzes, spaced repetition, optional practice timers, option shuffling, and full A2 lessons remain unfinished. No unsourced teaching claims are filled in to simulate that content.
+The current Course screen is a question-bank drill, not a complete language/history/law curriculum. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Only the LAW-001 option explanations are currently sourced and included; the remaining explanations, topic quizzes, optional practice timers, option shuffling, and full A2 lessons remain unfinished. No unsourced teaching claims are filled in to simulate that content.
 
 ## Exam rules
 
