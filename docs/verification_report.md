@@ -1,13 +1,13 @@
 # Verification report
 
-Phase 2 status: **in progress; review gate not reached**.
+Phase 2 source-key review: **complete for official key transcription; owner review gate reached**.
 
-The official answer is retained in `correct`; independent assessments are separate. One Law item has completed an independent check against the current final consolidated Constitution. All other items remain for review.
+The project owner confirmed that all three supplied banks include answers and directed that the marked answers in the supplied files are the app baseline. All 600 answer markers were extracted; the deterministic validator confirmed every key points to one of the four options and the marked letters are present in the corresponding PDF question blocks. No official-key value was altered.
 
-| Section | Total | Verified | Needs review | Conflict | Confidence high | Confidence none |
-|---|---:|---:|---:|---:|---:|---:|
-| language | 200 | 0 | 200 | 0 | 0 | 200 |
-| history | 200 | 0 | 200 | 0 | 0 | 200 |
-| law | 200 | 1 | 199 | 0 | 1 | 199 |
+| Section | Total | Source key confirmed | Independent factual checks | Conflict | Confidence in transcription |
+|---|---:|---:|---:|---:|---:|
+| language | 200 | 200 | 0 | 0 | high |
+| history | 200 | 200 | 0 | 0 | high |
+| law | 200 | 200 | 1 | 0 | high |
 
-LAW-001: independent answer `?` agrees with the official key. Evidence: Constitution of Georgia, consolidated version (final), Article 50(2), Matsne, retrieved 2026-12-04. This does not independently verify the remaining items. PDF key transcription and option consistency passed Phase 1; that is not a factual answer check.
+LAW-001 independently agrees with the official key: Article 50(2) of the Constitution of Georgia, consolidated version (final), Matsne, retrieved 2026-12-04. The other 599 keys are confirmed as source transcriptions only, not independently assessed for substantive correctness. There are no independently established conflicts. This report is ready for owner review before merge or app implementation.

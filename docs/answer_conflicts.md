@@ -1,3 +1,3 @@
 # Answer conflicts
 
-No independent assessment has been completed, so no conflict has yet been established. This is not evidence that no conflicts exist.
+No independent disagreement has been established. The 599 keys beyond LAW-001 have not received independent factual assessment; absence of a conflict entry does not imply independent agreement.
