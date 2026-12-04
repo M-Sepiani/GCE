@@ -1,0 +1,8 @@
+export type Section = 'language' | 'history' | 'law';
+export type Question = {id:string;section:Section;number_in_source:string|number;question_ka:string;options_ka:Record<string,string>;source_pdf:string;source_markdown:string;source_page:number|null;extraction_status:string};
+export type Answer = {id:string;correct:string|null;answer_origin:'official_key'|'derived';status:'verified'|'needs_review'|'conflict';confidence:string};
+export type Item = Question & {answer:Answer};
+export function seededRandom(seed:number){let t=seed>>>0;return()=>{t+=0x6D2B79F5;let x=t;x=Math.imul(x^x>>>15,x|1);x^=x+Math.imul(x^x>>>7,x|61);return ((x^x>>>14)>>>0)/4294967296}}
+export function seededSample<T>(items:T[],n:number,seed:number):T[]{if(n>items.length)throw new Error('Sample exceeds bank size');const a=[...items],r=seededRandom(seed);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}
+export type Grade={correct:number;wrong:number;ungraded:number;min:number;max:number;result:'pass'|'fail'|'pending'};
+export function grade(items:Item[],responses:Record<string,string>,passMark=7):Grade{let correct=0,wrong=0,ungraded=0;for(const q of items){if(q.answer.correct===null){ungraded++;continue}if(responses[q.id]===q.answer.correct)correct++;else wrong++}const min=correct,max=correct+ungraded;return{correct,wrong,ungraded,min,max,result:min>=passMark?'pass':max<passMark?'fail':'pending'}}
