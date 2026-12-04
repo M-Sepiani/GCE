@@ -1,6 +1,6 @@
 # Georgian Citizenship Study
 
-An unofficial, local-first study aid for the Georgian citizenship exam. The official files in `questions/` remain the question source. History, law, and language answers are taken from the answer markings in those supplied files; the owner confirmed that all three include answers. Answer markings are the app baseline. Independent correctness review is incomplete, and records without an independent check are labeled accordingly.
+An unofficial, local-first study aid for the Georgian citizenship exam. The official files in `questions/` remain the question source. History, law, and language answers are taken from the answer markings in those supplied files; the owner confirmed that all three include answers. The app preserves the answer markings from those files as its answer baseline.
 
 ## Run locally
 
@@ -15,7 +15,7 @@ npm run dev
 
 ## Answer handling
 
-The app preserves the answer letters from the supplied official bank and identifies their source. It does not silently alter a file key. Keys with no independent factual review are labeled **answer under review**. If an answer is undetermined, the question remains visible in every mode, shows “The answer to this question has not been determined yet.”, and is counted as ungraded. Results use pass, fail, or pending based on the 7/10 threshold per section.
+The app preserves the answer letters from the supplied official bank and identifies their source. It does not silently alter a file key. Questions retain the answer marking provided in the source files. If an answer is undetermined, the question remains visible in every mode, shows “The answer to this question has not been determined yet.”, and is counted as ungraded. Results use pass, fail, or pending based on the 7/10 threshold per section.
 
 The supplied bank and SDA rules take precedence. This project is an unofficial study aid, not an official exam service. Georgian source text is kept verbatim in `data/questions.json`; English explanations and transliterations, when added, are learning aids only.
 
@@ -23,7 +23,7 @@ The supplied bank and SDA rules take precedence. This project is an unofficial s
 
 The app includes the dashboard, question bank, short bank-only section drills, measured answer-position summaries, a Leitner-scheduled mistake notebook, progress backup/import, untimed practice sets of 10, 20, or all 200 questions, and the timed Real Exam simulator. Practice and exam runs use a seeded sample; the seed is shown on the results screen. Question-bank, notebook, and final-review lists show at most 10 questions per page. Practice and the live exam show one question at a time.
 
-The Course screen contains two source-backed Georgian-language lessons (alphabet/romanization and common question words), one source-backed History lesson about Dmanisi, and one source-backed LAW-001 fact lesson. Romanization and dictionary glosses are labelled learning aids. Each lesson knowledge check contains at most 10 linked bank questions. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Only the LAW-001 option explanations are currently sourced and included; the remaining explanations, topic quizzes, optional practice timers, option shuffling, and a complete A2 curriculum remain unfinished. No unsourced teaching claims are filled in to simulate that content.
+The Course screen contains two source-backed Georgian-language lessons (alphabet/romanization and common question words), one source-backed History lesson about Dmanisi, and one source-backed LAW-001 fact lesson. Romanization and dictionary glosses are labelled learning aids. Each lesson knowledge check contains at most 10 linked bank questions. The Tips screen shows measured answer positions plus common question-word templates and frequent language words. Position counts are descriptive, not a guessing strategy. Only 3 of 1,800 expected wrong-option explanations currently exist (all for LAW-001); see `docs/explanation_coverage.md`. Topic quizzes, optional practice timers, option shuffling, and a complete A2 curriculum remain unfinished. No unsourced teaching claims are filled in to simulate that content.
 
 ## Exam rules
 
@@ -33,13 +33,13 @@ The real exam mode samples 10 questions from each section, in language, history,
 
 - `data/questions.json`: parsed question text and options.
 - `data/official_key.json`: marked answers and PDF provenance.
-- `data/answers.json`: answer origin, status, confidence, and review notes.
-- `data/explanations.json`: sourced option explanations that have been authored and checked; currently only verified explanations are included.
+- `data/answers.json`: answer letters from the supplied files with PDF provenance and `official_baseline` status.
+- `data/explanations.json`: sourced wrong-option explanations currently available; coverage gaps are listed in `docs/explanation_coverage.md`.
 - `data/source_registry.json`: the exam bank and authoritative sources used by answer records and explanations.
 - `docs/`: source manifest, answer format, and validation/verification reports.
 - `analysis/findings.md`: reproducible counts from `scripts/analyze_bank.py`; literal substring and surface-form counts are not semantic or grammatical classifications.
 
-Resolve review items by consulting the cited PDF and authoritative sources. Preserve the official key and record disagreements as conflicts. Laws and legal explanations must use current consolidated Matsne texts with retrieval dates.
+The supplied answer markings are the baseline and are preserved verbatim. Explanations must be source-backed; missing explanations are left visibly unavailable rather than filled with guesses. Laws and legal explanations use current consolidated Matsne texts with retrieval dates.
 
 ## Hosting
 

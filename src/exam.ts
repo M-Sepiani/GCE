@@ -1,6 +1,6 @@
 export type Section = 'language' | 'history' | 'law';
 export type Question = {id:string;section:Section;number_in_source:string|number;question_ka:string;options_ka:Record<string,string>;source_pdf:string;source_markdown:string;source_page:number|null;extraction_status:string};
-export type Answer = {id:string;correct:string|null;answer_origin:'official_key'|'derived';status:'verified'|'needs_review'|'conflict';confidence:string};
+export type Answer = {id:string;correct:string|null;answer_origin:'official_key';status:'official_baseline'};
 export type Item = Question & {answer:Answer};
 export function seededRandom(seed:number){let t=seed>>>0;return()=>{t+=0x6D2B79F5;let x=t;x=Math.imul(x^x>>>15,x|1);x^=x+Math.imul(x^x>>>7,x|61);return ((x^x>>>14)>>>0)/4294967296}}
 export function seededSample<T>(items:T[],n:number,seed:number):T[]{if(n>items.length)throw new Error('Sample exceeds bank size');const a=[...items],r=seededRandom(seed);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}

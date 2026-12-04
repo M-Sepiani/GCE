@@ -104,15 +104,10 @@ def main() -> int:
             errors.append(f"{qid}: answer record changed the official key")
         if answer.get("answer_origin") != "official_key":
             errors.append(f"{qid}: answer origin must remain official_key")
-        if answer.get("status") not in ("verified", "needs_review", "conflict"):
-            errors.append(f"{qid}: invalid answer status")
-        if answer.get("confidence") not in ("high", "medium", "low", "none"):
-            errors.append(f"{qid}: invalid answer confidence")
-        independent = answer.get("independent_answer")
-        if independent is not None and independent not in q.get("options_ka", {}):
-            errors.append(f"{qid}: independent answer is not an option label")
-        if answer.get("status") == "verified" and (independent != official or "independent" not in answer.get("checks", [])):
-            errors.append(f"{qid}: verified status lacks an agreeing independent check")
+        if answer.get("status") != "official_baseline":
+            errors.append(f"{qid}: status must be official_baseline")
+        if not {"official_key", "pdf_crosscheck"}.issubset(answer.get("checks", [])):
+            errors.append(f"{qid}: missing official-key or PDF cross-check provenance")
         if not answer.get("evidence"):
             errors.append(f"{qid}: missing answer evidence")
         option_notes = answer.get("option_explanations", {})
@@ -173,7 +168,7 @@ def main() -> int:
     if errors:
         for error in errors: fail(error)
         print(f"FAILED: {len(errors)} issue(s)"); return 1
-    print("PASSED: schema, counts, uniqueness, options, official and independent answers, explanations, source registry, provenance, PDF key markers")
+    print("PASSED: schema, counts, uniqueness, options, official-key baseline, explanations, source registry, provenance, PDF key markers")
     return 0
 
 if __name__ == "__main__": sys.exit(main())
