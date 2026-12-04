@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` runs the deterministic bank validator before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests. `npm run analyze:bank` regenerates the descriptive analysis report.
+`npm run validate:data` validates the question bank and answer provenance, then regenerates the wrong-option explanation coverage report. `npm run build` runs those checks before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests. `npm run analyze:bank` regenerates the descriptive analysis report.
 
 ## Answer handling
 
