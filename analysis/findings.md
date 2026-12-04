@@ -25,7 +25,7 @@ The parser compares a complete item as question stem plus ordered options. Exact
 | history | 1 | 2 | 1 | `HIST-135`, `HIST-145` |
 | law | 5 | 19 | 34 | `LAW-058`, `LAW-139`, `LAW-069`, `LAW-072`, `LAW-073`, `LAW-070`, `LAW-079`, `LAW-086` |
 
-Shared stems are not enough to compare the marked answer: the option texts differ. The exact-stem pairs require owner policy for the Phase 1 literal duplicate check; no source text was altered.
+Shared stems are not enough to compare the marked answer: the option texts differ. The project owner confirmed that repeated stems are permitted when option sets differ. The validator rejects duplicate complete questions (stem plus ordered options); no source text was altered.
 
 ## Question wording types
 

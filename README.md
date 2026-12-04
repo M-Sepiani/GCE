@@ -43,4 +43,4 @@ Resolve review items by consulting the cited PDF and authoritative sources. Pres
 
 ## Hosting
 
-The Vite build is static and can be hosted on GitHub Pages or another static host. GitHub Pages deployment is not configured yet. No repository settings have been changed. GitHub Actions runs data validation, unit tests, and the production build on pushes and pull requests.
+The Vite build is static and can be hosted on GitHub Pages or another static host. An optional manual deployment workflow is in `.github/workflows/pages.yml`; it validates and builds the app with the repository path, then deploys only the `dist/` output. To enable it, set the repository Pages publishing source to **GitHub Actions**, then run **Deploy to GitHub Pages** from the Actions tab. GitHub Pages settings and repository visibility have not been changed. See [GitHub's Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). GitHub Actions also runs data validation, unit tests, and the production build on pushes and pull requests.

@@ -93,7 +93,7 @@ def main() -> None:
         n_pairs = sum(len(items) * (len(items) - 1) // 2 for items in repeated)
         examples = [q["id"] for items in repeated for q in items][:8]
         lines.append(f"| {section} | {len(repeated)} | {n_items} | {n_pairs} | {fmt_list(examples, 8)} |")
-    lines += ["", "Shared stems are not enough to compare the marked answer: the option texts differ. The exact-stem pairs require owner policy for the Phase 1 literal duplicate check; no source text was altered.", "",
+    lines += ["", "Shared stems are not enough to compare the marked answer: the option texts differ. The project owner confirmed that repeated stems are permitted when option sets differ. The validator rejects duplicate complete questions (stem plus ordered options); no source text was altered.", "",
               "## Question wording types", "",
               "Counts below are overlapping literal stem searches over question text; one question may match several rows.", "",
               "| Section | Search | Count | Example IDs |", "|---|---|---:|---|"]
