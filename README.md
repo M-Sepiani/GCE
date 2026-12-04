@@ -11,13 +11,19 @@ npm install
 npm run dev
 ```
 
-`npm run build` runs the deterministic bank validator before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests.
+`npm run build` runs the deterministic bank validator before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests. `npm run analyze:bank` regenerates the descriptive analysis report.
 
 ## Answer handling
 
 The app preserves the answer letters from the supplied official bank and identifies their source. It does not silently alter a file key. Keys with no independent factual review are labeled **answer under review**. If an answer is undetermined, the question remains visible in every mode, shows “The answer to this question has not been determined yet.”, and is counted as ungraded. Results use pass, fail, or pending based on the 7/10 threshold per section.
 
 The supplied bank and SDA rules take precedence. This project is an unofficial study aid, not an official exam service. Georgian source text is kept verbatim in `data/questions.json`; English explanations and transliterations, when added, are learning aids only.
+
+## Available study tools
+
+The app includes the dashboard, question bank, short bank-only section drills, measured answer-position summaries, a mistake notebook, progress backup/import, untimed practice, and the timed Real Exam simulator. Question-bank, notebook, and final-review lists show at most 10 questions per page. Practice and the live exam show one question at a time.
+
+The current Course screen is a question-bank drill, not a complete language/history/law curriculum. The Tips screen reports measured key-position counts and explicitly does not recommend guessing from them. Detailed per-option explanations, topic quizzes, spaced repetition, optional practice timers, option shuffling, and the full A2 lessons remain unfinished; no unsourced teaching claims are filled in to simulate that content.
 
 ## Exam rules
 
@@ -29,10 +35,10 @@ The real exam mode samples 10 questions from each section, in language, history,
 - `data/official_key.json`: marked answers and PDF provenance.
 - `data/answers.json`: answer origin, status, confidence, and review notes.
 - `docs/`: source manifest, answer format, and validation/verification reports.
-- `analysis/findings.md`: measured first-pass bank counts.
+- `analysis/findings.md`: reproducible counts from `scripts/analyze_bank.py`; literal substring and surface-form counts are not semantic or grammatical classifications.
 
 Resolve review items by consulting the cited PDF and authoritative sources. Preserve the official key and record disagreements as conflicts. Laws and legal explanations must use current consolidated Matsne texts with retrieval dates.
 
 ## Hosting
 
-The Vite build is static and can be hosted on GitHub Pages or another static host. GitHub Pages deployment is not configured yet. No repository settings have been changed.
+The Vite build is static and can be hosted on GitHub Pages or another static host. GitHub Pages deployment is not configured yet. No repository settings have been changed. GitHub Actions runs data validation, unit tests, and the production build on pushes and pull requests.
