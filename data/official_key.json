@@ -1,0 +1,3002 @@
+{
+  "HIST-001": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 2
+  },
+  "HIST-002": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 2
+  },
+  "HIST-003": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 2
+  },
+  "HIST-004": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 2
+  },
+  "HIST-005": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 3
+  },
+  "HIST-006": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 3
+  },
+  "HIST-007": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 3
+  },
+  "HIST-008": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 3
+  },
+  "HIST-009": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 4
+  },
+  "HIST-010": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 4
+  },
+  "HIST-011": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 4
+  },
+  "HIST-012": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 4
+  },
+  "HIST-013": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 5
+  },
+  "HIST-014": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 5
+  },
+  "HIST-015": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 5
+  },
+  "HIST-016": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 5
+  },
+  "HIST-017": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 6
+  },
+  "HIST-018": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 6
+  },
+  "HIST-019": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 6
+  },
+  "HIST-020": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 6
+  },
+  "HIST-021": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 7
+  },
+  "HIST-022": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 7
+  },
+  "HIST-023": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 7
+  },
+  "HIST-024": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 7
+  },
+  "HIST-025": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 8
+  },
+  "HIST-026": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 8
+  },
+  "HIST-027": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 8
+  },
+  "HIST-028": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 8
+  },
+  "HIST-029": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 9
+  },
+  "HIST-030": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 9
+  },
+  "HIST-031": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 9
+  },
+  "HIST-032": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 9
+  },
+  "HIST-033": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 10
+  },
+  "HIST-034": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 10
+  },
+  "HIST-035": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 10
+  },
+  "HIST-036": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 10
+  },
+  "HIST-037": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 11
+  },
+  "HIST-038": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 11
+  },
+  "HIST-039": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 11
+  },
+  "HIST-040": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 11
+  },
+  "HIST-041": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 12
+  },
+  "HIST-042": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 12
+  },
+  "HIST-043": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 12
+  },
+  "HIST-044": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 12
+  },
+  "HIST-045": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 13
+  },
+  "HIST-046": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 13
+  },
+  "HIST-047": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 13
+  },
+  "HIST-048": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 13
+  },
+  "HIST-049": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 14
+  },
+  "HIST-050": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 14
+  },
+  "HIST-051": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 14
+  },
+  "HIST-052": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 14
+  },
+  "HIST-053": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 15
+  },
+  "HIST-054": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 15
+  },
+  "HIST-055": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 15
+  },
+  "HIST-056": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 15
+  },
+  "HIST-057": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 16
+  },
+  "HIST-058": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 16
+  },
+  "HIST-059": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 16
+  },
+  "HIST-060": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 16
+  },
+  "HIST-061": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 17
+  },
+  "HIST-062": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 17
+  },
+  "HIST-063": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 17
+  },
+  "HIST-064": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 17
+  },
+  "HIST-065": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 18
+  },
+  "HIST-066": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 18
+  },
+  "HIST-067": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 18
+  },
+  "HIST-068": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 18
+  },
+  "HIST-069": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 19
+  },
+  "HIST-070": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 19
+  },
+  "HIST-071": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 19
+  },
+  "HIST-072": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 19
+  },
+  "HIST-073": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 20
+  },
+  "HIST-074": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 20
+  },
+  "HIST-075": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 20
+  },
+  "HIST-076": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 20
+  },
+  "HIST-077": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 21
+  },
+  "HIST-078": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 21
+  },
+  "HIST-079": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 21
+  },
+  "HIST-080": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 21
+  },
+  "HIST-081": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 22
+  },
+  "HIST-082": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 22
+  },
+  "HIST-083": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 22
+  },
+  "HIST-084": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 22
+  },
+  "HIST-085": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 23
+  },
+  "HIST-086": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 23
+  },
+  "HIST-087": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 23
+  },
+  "HIST-088": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 23
+  },
+  "HIST-089": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 24
+  },
+  "HIST-090": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 24
+  },
+  "HIST-091": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 24
+  },
+  "HIST-092": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 24
+  },
+  "HIST-093": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 25
+  },
+  "HIST-094": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 25
+  },
+  "HIST-095": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 25
+  },
+  "HIST-096": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 25
+  },
+  "HIST-097": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 26
+  },
+  "HIST-098": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 26
+  },
+  "HIST-099": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 26
+  },
+  "HIST-100": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 26
+  },
+  "HIST-101": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 27
+  },
+  "HIST-102": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 27
+  },
+  "HIST-103": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 27
+  },
+  "HIST-104": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 28
+  },
+  "HIST-105": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 28
+  },
+  "HIST-106": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 28
+  },
+  "HIST-107": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 28
+  },
+  "HIST-108": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 29
+  },
+  "HIST-109": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 29
+  },
+  "HIST-110": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 29
+  },
+  "HIST-111": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 30
+  },
+  "HIST-112": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 30
+  },
+  "HIST-113": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 30
+  },
+  "HIST-114": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 30
+  },
+  "HIST-115": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 31
+  },
+  "HIST-116": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 31
+  },
+  "HIST-117": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 31
+  },
+  "HIST-118": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 32
+  },
+  "HIST-119": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 32
+  },
+  "HIST-120": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 32
+  },
+  "HIST-121": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 32
+  },
+  "HIST-122": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 33
+  },
+  "HIST-123": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 33
+  },
+  "HIST-124": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 33
+  },
+  "HIST-125": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 33
+  },
+  "HIST-126": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 34
+  },
+  "HIST-127": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 34
+  },
+  "HIST-128": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 34
+  },
+  "HIST-129": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 34
+  },
+  "HIST-130": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 35
+  },
+  "HIST-131": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 35
+  },
+  "HIST-132": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 35
+  },
+  "HIST-133": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 35
+  },
+  "HIST-134": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 36
+  },
+  "HIST-135": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 36
+  },
+  "HIST-136": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 36
+  },
+  "HIST-137": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 36
+  },
+  "HIST-138": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 37
+  },
+  "HIST-139": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 37
+  },
+  "HIST-140": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 37
+  },
+  "HIST-141": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 37
+  },
+  "HIST-142": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 38
+  },
+  "HIST-143": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 38
+  },
+  "HIST-144": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 38
+  },
+  "HIST-145": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 38
+  },
+  "HIST-146": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 39
+  },
+  "HIST-147": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 39
+  },
+  "HIST-148": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 39
+  },
+  "HIST-149": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 39
+  },
+  "HIST-150": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 40
+  },
+  "HIST-151": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 40
+  },
+  "HIST-152": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 40
+  },
+  "HIST-153": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 40
+  },
+  "HIST-154": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 41
+  },
+  "HIST-155": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 41
+  },
+  "HIST-156": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 41
+  },
+  "HIST-157": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 41
+  },
+  "HIST-158": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 42
+  },
+  "HIST-159": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 42
+  },
+  "HIST-160": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 42
+  },
+  "HIST-161": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 42
+  },
+  "HIST-162": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 43
+  },
+  "HIST-163": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 43
+  },
+  "HIST-164": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 43
+  },
+  "HIST-165": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 43
+  },
+  "HIST-166": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 44
+  },
+  "HIST-167": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 44
+  },
+  "HIST-168": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 44
+  },
+  "HIST-169": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 45
+  },
+  "HIST-170": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 45
+  },
+  "HIST-171": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 45
+  },
+  "HIST-172": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 45
+  },
+  "HIST-173": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 46
+  },
+  "HIST-174": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 46
+  },
+  "HIST-175": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 46
+  },
+  "HIST-176": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 46
+  },
+  "HIST-177": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 47
+  },
+  "HIST-178": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 47
+  },
+  "HIST-179": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 47
+  },
+  "HIST-180": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 48
+  },
+  "HIST-181": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 48
+  },
+  "HIST-182": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 48
+  },
+  "HIST-183": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 48
+  },
+  "HIST-184": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 49
+  },
+  "HIST-185": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 49
+  },
+  "HIST-186": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 49
+  },
+  "HIST-187": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 49
+  },
+  "HIST-188": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 50
+  },
+  "HIST-189": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 50
+  },
+  "HIST-190": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 50
+  },
+  "HIST-191": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 51
+  },
+  "HIST-192": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 51
+  },
+  "HIST-193": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 51
+  },
+  "HIST-194": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 51
+  },
+  "HIST-195": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 52
+  },
+  "HIST-196": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 52
+  },
+  "HIST-197": {
+    "answer": "დ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 52
+  },
+  "HIST-198": {
+    "answer": "ბ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 52
+  },
+  "HIST-199": {
+    "answer": "გ",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 53
+  },
+  "HIST-200": {
+    "answer": "ა",
+    "source_file": "Georgian_History.pdf",
+    "source_page": 53
+  },
+  "LANG-001": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 2
+  },
+  "LANG-002": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 2
+  },
+  "LANG-003": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 2
+  },
+  "LANG-004": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 2
+  },
+  "LANG-005": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 2
+  },
+  "LANG-006": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-007": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-008": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-009": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-010": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-011": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 3
+  },
+  "LANG-012": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-013": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-014": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-015": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-016": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-017": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 4
+  },
+  "LANG-018": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-019": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-020": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-021": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-022": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-023": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 5
+  },
+  "LANG-024": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-025": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-026": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-027": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-028": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-029": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 6
+  },
+  "LANG-030": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-031": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-032": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-033": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-034": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-035": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 7
+  },
+  "LANG-036": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-037": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-038": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-039": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-040": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-041": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 8
+  },
+  "LANG-042": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 9
+  },
+  "LANG-043": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 9
+  },
+  "LANG-044": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 9
+  },
+  "LANG-045": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 9
+  },
+  "LANG-046": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 9
+  },
+  "LANG-047": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 10
+  },
+  "LANG-048": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 10
+  },
+  "LANG-049": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 10
+  },
+  "LANG-050": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 10
+  },
+  "LANG-051": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 10
+  },
+  "LANG-052": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 11
+  },
+  "LANG-053": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 11
+  },
+  "LANG-054": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 11
+  },
+  "LANG-055": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 11
+  },
+  "LANG-056": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 11
+  },
+  "LANG-057": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 12
+  },
+  "LANG-058": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 12
+  },
+  "LANG-059": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 12
+  },
+  "LANG-060": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 12
+  },
+  "LANG-061": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 12
+  },
+  "LANG-062": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-063": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-064": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-065": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-066": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-067": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 13
+  },
+  "LANG-068": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-069": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-070": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-071": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-072": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-073": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 14
+  },
+  "LANG-074": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-075": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-076": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-077": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-078": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-079": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 15
+  },
+  "LANG-080": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-081": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-082": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-083": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-084": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-085": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 16
+  },
+  "LANG-086": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-087": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-088": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-089": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-090": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-091": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-092": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 17
+  },
+  "LANG-093": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-094": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-095": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-096": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-097": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-098": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-099": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 18
+  },
+  "LANG-100": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-101": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-102": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-103": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-104": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-105": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 19
+  },
+  "LANG-106": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-107": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-108": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-109": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-110": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-111": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 20
+  },
+  "LANG-112": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-113": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-114": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-115": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-116": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-117": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 21
+  },
+  "LANG-118": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-119": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-120": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-121": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-122": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-123": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 22
+  },
+  "LANG-124": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-125": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-126": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-127": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-128": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-129": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 23
+  },
+  "LANG-130": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-131": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-132": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-133": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-134": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-135": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 24
+  },
+  "LANG-136": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 25
+  },
+  "LANG-137": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 25
+  },
+  "LANG-138": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 25
+  },
+  "LANG-139": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 25
+  },
+  "LANG-140": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 25
+  },
+  "LANG-141": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 26
+  },
+  "LANG-142": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 26
+  },
+  "LANG-143": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 26
+  },
+  "LANG-144": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 26
+  },
+  "LANG-145": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 27
+  },
+  "LANG-146": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 27
+  },
+  "LANG-147": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 27
+  },
+  "LANG-148": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 27
+  },
+  "LANG-149": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 27
+  },
+  "LANG-150": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 28
+  },
+  "LANG-151": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 28
+  },
+  "LANG-152": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 28
+  },
+  "LANG-153": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 28
+  },
+  "LANG-154": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 28
+  },
+  "LANG-155": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 29
+  },
+  "LANG-156": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 29
+  },
+  "LANG-157": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 29
+  },
+  "LANG-158": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 29
+  },
+  "LANG-159": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 29
+  },
+  "LANG-160": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 30
+  },
+  "LANG-161": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 30
+  },
+  "LANG-162": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 30
+  },
+  "LANG-163": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 31
+  },
+  "LANG-164": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 31
+  },
+  "LANG-165": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 31
+  },
+  "LANG-166": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 32
+  },
+  "LANG-167": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 32
+  },
+  "LANG-168": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 32
+  },
+  "LANG-169": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 33
+  },
+  "LANG-170": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 33
+  },
+  "LANG-171": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 33
+  },
+  "LANG-172": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 34
+  },
+  "LANG-173": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 34
+  },
+  "LANG-174": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 34
+  },
+  "LANG-175": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 35
+  },
+  "LANG-176": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 35
+  },
+  "LANG-177": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 35
+  },
+  "LANG-178": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 36
+  },
+  "LANG-179": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 36
+  },
+  "LANG-180": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 36
+  },
+  "LANG-181": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 37
+  },
+  "LANG-182": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 37
+  },
+  "LANG-183": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 37
+  },
+  "LANG-184": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 38
+  },
+  "LANG-185": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 38
+  },
+  "LANG-186": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 38
+  },
+  "LANG-187": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 39
+  },
+  "LANG-188": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 39
+  },
+  "LANG-189": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 39
+  },
+  "LANG-190": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 40
+  },
+  "LANG-191": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 40
+  },
+  "LANG-192": {
+    "answer": "დ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 40
+  },
+  "LANG-193": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 41
+  },
+  "LANG-194": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 41
+  },
+  "LANG-195": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 41
+  },
+  "LANG-196": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 42
+  },
+  "LANG-197": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 42
+  },
+  "LANG-198": {
+    "answer": "გ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 42
+  },
+  "LANG-199": {
+    "answer": "ა",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 43
+  },
+  "LANG-200": {
+    "answer": "ბ",
+    "source_file": "Georgian_Language.pdf",
+    "source_page": 43
+  },
+  "LAW-001": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 2
+  },
+  "LAW-002": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 2
+  },
+  "LAW-003": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 2
+  },
+  "LAW-004": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 3
+  },
+  "LAW-005": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 3
+  },
+  "LAW-006": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 3
+  },
+  "LAW-007": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 3
+  },
+  "LAW-008": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 4
+  },
+  "LAW-009": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 4
+  },
+  "LAW-010": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 5
+  },
+  "LAW-011": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 5
+  },
+  "LAW-012": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 5
+  },
+  "LAW-013": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 5
+  },
+  "LAW-014": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 6
+  },
+  "LAW-015": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 6
+  },
+  "LAW-016": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 6
+  },
+  "LAW-017": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 7
+  },
+  "LAW-018": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 7
+  },
+  "LAW-019": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 7
+  },
+  "LAW-020": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 8
+  },
+  "LAW-021": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 8
+  },
+  "LAW-022": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 8
+  },
+  "LAW-023": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 9
+  },
+  "LAW-024": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 9
+  },
+  "LAW-025": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 9
+  },
+  "LAW-026": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 10
+  },
+  "LAW-027": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 10
+  },
+  "LAW-028": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 10
+  },
+  "LAW-029": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 11
+  },
+  "LAW-030": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 11
+  },
+  "LAW-031": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 11
+  },
+  "LAW-032": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 12
+  },
+  "LAW-033": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 12
+  },
+  "LAW-034": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 12
+  },
+  "LAW-035": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 13
+  },
+  "LAW-036": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 13
+  },
+  "LAW-037": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 13
+  },
+  "LAW-038": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 14
+  },
+  "LAW-039": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 14
+  },
+  "LAW-040": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 14
+  },
+  "LAW-041": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 15
+  },
+  "LAW-042": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 15
+  },
+  "LAW-043": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 16
+  },
+  "LAW-044": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 16
+  },
+  "LAW-045": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 16
+  },
+  "LAW-046": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 17
+  },
+  "LAW-047": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 17
+  },
+  "LAW-048": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 17
+  },
+  "LAW-049": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 18
+  },
+  "LAW-050": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 18
+  },
+  "LAW-051": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 19
+  },
+  "LAW-052": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 19
+  },
+  "LAW-053": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 19
+  },
+  "LAW-054": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 20
+  },
+  "LAW-055": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 20
+  },
+  "LAW-056": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 20
+  },
+  "LAW-057": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 21
+  },
+  "LAW-058": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 21
+  },
+  "LAW-059": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 21
+  },
+  "LAW-060": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 22
+  },
+  "LAW-061": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 22
+  },
+  "LAW-062": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 22
+  },
+  "LAW-063": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 23
+  },
+  "LAW-064": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 23
+  },
+  "LAW-065": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 23
+  },
+  "LAW-066": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 24
+  },
+  "LAW-067": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 24
+  },
+  "LAW-068": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 24
+  },
+  "LAW-069": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 25
+  },
+  "LAW-070": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 25
+  },
+  "LAW-071": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 25
+  },
+  "LAW-072": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 26
+  },
+  "LAW-073": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 26
+  },
+  "LAW-074": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 26
+  },
+  "LAW-075": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 27
+  },
+  "LAW-076": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 27
+  },
+  "LAW-077": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 27
+  },
+  "LAW-078": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 28
+  },
+  "LAW-079": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 28
+  },
+  "LAW-080": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 28
+  },
+  "LAW-081": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 29
+  },
+  "LAW-082": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 29
+  },
+  "LAW-083": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 29
+  },
+  "LAW-084": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 30
+  },
+  "LAW-085": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 30
+  },
+  "LAW-086": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 30
+  },
+  "LAW-087": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 31
+  },
+  "LAW-088": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 31
+  },
+  "LAW-089": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 31
+  },
+  "LAW-090": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 32
+  },
+  "LAW-091": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 32
+  },
+  "LAW-092": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 32
+  },
+  "LAW-093": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 33
+  },
+  "LAW-094": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 33
+  },
+  "LAW-095": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 33
+  },
+  "LAW-096": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 34
+  },
+  "LAW-097": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 34
+  },
+  "LAW-098": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 34
+  },
+  "LAW-099": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 35
+  },
+  "LAW-100": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 35
+  },
+  "LAW-101": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 35
+  },
+  "LAW-102": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 36
+  },
+  "LAW-103": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 36
+  },
+  "LAW-104": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 36
+  },
+  "LAW-105": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 37
+  },
+  "LAW-106": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 37
+  },
+  "LAW-107": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 37
+  },
+  "LAW-108": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 38
+  },
+  "LAW-109": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 38
+  },
+  "LAW-110": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 38
+  },
+  "LAW-111": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 38
+  },
+  "LAW-112": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 39
+  },
+  "LAW-113": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 39
+  },
+  "LAW-114": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 39
+  },
+  "LAW-115": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 40
+  },
+  "LAW-116": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 40
+  },
+  "LAW-117": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 40
+  },
+  "LAW-118": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 41
+  },
+  "LAW-119": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 41
+  },
+  "LAW-120": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 41
+  },
+  "LAW-121": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 41
+  },
+  "LAW-122": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 42
+  },
+  "LAW-123": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 42
+  },
+  "LAW-124": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 42
+  },
+  "LAW-125": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 42
+  },
+  "LAW-126": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 43
+  },
+  "LAW-127": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 43
+  },
+  "LAW-128": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 43
+  },
+  "LAW-129": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 44
+  },
+  "LAW-130": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 44
+  },
+  "LAW-131": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 44
+  },
+  "LAW-132": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 45
+  },
+  "LAW-133": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 45
+  },
+  "LAW-134": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 45
+  },
+  "LAW-135": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 46
+  },
+  "LAW-136": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 46
+  },
+  "LAW-137": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 46
+  },
+  "LAW-138": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 47
+  },
+  "LAW-139": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 47
+  },
+  "LAW-140": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 47
+  },
+  "LAW-141": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 47
+  },
+  "LAW-142": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 48
+  },
+  "LAW-143": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 48
+  },
+  "LAW-144": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 48
+  },
+  "LAW-145": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 49
+  },
+  "LAW-146": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 49
+  },
+  "LAW-147": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 50
+  },
+  "LAW-148": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 50
+  },
+  "LAW-149": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 50
+  },
+  "LAW-150": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 51
+  },
+  "LAW-151": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 51
+  },
+  "LAW-152": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 51
+  },
+  "LAW-153": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 52
+  },
+  "LAW-154": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 52
+  },
+  "LAW-155": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 52
+  },
+  "LAW-156": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 53
+  },
+  "LAW-157": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 53
+  },
+  "LAW-158": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 53
+  },
+  "LAW-159": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 54
+  },
+  "LAW-160": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 54
+  },
+  "LAW-161": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 54
+  },
+  "LAW-162": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 54
+  },
+  "LAW-163": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 55
+  },
+  "LAW-164": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 55
+  },
+  "LAW-165": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 55
+  },
+  "LAW-166": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 56
+  },
+  "LAW-167": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 56
+  },
+  "LAW-168": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 56
+  },
+  "LAW-169": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 57
+  },
+  "LAW-170": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 57
+  },
+  "LAW-171": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 57
+  },
+  "LAW-172": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 58
+  },
+  "LAW-173": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 58
+  },
+  "LAW-174": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 58
+  },
+  "LAW-175": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 59
+  },
+  "LAW-176": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 59
+  },
+  "LAW-177": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 59
+  },
+  "LAW-178": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 60
+  },
+  "LAW-179": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 60
+  },
+  "LAW-180": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 60
+  },
+  "LAW-181": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 61
+  },
+  "LAW-182": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 61
+  },
+  "LAW-183": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 61
+  },
+  "LAW-184": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 62
+  },
+  "LAW-185": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 62
+  },
+  "LAW-186": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 62
+  },
+  "LAW-187": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 63
+  },
+  "LAW-188": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 63
+  },
+  "LAW-189": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 63
+  },
+  "LAW-190": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 64
+  },
+  "LAW-191": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 64
+  },
+  "LAW-192": {
+    "answer": "ა",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 64
+  },
+  "LAW-193": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 65
+  },
+  "LAW-194": {
+    "answer": "დ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 65
+  },
+  "LAW-195": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 65
+  },
+  "LAW-196": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 66
+  },
+  "LAW-197": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 66
+  },
+  "LAW-198": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 66
+  },
+  "LAW-199": {
+    "answer": "ბ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 67
+  },
+  "LAW-200": {
+    "answer": "გ",
+    "source_file": "Georgian_Law.pdf",
+    "source_page": 67
+  }
+}
