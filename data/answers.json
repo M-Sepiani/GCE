@@ -9603,25 +9603,25 @@
     "id": "LAW-001",
     "correct": "გ",
     "answer_origin": "official_key",
-    "status": "needs_review",
-    "confidence": "none",
+    "status": "verified",
+    "confidence": "high",
     "evidence": [
       {
-        "source": "Georgian_Law.pdf",
-        "url": "",
+        "source": "Constitution of Georgia, consolidated version (final)",
+        "url": "https://new.matsne.gov.ge/en/document/view/30346?impose=original",
         "retrieved": "2026-12-04",
-        "locator": "PDF page 2; official file marker"
+        "locator": "Article 50(2)"
       }
     ],
-    "reasoning_en": "The answer is preserved from the supplied official file. Independent factual or linguistic verification has not yet been completed.",
+    "reasoning_en": "The current final Constitution sets the minimum age for election as President at 40 and also requires Georgian citizenship with voting rights and at least 15 years of residence in Georgia. The option stating at least 40 years is the only one matching the age requirement.",
     "option_explanations": {
-      "ა": "Pending independent review.",
-      "ბ": "Pending independent review.",
-      "დ": "Pending independent review."
+      "?": "Being an adult is insufficient; the minimum is 40."
     },
     "checks": [
-      "official_key"
-    ]
+      "official_key",
+      "independent"
+    ],
+    "independent_answer": "?"
   },
   {
     "id": "LAW-002",

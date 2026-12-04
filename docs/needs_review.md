@@ -401,7 +401,6 @@ All items below retain the official key. Independent verification and sourced ex
 - `LANG-198` ? independent answer verification pending; source: `Georgian_Language.pdf`, page 42.
 - `LANG-199` ? independent answer verification pending; source: `Georgian_Language.pdf`, page 43.
 - `LANG-200` ? independent answer verification pending; source: `Georgian_Language.pdf`, page 43.
-- `LAW-001` ? independent answer verification pending; source: `Georgian_Law.pdf`, page 2.
 - `LAW-002` ? independent answer verification pending; source: `Georgian_Law.pdf`, page 2.
 - `LAW-003` ? independent answer verification pending; source: `Georgian_Law.pdf`, page 2.
 - `LAW-004` ? independent answer verification pending; source: `Georgian_Law.pdf`, page 3.
