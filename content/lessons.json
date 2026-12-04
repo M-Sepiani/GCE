@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "lessons": [
+    {
+      "id": "LANG-READ-001",
+      "section": "language",
+      "title": "Read the Mkhedruli letters",
+      "duration_minutes": 7,
+      "learning_goals": [
+        "Recognize the 33 current Mkhedruli letters.",
+        "Use the national romanization column as a reading aid while looking at Georgian text."
+      ],
+      "intro": "This romanization table is a guide for reading Latin-letter equivalents. Keep the official Georgian text as the question; romanization is only an aid.",
+      "alphabet": [
+        {
+          "ka": "ა",
+          "romanization": "a"
+        },
+        {
+          "ka": "ბ",
+          "romanization": "b"
+        },
+        {
+          "ka": "გ",
+          "romanization": "g"
+        },
+        {
+          "ka": "დ",
+          "romanization": "d"
+        },
+        {
+          "ka": "ე",
+          "romanization": "e"
+        },
+        {
+          "ka": "ვ",
+          "romanization": "v"
+        },
+        {
+          "ka": "ზ",
+          "romanization": "z"
+        },
+        {
+          "ka": "თ",
+          "romanization": "t"
+        },
+        {
+          "ka": "ი",
+          "romanization": "i"
+        },
+        {
+          "ka": "კ",
+          "romanization": "k'"
+        },
+        {
+          "ka": "ლ",
+          "romanization": "l"
+        },
+        {
+          "ka": "მ",
+          "romanization": "m"
+        },
+        {
+          "ka": "ნ",
+          "romanization": "n"
+        },
+        {
+          "ka": "ო",
+          "romanization": "o"
+        },
+        {
+          "ka": "პ",
+          "romanization": "p'"
+        },
+        {
+          "ka": "ჟ",
+          "romanization": "zh"
+        },
+        {
+          "ka": "რ",
+          "romanization": "r"
+        },
+        {
+          "ka": "ს",
+          "romanization": "s"
+        },
+        {
+          "ka": "ტ",
+          "romanization": "t'"
+        },
+        {
+          "ka": "უ",
+          "romanization": "u"
+        },
+        {
+          "ka": "ფ",
+          "romanization": "p"
+        },
+        {
+          "ka": "ქ",
+          "romanization": "k"
+        },
+        {
+          "ka": "ღ",
+          "romanization": "gh"
+        },
+        {
+          "ka": "ყ",
+          "romanization": "q'"
+        },
+        {
+          "ka": "შ",
+          "romanization": "sh"
+        },
+        {
+          "ka": "ჩ",
+          "romanization": "ch"
+        },
+        {
+          "ka": "ც",
+          "romanization": "ts"
+        },
+        {
+          "ka": "ძ",
+          "romanization": "dz"
+        },
+        {
+          "ka": "წ",
+          "romanization": "ts'"
+        },
+        {
+          "ka": "ჭ",
+          "romanization": "ch'"
+        },
+        {
+          "ka": "ხ",
+          "romanization": "kh"
+        },
+        {
+          "ka": "ჯ",
+          "romanization": "j"
+        },
+        {
+          "ka": "ჰ",
+          "romanization": "h"
+        }
+      ],
+      "question_ids": [
+        "LANG-001",
+        "LANG-002",
+        "LANG-003",
+        "LANG-004",
+        "LANG-005",
+        "LANG-006",
+        "LANG-007",
+        "LANG-008",
+        "LANG-009",
+        "LANG-010"
+      ],
+      "source_registry_ids": [
+        "georgia-national-romanization",
+        "exam-language-pdf"
+      ]
+    },
+    {
+      "id": "LANG-STEM-001",
+      "section": "language",
+      "title": "Decode common question words",
+      "duration_minutes": 7,
+      "learning_goals": [
+        "Spot question words before translating the rest of a prompt.",
+        "Recognize basic negative and inability markers."
+      ],
+      "intro": "Read these surface forms first. The list is ordered by their measured occurrences across the language question text and options; inflected or merged forms may not be counted with them. English meanings are short dictionary glosses, not full translations.",
+      "vocabulary": [
+        {
+          "surface_ka": "არ",
+          "romanization": "ar",
+          "english_gloss": "not",
+          "bank_occurrences": 32,
+          "question_ids": [
+            "LANG-044",
+            "LANG-049",
+            "LANG-060",
+            "LANG-079",
+            "LANG-080",
+            "LANG-110",
+            "LANG-117",
+            "LANG-134",
+            "LANG-148",
+            "LANG-150",
+            "LANG-151",
+            "LANG-154",
+            "LANG-157",
+            "LANG-158",
+            "LANG-161",
+            "LANG-162",
+            "LANG-165",
+            "LANG-168",
+            "LANG-171",
+            "LANG-172",
+            "LANG-175",
+            "LANG-176",
+            "LANG-177",
+            "LANG-184",
+            "LANG-200"
+          ],
+          "source_registry_id": "dictionary-not"
+        },
+        {
+          "surface_ka": "რომელი",
+          "romanization": "romeli",
+          "english_gloss": "which",
+          "bank_occurrences": 32,
+          "question_ids": [
+            "LANG-041",
+            "LANG-043",
+            "LANG-044",
+            "LANG-050",
+            "LANG-051",
+            "LANG-055",
+            "LANG-056",
+            "LANG-060",
+            "LANG-081",
+            "LANG-082",
+            "LANG-083",
+            "LANG-084",
+            "LANG-085",
+            "LANG-086",
+            "LANG-087",
+            "LANG-088",
+            "LANG-089",
+            "LANG-090",
+            "LANG-091",
+            "LANG-092",
+            "LANG-093",
+            "LANG-094",
+            "LANG-095",
+            "LANG-096",
+            "LANG-097",
+            "LANG-098",
+            "LANG-099",
+            "LANG-100",
+            "LANG-163",
+            "LANG-167",
+            "LANG-168",
+            "LANG-180"
+          ],
+          "source_registry_id": "dictionary-which"
+        },
+        {
+          "surface_ka": "როდის",
+          "romanization": "rodis",
+          "english_gloss": "when",
+          "bank_occurrences": 17,
+          "question_ids": [
+            "LANG-041",
+            "LANG-042",
+            "LANG-043",
+            "LANG-044",
+            "LANG-045",
+            "LANG-046",
+            "LANG-048",
+            "LANG-050",
+            "LANG-051",
+            "LANG-052",
+            "LANG-053",
+            "LANG-055",
+            "LANG-056",
+            "LANG-058",
+            "LANG-059",
+            "LANG-060",
+            "LANG-189"
+          ],
+          "source_registry_id": "dictionary-when"
+        },
+        {
+          "surface_ka": "სად",
+          "romanization": "sad",
+          "english_gloss": "where",
+          "bank_occurrences": 10,
+          "question_ids": [
+            "LANG-045",
+            "LANG-047",
+            "LANG-052",
+            "LANG-053",
+            "LANG-054",
+            "LANG-058",
+            "LANG-108",
+            "LANG-164",
+            "LANG-176",
+            "LANG-178"
+          ],
+          "source_registry_id": "dictionary-where"
+        },
+        {
+          "surface_ka": "რამდენი",
+          "romanization": "ramdeni",
+          "english_gloss": "how many / how much",
+          "bank_occurrences": 8,
+          "question_ids": [
+            "LANG-042",
+            "LANG-043",
+            "LANG-050",
+            "LANG-055",
+            "LANG-161",
+            "LANG-162",
+            "LANG-164",
+            "LANG-178"
+          ],
+          "source_registry_id": "dictionary-many"
+        },
+        {
+          "surface_ka": "ვერ",
+          "romanization": "ver",
+          "english_gloss": "cannot / unable to",
+          "bank_occurrences": 4,
+          "question_ids": [
+            "LANG-067",
+            "LANG-172",
+            "LANG-184",
+            "LANG-199"
+          ],
+          "source_registry_id": "dictionary-can"
+        },
+        {
+          "surface_ka": "ვინ",
+          "romanization": "vin",
+          "english_gloss": "who",
+          "bank_occurrences": 4,
+          "question_ids": [
+            "LANG-048",
+            "LANG-052",
+            "LANG-054",
+            "LANG-162"
+          ],
+          "source_registry_id": "dictionary-who"
+        }
+      ],
+      "question_ids": [
+        "LANG-044",
+        "LANG-049",
+        "LANG-060",
+        "LANG-079",
+        "LANG-080",
+        "LANG-110",
+        "LANG-117",
+        "LANG-134",
+        "LANG-148",
+        "LANG-150"
+      ],
+      "source_registry_ids": [
+        "dictionary-can",
+        "dictionary-many",
+        "dictionary-not",
+        "dictionary-when",
+        "dictionary-where",
+        "dictionary-which",
+        "dictionary-who",
+        "exam-language-pdf",
+        "georgia-national-romanization"
+      ]
+    },
+    {
+      "id": "LAW-PRES-001",
+      "section": "law",
+      "title": "Presidential eligibility: age and residence",
+      "duration_minutes": 5,
+      "learning_goals": [
+        "Recall the minimum age named in LAW-001.",
+        "Distinguish the question-bank answer from the full legal eligibility rule."
+      ],
+      "facts": [
+        {
+          "text": "Article 50(2) says a candidate must be a Georgian citizen with the electoral right, have attained 40 years of age, and have lived in Georgia for at least 15 years.",
+          "locator": "Article 50(2)",
+          "source_registry_id": "georgia-constitution-30346",
+          "status": "verified",
+          "question_ids": [
+            "LAW-001"
+          ]
+        }
+      ],
+      "question_ids": [
+        "LAW-001"
+      ],
+      "source_registry_ids": [
+        "georgia-constitution-30346",
+        "exam-law-pdf"
+      ]
+    }
+  ]
+}

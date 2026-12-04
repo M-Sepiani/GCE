@@ -70,6 +70,86 @@
       "url": "https://matsne.gov.ge/en/document/view/30346",
       "retrieval_date": "2026-12-04",
       "locator": "Article 50(2)"
+    },
+    {
+      "id": "georgia-national-romanization",
+      "title": "Georgia 2011 national Georgian romanization table",
+      "type": "Government romanization table",
+      "authority": "Table corresponds to the system approved by Presidential Decree 109 of 24 February 2011; it maps current Mkhedruli letters to Latin forms.",
+      "local_path": null,
+      "url": "https://assets.publishing.service.gov.uk/media/67990616636f8db3c2707143/ROMANIZATION_OF_GEORGIAN_Jan_25.pdf",
+      "retrieval_date": "2026-12-04",
+      "locator": "Tables 1-33, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-which",
+      "title": "Comprehensive English-Georgian Online Dictionary: which",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'which'; consulted for the lesson's English-to-Georgian learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/which/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Interrogative pronoun senses, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-who",
+      "title": "Comprehensive English-Georgian Online Dictionary: who",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'who'; consulted for the lesson's English-to-Georgian learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/who%C2%B9/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Interrogative pronoun entry, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-where",
+      "title": "Comprehensive English-Georgian Online Dictionary: where",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'where'; consulted for the lesson's English-to-Georgian learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/where%2BI/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Interrogative adverb senses, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-when",
+      "title": "Comprehensive English-Georgian Online Dictionary: when",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'when'; consulted for the lesson's English-to-Georgian learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/when%2BI/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Interrogative adverb entry, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-many",
+      "title": "Comprehensive English-Georgian Online Dictionary: many",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'many'; consulted for the lesson's how-many learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/many/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Phrase how many, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-not",
+      "title": "Comprehensive English-Georgian Online Dictionary: not",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'not'; consulted for the lesson's negative-marker learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/word/not%C2%B9/?ui=v2",
+      "retrieval_date": "2026-12-04",
+      "locator": "Sense 1, retrieved 2026-12-04"
+    },
+    {
+      "id": "dictionary-can",
+      "title": "Comprehensive English-Georgian Online Dictionary: can",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'can'; consulted for the lesson's inability-sense learning gloss.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/can%C2%B9/",
+      "retrieval_date": "2026-12-04",
+      "locator": "Negative ability sense, retrieved 2026-12-04"
     }
   ]
 }

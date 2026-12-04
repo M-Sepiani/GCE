@@ -17,13 +17,14 @@ def fail(msg: str) -> None:
 def main() -> int:
     errors = []
     qpath, kpath = ROOT/"data/questions.json", ROOT/"data/official_key.json"
-    apath, epath, spath = ROOT/"data/answers.json", ROOT/"data/explanations.json", ROOT/"data/source_registry.json"
+    apath, epath, spath, cpath = ROOT/"data/answers.json", ROOT/"data/explanations.json", ROOT/"data/source_registry.json", ROOT/"content/lessons.json"
     try:
         questions = json.loads(qpath.read_text(encoding="utf-8"))
         keys = json.loads(kpath.read_text(encoding="utf-8"))
         answers = json.loads(apath.read_text(encoding="utf-8"))
         explanations = json.loads(epath.read_text(encoding="utf-8"))
         registry = json.loads(spath.read_text(encoding="utf-8"))
+        lessons = json.loads(cpath.read_text(encoding="utf-8"))
     except Exception as exc:
         print(f"ERROR: invalid JSON: {exc}"); return 1
     counts = Counter(q.get("section") for q in questions)
@@ -58,6 +59,38 @@ def main() -> int:
     source_ids = {source.get("id") for source in registry.get("sources", [])}
     if len(source_ids) != len(registry.get("sources", [])):
         errors.append("source registry IDs are not unique")
+    lesson_ids = [lesson.get("id") for lesson in lessons.get("lessons", [])]
+    if len(lesson_ids) != len(set(lesson_ids)):
+        errors.append("lesson IDs are not unique")
+    for lesson in lessons.get("lessons", []):
+        lid = lesson.get("id", "<missing lesson id>")
+        section = lesson.get("section")
+        if section not in EXPECTED:
+            errors.append(f"{lid}: invalid lesson section")
+        if not isinstance(lesson.get("duration_minutes"), int) or lesson["duration_minutes"] < 1:
+            errors.append(f"{lid}: invalid lesson duration")
+        if set(lesson.get("source_registry_ids", [])) - source_ids:
+            errors.append(f"{lid}: lesson references unknown source")
+        linked = lesson.get("question_ids", [])
+        if len(linked) > 10:
+            errors.append(f"{lid}: visible practice list exceeds ten questions")
+        for qid in linked:
+            if qid not in qmap or qmap[qid].get("section") != section:
+                errors.append(f"{lid}: linked question {qid} is missing or in another section")
+        if "alphabet" in lesson and (len(lesson["alphabet"]) != 33 or any(not x.get("ka") or not x.get("romanization") for x in lesson["alphabet"])):
+            errors.append(f"{lid}: alphabet table must contain 33 mapped letters")
+        for word in lesson.get("vocabulary", []):
+            if word.get("source_registry_id") not in source_ids:
+                errors.append(f"{lid}: vocabulary entry has no registered source")
+            for qid in word.get("question_ids", []):
+                if qid not in qmap or qmap[qid].get("section") != section:
+                    errors.append(f"{lid}: vocabulary references invalid question {qid}")
+        for fact in lesson.get("facts", []):
+            if fact.get("source_registry_id") not in source_ids or not fact.get("locator"):
+                errors.append(f"{lid}: fact lacks a registered source locator")
+            for qid in fact.get("question_ids", []):
+                if qid not in qmap or qmap[qid].get("section") != section:
+                    errors.append(f"{lid}: fact references invalid question {qid}")
     detail_items = explanations.get("items", {})
     if set(detail_items) - set(qmap):
         errors.append("explanations reference unknown questions")
