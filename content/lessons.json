@@ -388,6 +388,37 @@
         "georgia-constitution-30346",
         "exam-law-pdf"
       ]
+    },
+    {
+      "id": "HIST-DMANISI-001",
+      "section": "history",
+      "title": "Dmanisi and the earliest human remains",
+      "duration_minutes": 5,
+      "learning_goals": [
+        "Recall the site named in HIST-001.",
+        "Recall the approximate age in HIST-002."
+      ],
+      "intro": "A compact bank-linked fact card. The site and approximate date below are supported by an official Georgian National Museum publication.",
+      "facts": [
+        {
+          "text": "At Dmanisi, the Georgian National Museum describes hominin remains, animal fossils, and stone tools dating to about 1.8 million years ago.",
+          "locator": "Dmanisi Museum-Reserve section, PDF page 10 (printed page 3)",
+          "source_registry_id": "georgian-national-museum-dmanisi",
+          "status": "verified",
+          "question_ids": [
+            "HIST-001",
+            "HIST-002"
+          ]
+        }
+      ],
+      "question_ids": [
+        "HIST-001",
+        "HIST-002"
+      ],
+      "source_registry_ids": [
+        "georgian-national-museum-dmanisi",
+        "exam-history-pdf"
+      ]
     }
   ]
 }

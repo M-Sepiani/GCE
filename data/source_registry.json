@@ -150,6 +150,16 @@
       "url": "https://dictionary.ge/en/word/can%C2%B9/",
       "retrieval_date": "2026-12-04",
       "locator": "Negative ability sense, retrieved 2026-12-04"
+    },
+    {
+      "id": "georgian-national-museum-dmanisi",
+      "title": "Georgian National Museum: Dmanisi Museum-Reserve brochure",
+      "type": "Official museum publication",
+      "authority": "Published by the Georgian National Museum; the Dmanisi section reports the approximate age of the hominin remains and stone tools.",
+      "local_path": null,
+      "url": "https://museum.ge/files/broshurebi/brochure_-_geo.pdf",
+      "retrieval_date": "2026-12-04",
+      "locator": "Dmanisi Museum-Reserve section, PDF page 10 (printed page 3)"
     }
   ]
 }
