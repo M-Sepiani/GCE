@@ -170,6 +170,26 @@
       "url": "https://museum.ge/index.php?event_id=710&m=330",
       "retrieval_date": "2026-12-04",
       "locator": "Paragraph beginning ?The remains of ancient man were first discovered in Dmanisi in 1991? (museum article, paragraph 4)."
+    },
+    {
+      "id": "dictionary-right",
+      "title": "Comprehensive English-Georgian Online Dictionary: right",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'right'; consulted for the learning gloss on ?????????.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/right%C2%B9%2BI/",
+      "retrieval_date": "2026-12-05",
+      "locator": "Sense 1, retrieved 2026-12-05"
+    },
+    {
+      "id": "dictionary-bad",
+      "title": "Comprehensive English-Georgian Online Dictionary: bad",
+      "type": "Bilingual dictionary",
+      "authority": "Dictionary entry for the English headword 'bad'; consulted for the learning gloss on ??????.",
+      "local_path": null,
+      "url": "https://dictionary.ge/en/word/bad%C2%B9%2BI/?h=%E1%83%9B%E1%83%94",
+      "retrieval_date": "2026-12-05",
+      "locator": "Sense 1, retrieved 2026-12-05"
     }
   ]
 }
