@@ -4021,7 +4021,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„დაიწყო“ is a transitive aorist verb, so its subject is ergative „მან“. „ის“ is nominative and does not mark the subject in this clause.",
+      "გ": "„დაიწყო“ is a transitive aorist verb and takes an ergative subject: „მან“. „მას“ is dative, not the agent form needed here.",
+      "დ": "„მის“ is a genitive possessive form („his/her“), not the ergative subject form „მან“ required by „დაიწყო“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4041,7 +4045,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„მოამზადა“ is a transitive aorist verb, so its subject is ergative „მან“. „ის“ is nominative and does not mark the subject here.",
+      "გ": "„მოამზადა“ takes an ergative subject in this aorist clause: „მან“. „მას“ is dative and cannot fill that agent role.",
+      "დ": "„მის“ is a genitive possessive form, not the ergative subject form „მან“ required by „მოამზადა“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4061,7 +4069,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The imperfect verb „გვიყვებოდა“ takes the nominative subject „ის“. „მან“ is ergative, used for a transitive subject in the aorist, not this past ongoing form.",
+      "გ": "The imperfect verb „გვიყვებოდა“ takes a nominative subject. „მას“ is dative and cannot fill that subject role here.",
+      "დ": "„მის“ is a genitive possessive form („his/her“), not a standalone nominative subject for „გვიყვებოდა“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4081,7 +4093,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses the ergative pronoun \"მან\", which fails the nominative case agreement required for the subject of the future tense verb \"უპასუხებს\".",
+      "გ": "Option გ uses the dative pronoun \"მას\", which fails the nominative case role required for the subject of the verb \"უპასუხებს\".",
+      "დ": "Option დ uses the genitive pronoun \"მის\", which fails the nominative case role required for the subject of the verb \"უპასუხებს\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4101,7 +4117,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative pronoun \"ის\", which fails the dative indirect object role required by the causative verb \"დავათვალიერებინებთ\".",
+      "ბ": "Option ბ uses the ergative pronoun \"მან\", which fails the dative indirect object role required by the causative verb \"დავათვალიერებინებთ\".",
+      "დ": "Option დ uses the genitive pronoun \"მის\", which fails the dative indirect object role required by the causative verb \"დავათვალიერებინებთ\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4121,7 +4141,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„სჭირდებათ“ uses a dative experiencer: „ხელოსნებს სჭირდებათ“ (the workers need). „ხელოსნები“ is nominative, not dative.",
+      "ბ": "„სჭირდებათ“ needs the dative experiencer form „ხელოსნებს“. „ხელოსნების“ is genitive and marks possession, not the person who needs the time.",
+      "გ": "„სჭირდებათ“ needs the dative experiencer „ხელოსნებს“. „ხელოსნებმა“ is ergative, used for an agent in a different clause pattern."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4141,7 +4165,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative case (სტუდენტები), failing the ergative case required for the subject of the transitive verb ფორმაში მიიღეს მონაწილეობა agreeing with the pronoun მათ.",
+      "ბ": "Option ბ uses the genitive case (სტუდენტების), failing the ergative case required by the verb მიიღეს მონაწილეობა and the subject pronoun მათ.",
+      "დ": "Option დ uses the dative case (სტუდენტებს), failing the ergative case required for the subject of the verb მიიღეს მონაწილეობა agreeing with მათ."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4161,7 +4189,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "With „უყვართ“, the people who love or like something are expressed in the dative: „მეგობრებს“. „მეგობრები“ is nominative.",
+      "ბ": "The verb „უყვართ“ takes a dative experiencer here: „მეგობრებს“. „მეგობრების“ is genitive, a possessive form.",
+      "გ": "The experiencer with „უყვართ“ is dative („მეგობრებს“). „მეგობრებმა“ is ergative and does not fit this clause."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4181,7 +4213,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative case (სპორტსმენები), failing the dative case required for the indirect object pronoun მათ with the verb მიულოცა.",
+      "ბ": "Option ბ uses the genitive case (სპორტსმენების), failing the dative case required by the indirect object pronoun მათ and the verb მიულოცა.",
+      "გ": "Option გ uses the ergative case (სპორტსმენებმა), failing the dative case required for the indirect object pronoun მათ with the verb მიულოცა."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4201,7 +4237,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative case (მოქალაქე), failing the dative case required for the indirect object pronoun მას with the verb მოსთხოვა.",
+      "ბ": "Option ბ uses the ergative case (მოქალაქემ), failing the dative case required for the indirect object pronoun მას with the verb მოსთხოვა.",
+      "დ": "Option დ uses the genitive case (მოქალაქის), failing the dative case required for the indirect object pronoun მას with the verb მოსთხოვა."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4221,7 +4261,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Nominative form თანამშრომელი fails to mark the indirect object required by the verb გავაცანი.",
+      "ბ": "Ergative form თანამშრომელმა fails as it is used for agents in series like Series I/II, whereas გავაცანი requires a dative indirect object.",
+      "დ": "Genitive form თანამშრომლის fails to mark the indirect object required by the verb გავაცანი."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4241,7 +4285,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„გაუხარდა“ has a dative experiencer: the acquaintance who was glad is „რომელსაც“. „რომელიც“ is nominative and does not mark that experiencer.",
+      "ბ": "The clause says the acquaintance was glad; „გაუხარდა“ takes a dative experiencer, not an ergative agent. The suitable form is „რომელსაც“.",
+      "დ": "„რომლითაც“ is instrumental („with which“). The person who was glad is the dative experiencer of „გაუხარდა“: „რომელსაც“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4261,7 +4309,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "In the clause with „რომელიც“ and „აღვნიშნო“, the relative pronoun is the object of this present-series verb and appears in the nominative form. „რომელმაც“ is ergative, an agent form.",
+      "გ": "The relative clause uses the nominative form „რომელიც“ for the object of „აღვნიშნო“. „რომელსაც“ is dative and does not match that case pattern.",
+      "დ": "„რომლითაც“ means „with which“ and is instrumental; the sentence needs the nominative relative form „რომელიც“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4281,7 +4333,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Nominative pronoun რომელიც fails because the relative pronoun needs to be in the dative case to match the indirect object role required by ვთხოვე.",
+      "ბ": "Ergative pronoun რომელმაც fails because the verb ვთხოვე takes a dative indirect object rather than an ergative agent.",
+      "დ": "Instrumental pronoun რომლითაც fails to mark the dative indirect object required by the verb ვთხოვე."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4301,7 +4357,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Nominative pronoun რომელიც fails because the relative clause verb განიხილა requires an ergative subject.",
+      "გ": "Dative pronoun რომელსაც fails because the relative clause verb განიხილა requires an ergative subject rather than a dative object.",
+      "დ": "Instrumental pronoun რომლითაც fails because the relative clause verb განიხილა requires an ergative subject."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4321,7 +4381,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative relative pronoun რომელიც, but the verb სურს requires a dative experiencer subject for the relative clause.",
+      "ბ": "Option ბ uses the ergative relative pronoun რომელმაც, which fails because the verb სურს does not take an ergative subject.",
+      "დ": "Option დ uses the instrumental relative pronoun რომლითაც, failing the dative experiencer role required by the verb სურს."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4341,7 +4405,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The relative clause says the dish had pleased the tourist: „მოეწონა“ takes the dish as a nominative stimulus and the person as a dative experiencer, not an ergative agent.",
+      "გ": "Here the dish is what pleased the tourist, so it is the nominative stimulus of „მოეწონა“. „რომელსაც“ is dative and would mark the experiencer instead.",
+      "დ": "„რომლითაც“ means „with which“; the dish is the nominative stimulus of „მოეწონა“, not an instrument."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4361,7 +4429,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses the ergative relative pronoun რომელმაც, failing the direct object role required by the verb დაკიდა.",
+      "გ": "Option გ uses the dative relative pronoun რომელსაც, failing the direct object agreement needed for the inanimate noun ნახატი.",
+      "დ": "Option დ uses the instrumental relative pronoun რომლითაც, failing the direct object role governed by the verb დაკიდა."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4381,7 +4453,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the nominative relative pronoun რომელიც, failing the direct object agreement required by the verb წავიკითხავ.",
+      "ბ": "Option ბ uses the ergative relative pronoun რომელმაც, failing the direct object role governed by the verb წავიკითხავ.",
+      "დ": "Option დ uses the instrumental relative pronoun რომლითაც, failing the direct object role required by the verb."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4401,7 +4477,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The coat is the subject of „მოგიხდება“ (it will suit you), so the relative pronoun is nominative „რომელიც“. „რომელმაც“ is ergative.",
+      "გ": "The coat is the nominative subject of „მოგიხდება“, not a dative experiencer or object; use „რომელიც“, not „რომელსაც“.",
+      "დ": "„რომლითაც“ means „with which“; the coat is the subject of „მოგიხდება“, so the clause needs nominative „რომელიც“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4421,7 +4501,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ uses the subjunctive mood, whereas the time cue 'გაისად' (next year) requires the future tense.",
+      "გ": "Choice გ is in the indirect evidential perfect, failing the future time cue 'გაისად'.",
+      "დ": "Choice დ uses the past subjunctive, conflicting with the future time cue 'გაისად'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4441,7 +4525,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა is in the simple past tense, but the time cue 'უახლოეს მომავალში' (in the near future) requires the future tense.",
+      "გ": "Choice გ is an indirect evidential form, failing the future time cue 'უახლოეს მომავალში'.",
+      "დ": "Choice დ uses the past subjunctive, which fails the future time cue 'უახლოეს მომავალში'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4461,7 +4549,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ is in the present tense, but the past time cue 'შარშან' (last year) requires the simple past tense.",
+      "გ": "Choice გ uses the subjunctive mood, whereas the past time cue 'შარშან' requires the simple past tense.",
+      "დ": "Choice დ is in the conjunctive/imperative mood, failing the past time cue 'შარშან'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4481,7 +4573,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ uses the subjunctive form, whereas the future time cue 'ხვალ' (tomorrow) requires the future tense.",
+      "გ": "Choice გ is in the simple past tense, conflicting with the future time cue 'ხვალ'.",
+      "დ": "Choice დ is in the perfect tense, failing the future time cue 'ხვალ'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4501,7 +4597,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ is in the future tense, whereas the past time cue 'შარშან' (last year) requires the simple past tense.",
+      "გ": "Choice გ is in the present tense, conflicting with the past time cue 'შარშან'.",
+      "დ": "Choice დ uses the subjunctive mood, failing the past time cue 'შარშან'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4521,7 +4621,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses the subjunctive form თოვდეს, which fails the past-tense time cue \"გუშინ\" requiring the indicative mood.",
+      "გ": "Option გ uses the subjunctive/aorist optative form მოთოვდეს, failing the ongoing past duration indicated by \"დილიდან საღამომდე\".",
+      "დ": "Option დ uses the future tense მოთოვს, which conflicts with the past-tense time cue \"გუშინ\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4541,7 +4645,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses the future tense გამოცხადდება, which fails the past-tense time cue \"გასულ კვირას\" (last week).",
+      "გ": "Option გ uses the present tense ცხადდება, which contradicts the completed past time cue \"გასულ კვირას\".",
+      "დ": "Option დ uses the subjunctive form ცხადდებოდეს, failing the indicative past-tense requirement of \"გასულ კვირას\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4561,7 +4669,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the past tense აშენდა, which conflicts with the future-tense time cue \"მომავალ წელს\" (next year).",
+      "გ": "Option გ uses the past continuous tense შენდებოდა, failing the future-tense time cue \"მომავალ წელს\".",
+      "დ": "Option დ uses the subjunctive form შენდებოდეს, failing the indicative future-tense requirement of \"მომავალ წელს\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4581,7 +4693,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses the future tense აყვავდება, which contradicts the past-tense time cue \"შარშან\" (last year).",
+      "გ": "Option გ uses the present tense ყვავდება, failing the past-tense time cue \"შარშან\".",
+      "დ": "Option დ uses the subjunctive form ყვავდებოდეს, failing the indicative past-tense requirement of \"შარშან\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4601,7 +4717,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the aorist past tense მოვემზადე, which conflicts with the future-tense time cue \"მომავალი წლის სექტემბრიდან\" (from September of next year).",
+      "გ": "Option გ uses the subjunctive form მოვემზადებოდე, failing the indicative future-tense requirement of \"მომავალი წლის სექტემბრიდან\".",
+      "დ": "Option დ uses the perfect tense მოვმზადებულვარ, failing to express the future action demanded by \"მომავალი წლის სექტემბრიდან\"."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4621,7 +4741,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses 'ზეგ' (day after tomorrow), which fails the past tense time cue of the verb 'დავბრუნდი' (I returned).",
+      "გ": "Option გ uses 'მაზეგ' (two days from now), which fails the past tense time cue of the verb 'დავბრუნდი' (I returned).",
+      "დ": "Option დ uses 'ხვალ' (tomorrow), which fails the past tense time cue of the verb 'დავბრუნდი' (I returned)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4641,7 +4765,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ uses 'გაისად' (next year), which fails the past tense time cue of the verb 'შეიკრიბნენ' (they gathered).",
+      "გ": "Option გ uses 'მაზეგ' (two days from now), which fails the past tense time cue of the verb 'შეიკრიბნენ' (they gathered).",
+      "დ": "Option დ uses 'ხვალ' (tomorrow), which fails the past tense time cue of the verb 'შეიკრიბნენ' (they gathered)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4661,7 +4789,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'გუშინ' (yesterday), which fails the future tense time cue of the verb 'გაიმართება' (will be held).",
+      "ბ": "Option ბ uses 'გუშინწინ' (day before yesterday), which fails the future tense time cue of the verb 'გაიმართება' (will be held).",
+      "დ": "Option დ uses 'შარშან' (last year), which fails the future tense time cue of the verb 'გაიმართება' (will be held)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4681,7 +4813,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'გუშინ' (yesterday), which fails the future tense time cue of the verb 'გვეცოდინება' (we will know).",
+      "ბ": "Option ბ uses 'შარშან' (last year), which fails the future tense time cue of the verb 'გვეცოდინება' (we will know).",
+      "გ": "Option გ uses 'შარშანწინ' (year before last), which fails the future tense time cue of the verb 'გვეცოდინება' (we will know)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4701,7 +4837,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'გაისად' (next year), which fails the past tense time cue of the verb 'ვიცნობდი' (I knew).",
+      "ბ": "Option ბ uses 'ზეგ' (day after tomorrow), which fails the past tense time cue of the verb 'ვიცნობდი' (I knew).",
+      "დ": "Option დ uses 'ხვალ' (tomorrow), which fails the past tense time cue of the verb 'ვიცნობდი' (I knew)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4721,7 +4861,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„ზეგ“ denounces a future time cue, whereas the verb „შეიცვალა“ requires a past or completed timeframe.",
+      "გ": "„მაზეგ“ denotes a future time cue, whereas the verb „შეიცვალა“ requires a past or completed timeframe.",
+      "დ": "„ხვალ“ denotes a future time cue, whereas the verb „შეიცვალა“ requires a past or completed timeframe."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4741,7 +4885,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„გაისად“ denotes a future time cue, whereas the present verb forms „ვართ“ and „ველოდებით“ require a present timeframe.",
+      "გ": "„გუშინ“ denotes a past time cue, whereas the present verb forms „ვართ“ and „ველოდებით“ require a present timeframe.",
+      "დ": "„მომავალში“ denotes a future time cue, whereas the present verb forms „ვართ“ and „ველოდებით“ require a present timeframe."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4761,7 +4909,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„მომავალ თვეში“ denotes a future time cue, whereas the past tense verb „იმყოფებოდა“ requires a past timeframe.",
+      "გ": "„მომდევნო კვირას“ denotes a future time cue, whereas the past tense verb „იმყოფებოდა“ requires a past timeframe.",
+      "დ": "„ხვალ დილით“ denotes a future time cue, whereas the past tense verb „იმყოფებოდა“ requires a past timeframe."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4781,7 +4933,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„გაისად“ denotes a future time cue, whereas the past tense verb „გაიყინა“ requires a past timeframe.",
+      "გ": "„მომავალში“ denotes a future time cue, whereas the past tense verb „გაიყინა“ requires a past timeframe.",
+      "დ": "„ხვალ“ denotes a future time cue, whereas the past tense verb „გაიყინა“ requires a past timeframe."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4801,7 +4957,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„გაისად“ denotes a future time cue, whereas the past tense verb „ასრულდა“ requires a past timeframe.",
+      "ბ": "„მაზეგ“ denotes a future time cue, whereas the past tense verb „ასრულდა“ requires a past timeframe.",
+      "გ": "„მომავალში“ denotes a future time cue, whereas the past tense verb „ასრულდა“ requires a past timeframe."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4821,7 +4981,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა (როგორი) is an interrogative pronoun meaning 'what kind of', which fails because the response lists specific regions visited rather than qualities.",
+      "ბ": "Choice ბ (როდის) is an interrogative adverb meaning 'when', which fails because the response specifies regions rather than a time.",
+      "დ": "Choice დ (სადაური) is an interrogative pronoun meaning 'from where', which fails because the noun 'კუთხეები' refers to regions rather than geographic origin."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4841,7 +5005,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა (რა) is an interrogative pronoun meaning 'what', which fails because the response specifies a duration of ten days.",
+      "გ": "Choice გ (როდის) is an interrogative adverb meaning 'when', which fails because the response states a duration rather than a point in time.",
+      "დ": "Choice დ (საიდან) is an interrogative adverb meaning 'from where', which fails because the phrase requires a duration of days."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4861,7 +5029,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა (რამდენი) is an interrogative pronoun meaning 'how many', which fails because the response gives a time period rather than a quantity.",
+      "ბ": "Choice ბ (რამდენჯერ) is an interrogative adverb meaning 'how many times', which fails because the response indicates a period of life rather than frequency.",
+      "გ": "Choice გ (რომელი) is an interrogative pronoun meaning 'which', which fails because the response refers to a time frame."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4881,7 +5053,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ (როდის) is an interrogative adverb meaning 'when', which fails because the response describes weather conditions rather than a time.",
+      "გ": "Choice გ (რომელი) is an interrogative pronoun meaning 'which', which fails because the question asks about the descriptive quality of the weather.",
+      "დ": "Choice დ (სადაური) is an interrogative pronoun meaning 'from where', which fails because the response specifies a cloudy weather condition."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4901,7 +5077,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა (რატომ) is an interrogative adverb meaning 'why', which fails because the response states a location rather than a reason.",
+      "ბ": "Choice ბ (როგორ) is an interrogative adverb meaning 'how', which fails because the response specifies a supermarket and a position rather than a manner.",
+      "გ": "Choice გ (როდის) is an interrogative adverb meaning 'when', which fails because the response names a workplace and position rather than a time."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4921,7 +5101,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ ('რა') is a general interrogative pronoun meaning 'what', but the response gives a numerical position ('მეოცე ვარ'), requiring the ordinal number question pronoun.",
+      "გ": "Choice გ ('როგორი') asks about quality or type, which contradicts the numerical position given in the reply.",
+      "დ": "Choice დ ('როდის') asks about time, but the response specifies a position in a queue ('მეოცე ვარ')."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4941,7 +5125,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„მერამდენე“ asks for an ordinal position (which numbered one); the reply names sights to see, not a rank.",
+      "გ": "„რისთვის“ asks „for what purpose“. The reply lists places they plan to visit, answering what they will see instead.",
+      "დ": "„სად“ asks where. The reply names objects of sightseeing (old Tbilisi and Mtatsminda Park), not a location for the activity."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4961,7 +5149,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა ('ვინ') is a nominative pronoun for a person, failing to show the possession required by the artist's name in the response.",
+      "გ": "Choice გ ('როგორი') asks about quality or type, failing to match the possessive relationship indicated by the artist 'ნიკო ფიროსმანის' in the answer.",
+      "დ": "Choice დ ('როდის') asks about time, failing the possessive relation tied to the artist's personal exhibition."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -4981,7 +5173,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა ('ვისია') inquires about ownership ('whose'), whereas the reply indicates time ('გუშინდელია').",
+      "გ": "Choice გ ('რომელია') asks to identify a specific item from a set, contradicting the temporal origin given in the reply ('გუშინდელია').",
+      "დ": "Choice დ ('სადაურია') asks about geographic origin, whereas the response specifies when the bread was baked ('გუშინდელია')."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5001,7 +5197,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა ('რამდენი') asks about quantity, whereas the response specifies a category ('ქართული ტრადიციული კერძები').",
+      "ბ": "Choice ბ ('რატომ') asks for a reason, contradicting the selection of traditional Georgian dishes named in the response.",
+      "დ": "Choice დ ('როდის') asks about time, contradicting the choice of specific dishes named in the response."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5021,7 +5221,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "რატომ asks for a reason, but the response 'დიდი პასუხისმგებლობით' expresses manner rather than a cause.",
+      "გ": "როდის asks for a time, but the response describes the manner of preparation rather than a date or time.",
+      "დ": "რომელი asks to identify one from a set, which fails because the verb ემზადებით expects an adverb of manner."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5041,7 +5245,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "რა asks for an inanimate object, but the reply indicates a person ('ჩემი თანამშრომელი იყო').",
+      "გ": "როდის asks for a time, but the response identifies a person rather than a time cue.",
+      "დ": "სად asks for a location, but the response identifies a person who made the call."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5061,7 +5269,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "რატომ asks for a reason, but the reply gives a time frame ('მომავალ კვირას') rather than a cause.",
+      "ბ": "როგორ asks for a manner, but the reply specifies a future time cue ('მომავალ კვირას').",
+      "დ": "სად asks for a location, but the reply provides a time frame ('მომავალ კვირას')."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5081,7 +5293,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "რისთვის asks for a purpose, but the response identifies a person ('ჩემი უფროსი შვილია').",
+      "გ": "როგორი asks for a quality or description, but the response identifies a specific person.",
+      "დ": "სად asks for a location, but the response identifies a person."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5101,7 +5317,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "რამდენი asks for a quantity, but the response names a specific book title ('თბილისის ისტორია').",
+      "გ": "როდის asks for a time, but the response identifies a specific book title.",
+      "დ": "სადაური asks for an origin, but the response specifies a book title."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5121,7 +5341,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Pronoun რა ('what') fails as a direct object or subject marker, whereas the response explains the cause of being late.",
+      "გ": "Adverb როდის ('when') asks about time, but the response explains the reason for the mistake rather than a time point.",
+      "დ": "Pronoun რომელი ('which') fails as an attributive determiner, because the question asks for a cause rather than a specific choice."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5141,7 +5365,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Pronoun ვისგან ('from whom') expects a person as the source, but the answer names a place (Kobuleti).",
+      "ბ": "Pronoun რისგან ('from what') expects an inanimate object or substance as the source, contradicting the place name in the response.",
+      "გ": "Adverb როდიდან ('since when') asks about a starting time, but the response specifies a place of arrival."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5161,7 +5389,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Adverb როგორ ('how') asks about manner, but the response gives the purpose ('I have business') for needing the number.",
+      "გ": "Adverb როდის ('when') asks about time, whereas the response explains the purpose of contacting the brother.",
+      "დ": "Adverb სად ('where') asks about location, failing because the response states a reason rather than a place."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5181,7 +5413,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Adverb როდემდე ('until when') asks about an endpoint in time, but the response gives the reason ('it is a historical drama') for liking the film.",
+      "გ": "Adverb როდის ('when') asks about a point in time, failing because the response explains the genre preference.",
+      "დ": "Adverb საიდან ('from where') asks about origin, whereas the response justifies the repeated viewing with the film's genre."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5201,7 +5437,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Adverb რატომ ('why') asks for a reason, but the question asks about the target hour for arrival.",
+      "ბ": "Adverb როგორ ('how') asks about manner, whereas the question asks about the specific time 'for what hour'.",
+      "გ": "Adverb როდის ('when') asks for a general time, but the construction requires the specific hour phrase საათისთვის ('by what hour')."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5221,7 +5461,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The coordinating disjunctive conjunction 'ან' (or) fails the conditional meaning required to link mixing red and blue to obtaining purple.",
+      "გ": "The adversative conjunction 'მაგრამ' (but) fails the conditional relationship between mixing the colors and the resulting shade.",
+      "დ": "The subordinate conjunction 'რომ' (that) fails the conditional condition set for mixing the colors."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5241,7 +5485,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The adversative conjunction 'მაგრამ' (but) fails the causal explanation relating fish being healthy to its vitamin content.",
+      "გ": "The conjunction 'რათა' (in order to) fails the causal meaning explaining why fish is a beneficial food.",
+      "დ": "The subordinate conjunction 'რომ' (that) fails the causal role required to explain the nutritional benefit of fish."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5261,7 +5509,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„თუ“ makes the clause conditional („if you achieve success“); here the blank introduces the goal of reaching success.",
+      "ბ": "„მაგრამ“ means „but“ and signals contrast. The sentence links reaching success with what one should do, not contrasting two claims.",
+      "გ": "„როდესაც“ means „when“. The sentence states what to do in order to achieve success, not when success occurs."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5281,7 +5533,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conditional conjunction 'თუ' (if) fails the contrast between the sunny morning and the sudden evening rain.",
+      "გ": "The causal conjunction 'რადგან' (because) fails the contrast between the sunny morning weather and the evening rain.",
+      "დ": "The subordinate conjunction 'რომ' (that) fails the contrastive conjunction required between the two clauses."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5301,7 +5557,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conditional conjunction 'თუ' (if) fails the causal link explaining why the passengers became agitated due to the delayed flight.",
+      "ბ": "The adversative conjunction 'თუმცა' (although) fails the causal relationship between the flight delay and the passengers' agitation.",
+      "გ": "The adversative conjunction 'მაგრამ' (but) fails the causal meaning connecting the flight delay to the passengers' reaction."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5321,7 +5581,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The conjunction თუ introduces a conditional clause rather than the warning of a negative consequence required here.",
+      "გ": "The conjunction მაგრამ expresses contrast rather than a warning about being late.",
+      "დ": "The conjunction რომ introduces a subordinate clause rather than the negative consequence following the imperative."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5341,7 +5605,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conjunction თორემ introduces a warning or negative alternative, which fails the contrast with fulfilling all conditions.",
+      "ბ": "The conjunction თუ introduces a condition, failing the adversative relation between fulfilling conditions and not yet getting the result.",
+      "დ": "The conjunction რომ introduces a subordinate clause rather than the contrast between fulfilling conditions and the result."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5361,7 +5629,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conjunction თორემ expresses a warning with a negative consequence, failing the purpose relation of planning the excursion better.",
+      "ბ": "The conjunction თუ introduces a condition rather than the purpose clause required for planning the excursion.",
+      "გ": "The conjunction მაგრამ expresses contrast, which fails the purpose meaning of reading the guide."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5381,7 +5653,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conjunction თორემ warns of a negative consequence, failing the cooperative division of tasks.",
+      "გ": "The conjunction რომ introduces a dependent clause rather than the coordinating structure linking the two clauses.",
+      "დ": "The conjunction როცა introduces a temporal clause, failing the direct task-sharing coordination."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5401,7 +5677,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conjunction თორემ warns of a negative alternative, failing the condition of having a high temperature.",
+      "გ": "The conjunction თუმცა introduces a concessive clause rather than the condition for calling a doctor.",
+      "დ": "The conjunction მაგრამ expresses contrast, failing the conditional relationship with calling a doctor."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5421,7 +5701,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The correlative conjunction ისე and conjunction როგორც express manner comparison, but the second clause denotes a resulting purpose rather than a comparison.",
+      "გ": "The locative pair იქ / სადაც indicates physical place, failing the purpose/result meaning required by the verb form დაგრჩეს.",
+      "დ": "The temporal conjunctions მაშინ / როცა denote time, failing the purpose/result meaning of the subjunctive clause."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5441,7 +5725,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The causal conjunctions იმიტომ / რომ express a reason, failing the descriptive quality relation required by მოსაზრებას.",
+      "ბ": "The purpose conjunctions იმისათვის / რათა express an objective, failing the qualitative description of a person.",
+      "გ": "The pronoun pair ის / ვინც refers specifically to a person as an agent, whereas the sentence describes an inherent characteristic or state."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5461,7 +5749,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The purpose conjunctions იმისათვის / რათა express an objective, failing the conditional time relationship required between reading and filling out the form.",
+      "ბ": "The correlative pair ისეთი / როგორიც expresses quality or manner, failing the conditional meaning.",
+      "გ": "The pronoun pair ის / რაც connects a non-human object, failing the conditional structure with the future verb form შეძლებ."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5481,7 +5773,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conditional conjunctions თუ / მაშინ express a condition, failing the relative clause modifying the direct object ნახატი.",
+      "ბ": "The comparative conjunctions ისე / როგორც express manner comparison, failing to link the relative clause to ნახატი.",
+      "დ": "The locative pair იქ / სადაც indicates a physical place, failing to modify the direct object ნახატი."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5501,7 +5797,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The comparative conjunctions ისე / როგორც express manner, failing the conditional relationship between rain and returning.",
+      "გ": "The temporal conjunctions მაშინ / როცა indicate a definite time, failing the conditional meaning triggered by the future action.",
+      "დ": "The pronoun pair ის / რაც links an inanimate object, failing the conditional clause structure."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5521,7 +5821,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The correlative conjunctions ისე / როგორც express manner rather than the temporal sequence required between buying a car and getting a license.",
+      "ბ": "The conjunctions ისე / რომ express consequence rather than the necessary time relationship between getting a license and buying a car.",
+      "გ": "The pronouns ის / რაც express a subject-object relationship rather than the temporal time cue needed for the two actions."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5541,7 +5845,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The conjunctions ისე / როგორც express manner instead of the physical location where the souvenirs were purchased.",
+      "ბ": "The conjunctions ისე / რომ indicate result rather than the specific place where the souvenirs were acquired.",
+      "დ": "The temporal pair მაშინ / როცა denotes time rather than the spatial location (იქ / სადაც) indicated by the purchasing of souvenirs."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5561,7 +5869,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„ისეთი / როგორიც“ compares or describes something; it cannot express the purpose of placing the sign so everyone can see it.",
+      "გ": "„იქ / სადაც“ refers to a place. The second clause gives the purpose of displaying the sign, not its location.",
+      "დ": "„მაშინ / როცა“ links a time to an event. The second clause explains the intended result of displaying the sign, not when it is displayed."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5581,7 +5893,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The conjunctions ისე / რომ indicate result rather than the manner of acting specified by what was recommended.",
+      "გ": "The locative pair იქ / სადაც denotes location instead of the required manner conjunctions (ისე / როგორც) for how to behave.",
+      "დ": "The temporal pair მაშინ / როცა expresses time rather than the required manner contrast matching the advice given."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5601,7 +5917,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The correlative pronouns იმდენი / რამდენიც express quantity instead of the time span (მანამ / სანამ) until reaching the goal.",
+      "ბ": "The correlatives ისეთი / როგორიც denote quality or resemblance rather than the temporal duration needed to continue exercising.",
+      "გ": "The pronouns ის / რომელიც point to a specific entity rather than the continuous time frame defined by reaching the goal."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5621,7 +5941,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Midday is a part of the day, so this is a valid example of that category.",
+      "ბ": "January is a winter month, so it correctly belongs to the season named.",
+      "გ": "Wednesday is a day of the week, matching the category in this pair."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5641,7 +5965,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Beautiful describes a person's appearance, so the adjective fits the category.",
+      "გ": "A lawyer is a profession, matching the category named in the pair.",
+      "დ": "Poland is a country, so this is a valid country example."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5661,7 +5989,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Sugar is a product, which matches the broad category in this pair.",
+      "ბ": "Imereti is a region of Georgia, so it fits the category named.",
+      "გ": "Blue is a color, matching the category in the pair."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5681,7 +6013,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Secondary is an education level, so the term fits the category.",
+      "ბ": "Spaniard names a nationality, matching the category in the pair.",
+      "დ": "Female is a sex category, so it matches the term before the dash."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5701,7 +6037,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Rainy describes weather, so this adjective fits the category.",
+      "გ": "East is a direction or side, matching the category named.",
+      "დ": "A student is engaged in study, which fits the activity category."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5721,7 +6061,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Evening is a part of the day, matching the category in this pair.",
+      "გ": "Friday is a day of the week, so it is a valid example.",
+      "დ": "A peak is a part of a mountain, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5741,7 +6085,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Georgian names a nationality, so it fits the category.",
+      "გ": "A passport is an official document, matching the category in the pair.",
+      "დ": "Painting is an art form, so it belongs under art."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5761,7 +6109,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A sofa is a piece of furniture, matching the category named.",
+      "ბ": "Butter is a food product, so this is a valid category example.",
+      "გ": "Kakheti is a region of Georgia, matching the category."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5781,7 +6133,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Ukrainian names a nationality, matching the category in this pair.",
+      "გ": "Kind describes a personal quality, so it fits the category.",
+      "დ": "A cousin is a relative, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5801,7 +6157,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Cloudy describes weather, so the adjective fits the category.",
+      "გ": "South is a direction or side, matching the category named.",
+      "დ": "A pupil is engaged in study, which fits the activity category."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5821,7 +6181,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A river's source is one of its parts, matching the category.",
+      "ბ": "Cheese is a dairy product, so it fits the category.",
+      "დ": "Brick is a building material, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5841,7 +6205,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "A theater troupe performs a play, so the pair shows the relevant group.",
+      "გ": "A charity concert is an event, matching the category in the pair.",
+      "დ": "A tailor is a craftsperson who makes or alters clothing, matching the category."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5861,7 +6229,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Elderly describes an age group, so it fits the category.",
+      "გ": "Oil is a product, matching the broad category named.",
+      "დ": "Yellow is a color, so this is a valid category example."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5881,7 +6253,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Blond describes a person's appearance, matching the category.",
+      "გ": "A footballer is an athlete, so the pair shows a valid example.",
+      "დ": "Music can be a hobby, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5901,7 +6277,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A second is a unit of time, matching the category in the pair.",
+      "ბ": "Morning is a part of the day, so it fits the category.",
+      "დ": "Monday is a day of the week, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5921,7 +6301,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A mother is a parent, so this is a valid example of the category.",
+      "გ": "Male is a sex category, matching the term before the dash.",
+      "დ": "A cup is a type of vessel, so it fits the category."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5941,7 +6325,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "A hammer is a work tool, matching the category in this pair.",
+      "გ": "A refrigerator is a household appliance, so it fits the category.",
+      "დ": "A sidewalk is part of a street, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5961,7 +6349,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "A train is rail transport, matching the category in the pair.",
+      "გ": "A suburb is an area on a city's outskirts, so it fits the category.",
+      "დ": "A roof is part of a building, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -5981,7 +6373,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Round describes an object's shape, matching the category.",
+      "ბ": "Heavy describes an object's weight, so it fits the category.",
+      "გ": "Facebook is a social network, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6001,7 +6397,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A park is a place for recreation, matching the category.",
+      "გ": "Horse riding is a sport, so it is a valid example.",
+      "დ": "The head is a body part, matching the category named."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6021,7 +6421,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "მადლობა means thank you, which expresses gratitude rather than a greeting when meeting an acquaintance.",
+      "გ": "მშვიდობით means farewell or goodbye, which is used when parting rather than meeting.",
+      "დ": "უკაცრავად means excuse me, which is used for apologies or asking for attention rather than greeting."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6041,7 +6445,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "კარგად ბრძანდებოდეთ is a polite parting phrase, failing the context of expressing joy.",
+      "გ": "რა თქმა უნდა means of course, which expresses agreement rather than joy.",
+      "დ": "მეტი რა გზაა means what other choice is there, which expresses resignation rather than joy."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6061,7 +6469,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "კეთილი მგზავრობა means safe journey, which wishes someone well on a trip rather than greeting or inquiring about them.",
+      "გ": "შეგიძლიათ დამეხმაროთ means can you help me, which is a request for assistance rather than a greeting.",
+      "დ": "ძილი ნებისა means good night, which is said before sleeping rather than inquiring about someone."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6081,7 +6493,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "დიდი მადლობა means thank you very much, which expresses gratitude rather than asking for permission.",
+      "ბ": "ვწუხვარ means I am sorry, which expresses regret or sympathy rather than permission.",
+      "დ": "მშვიდობით means farewell, which is used when parting rather than asking for permission."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6101,7 +6517,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "მაპატიეთ means forgive me or excuse me, which is used for apologizing rather than expressing doubt.",
+      "გ": "სამწუხაროდ means unfortunately, which expresses regret rather than the feeling of doubt.",
+      "დ": "შეხვედრამდე means until we meet again, which is used when parting rather than expressing doubt."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6121,7 +6541,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option 'ბოდიშს გიხდით' expresses an apology rather than agreement with someone.",
+      "გ": "Option 'რა საოცარია' expresses surprise rather than agreement.",
+      "დ": "Option 'წარმატებებს გისურვებთ' expresses a wish for success rather than agreement."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6141,7 +6565,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option 'ბოდიში' is used to apologize rather than praise someone.",
+      "ბ": "Option 'ფრთხილად' warns someone to be careful instead of praising them.",
+      "გ": "Option 'ყურადღებით' requests attention rather than offering praise."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6161,7 +6589,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option 'მადლობა' expresses gratitude rather than regret for being unable to help.",
+      "გ": "Option 'სიამოვნებით' expresses willingness or pleasure, which contradicts being unable to help.",
+      "დ": "Option 'ფრთხილად' serves as a warning rather than introducing an inability to help."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6181,7 +6613,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option 'დიდი ბოდიში' offers an apology, which is inappropriate when reassuring someone about a quick passport renewal.",
+      "გ": "Option 'მადლობელი ვარ' expresses gratitude rather than comforting someone whose passport expired.",
+      "დ": "Option 'რა სასიამოვნოა' expresses delight, which does not fit a situation where someone's passport has expired."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6201,7 +6637,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option 'ნება მიბოძეთ' asks for permission, which contradicts the rule that photography is prohibited.",
+      "გ": "Option 'როგორ გეკადრებათ' expresses indignation or modesty, which does not fit an accidental rule violation.",
+      "დ": "Option 'ძალიან კარგი' expresses approval, which clashes with the regret of not being able to take photos."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6221,7 +6661,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა (\"ბოდიში\" - excuse me/sorry) is an apology, which fails the conversational response required when handing over goods purchased at a store.",
+      "ბ": "Option ბ (\"გმადლობთ\" - thank you) expresses gratitude, which is contextually inappropriate since the seller is directing the customer to pay at the cash register rather than receiving thanks.",
+      "დ": "Option დ (\"უკაცრავად\" - excuse me) is used to capture attention or apologize, failing the transaction cue where the seller hands over the weighed item."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6241,7 +6685,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ (\"რა თქმა უნდა\" - of course) expresses agreement, which fails the polite acceptance and appreciation required for receiving a very valuable gift.",
+      "გ": "Option გ (\"როგორ არა\" - why not / of course) is used for consenting to a request or action, failing the reaction of gratitude for a gift.",
+      "დ": "Option დ (\"სავსებით შესაძლებელია\" - it is quite possible) indicates likelihood, which fails the polite gratitude expected upon being offered a precious book."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6261,7 +6709,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა (\"ალბათ შეუძლებელია\" - perhaps it is impossible) expresses refusal or inability, contradicting the speaker's stated hunger and readiness to eat (\"დილიდან არაფერი მიჭამია\").",
+      "ბ": "Option ბ (\"გემრიელად მიირთვით\" - enjoy your meal) is said to someone who is already eating, failing the response to an invitation to dine together.",
+      "დ": "Option დ (\"საქმე მაქვს\" - I have business/work) states an obligation to leave or refuse, which contradicts the speaker's reason of having eaten nothing since morning."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6281,7 +6733,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა expresses reassurance and an offer of help (\"სხვა სასტუმროს მოძებნაში დაგეხმარებით\"), failing to give advice.",
+      "ბ": "Option ბ expresses doubt about someone's independent capability (\"ეჭვი მეპარება\"), failing to provide a recommendation or advice.",
+      "დ": "Option დ offers a guarantee of attention (\"ყურადღებას არავინ მოგაკლებთ\"), failing the advisory function requested by the prompt."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6301,7 +6757,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა is a greeting and weather remark (\"დილა მშვიდობისა, დღეს რა მშვენიერი ამინდია\"), failing the specific function of meeting someone for the first time.",
+      "ბ": "Option ბ expresses satisfaction about timely contact (\"კარგია, რომ დროულად დამიკავშირდით\"), failing the introduction context.",
+      "გ": "Option გ is a request to wait (\"ცოტა ხნით დამელოდეთ\"), failing the polite formula used during introductions."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6321,7 +6781,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'ბოდიში, თუ შეიძლება, გამატარეთ!', which is an apology and a request to pass, not a farewell phrase.",
+      "ბ": "Option ბ uses 'გთხოვთ მომაწოდოთ თქვენი მოწმობა!', which is a request to hand over a document, not a farewell phrase.",
+      "გ": "Option გ uses 'დიდი მადლობა, ძალიან გამახარეთ!', which is an expression of gratitude and joy, not a farewell phrase."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6341,7 +6805,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'გთხოვთ დამეხმაროთ ჩანთის აწევაში', which is a request for help rather than an apology.",
+      "ბ": "Option ბ uses 'გმადლობთ, რომ ჩვენ გვერდით იყავით', which expresses gratitude rather than an apology.",
+      "დ": "Option დ uses 'თუ არ შეწუხდებით, წამალი მომაწოდეთ.', which is a polite request rather than an apology."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6361,7 +6829,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'გაითვალისწინეთ, რომ ადგილი წინასწარ უნდა დაჯავშნოთ', which gives instructions or advice rather than making a request.",
+      "გ": "Option გ uses 'როგორ მიხარია, რომ საახალწლოდ ჩვენთან იქნებით', which expresses joy rather than making a request.",
+      "დ": "Option დ uses 'ძალიან ვწუხვარ, რომ თქვენმა ვიზამ დაიგვიანა.', which expresses regret rather than making a request."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6381,7 +6853,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'ბოდიში, რომ ამდენ ხანს გალოდინეთ', which is an apology for making someone wait rather than a reassurance to calm someone down.",
+      "ბ": "Option ბ uses 'თქვენი ნებაა, მე კი ამის ყიდვას გირჩევდით', which expresses a personal recommendation rather than a reassurance.",
+      "დ": "Option დ uses 'სამწუხაროდ, დღეს შეხვედრა აღარ შედგება.', which announces the cancellation of a meeting rather than providing reassurance."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6401,7 +6877,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses 'რა თქმა უნდა, ჩვენ აუცილებლად გესტუმრებით', which expresses an intention to visit rather than expressing that something is liked.",
+      "ბ": "Option ბ uses 'რა სამწუხაროა, რომ დრო მალე გავიდა', which expresses regret about elapsed time rather than liking something.",
+      "გ": "Option გ uses 'უკაცრავად, თუ შეიძლება, რიგის ნომერი აიღეთ', which is an administrative instruction rather than an expression of liking."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6421,7 +6901,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The verb form გაგიტარებია means 'you have passed/spent' and fails the semantic collocation required for making a choice.",
+      "გ": "The verb form გადაგიწყვეტია means 'you have decided' and is semantically incompatible with the noun არჩევანი ('choice') compared to the idiomatic verb for making a choice.",
+      "დ": "The verb form მიგიღია means 'you have received' and fails to match the required collocation for expressing an active choice."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6441,7 +6925,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb აღმოჩნდა means 'appeared' or 'turned out' and fails the event-occurrence meaning needed for an event happening on the street.",
+      "ბ": "The verb დაიდგა means 'was staged' or 'was put up' and does not fit the occurrence of a general street incident.",
+      "დ": "The verb შეიქმნა means 'was created' and does not match the contextual meaning of an event taking place."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6461,7 +6949,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb გადაწყვიტა means 'decided' and fails the collocation for expressing an opinion (აზრი).",
+      "გ": "The verb დაგეგმა means 'planned' and does not collocate with expressing an opinion.",
+      "დ": "The verb მოამზადა means 'prepared' and fails the semantic requirement for articulating or expressing an opinion."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6481,7 +6973,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb გააკეთა means 'made' and lacks the specific financial meaning required for allocating funds from a budget.",
+      "გ": "The verb შექმნა means 'created' and does not fit the administrative action of allocating budget funds.",
+      "დ": "The verb ჩამოაყალიბა means 'formed' or 'established' and fails the specific monetary allocation role required by the budget object (თანხა)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6501,7 +6997,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb გააკეთა means 'did' and is too general for fulfilling an official duty or obligation.",
+      "ბ": "The verb მოამზადა means 'prepared' and fails the specific collocation required for executing a duty or task.",
+      "გ": "The verb მოიპოვა means 'acquired' or 'gained' and does not fit the execution of a professional obligation or duty."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6521,7 +7021,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb 'გაიხსენა' (remembered) fails to collocate with the noun 'ყურადღება' (attention) in this context.",
+      "გ": "The verb 'მოამზადა' (prepared) does not pair correctly with the direct object 'ყურადღება'.",
+      "დ": "The verb 'მოიფიქრა' (thought of) is semantically incompatible with showing attention to a passenger."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6541,7 +7045,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„აჩვენა“ means „showed“. The sentence needs the collocation „დახმარება აღმოუჩინა“ (provided help), not showing help to the patient.",
+      "გ": "„გაუკეთა“ means „did/made for“. With „დახმარება“, the standard expression for providing help is „აღმოუჩინა“.",
+      "დ": "„მიაღებინა“ means „made someone receive/take“. It does not mean that the doctor provided timely help, as „აღმოუჩინა“ does."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6561,7 +7069,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„გამოთქვა“ means „expressed“ and is used with an opinion or thought; the usual verb with „შეკითხვა“ is „დასვა“ (asked a question).",
+      "გ": "„თქვა“ means „said“. Georgian uses „შეკითხვა დასვა“ for asking a question; „შეკითხვა თქვა“ is not the standard collocation here.",
+      "დ": "„მოაგვარა“ means „solved/resolved“. A question is posed with „დასვა“, not solved before it is asked."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6581,7 +7093,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb 'გააკეთეს' (did/made) does not collocate with the noun 'გადაწყვეტილება' (decision).",
+      "ბ": "The verb 'გამართეს' (held/organized) fails to pair with a decision.",
+      "დ": "The verb 'მოაგვარეს' (resolved) does not match the action of making a decision."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6601,7 +7117,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb 'ამოხსნეს' (solved) is semantically incompatible with the direct object 'დისკუსია' (discussion).",
+      "გ": "The verb 'დაადგინეს' (established/determined) does not collocate with holding a discussion.",
+      "დ": "The verb 'შექმნეს' (created) fails to form the standard collocation used for conducting a discussion."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6621,7 +7141,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb 'ამოხსნა' means to solve a riddle or puzzle, which fails the semantic collocation required for drawing a conclusion ('დასკვნის გამოტანა').",
+      "გ": "The verb 'მოგვარება' means to settle or resolve an issue, which fails the lexical collocation needed for a conclusion.",
+      "დ": "The verb 'მოძებნა' means to search for or find a physical object, which fails the meaning cue for a conclusion."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6641,7 +7165,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The noun form 'გაზიარება' means to share, which does not collocate with obtaining an education.",
+      "ბ": "The noun form 'მოპოვება' means to acquire or capture, whereas 'მიღება' is the standard lexical collocation for receiving an education.",
+      "დ": "The noun form 'მიღწევა' means to achieve a goal, which fails the lexical collocation required for education."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6661,7 +7189,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The verb 'აღიარე' means to confess or admit, which fails the semantic context of following advice.",
+      "გ": "The verb 'დააზუსტე' means to clarify, which fails the meaning cue of fully implementing or taking advice.",
+      "დ": "The verb 'მოაგვარე' means to resolve an issue or problem, which fails the lexical collocation for advice."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6681,7 +7213,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The noun 'გაგება' means understanding, which fails the collocation required for earning or gaining trust ('ნდობის მოპოვება').",
+      "ბ": "The noun 'გაწევა' means to push or exert, which fails the lexical collocation for trust.",
+      "გ": "The noun 'მიღება' means receiving, which fails the required collocation for trust."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6701,7 +7237,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The noun form 'დაგეგმვას' means planning, which fails the semantic context of resolving an existing problem.",
+      "გ": "The noun form 'შეწყვეტას' means halting or discontinuing, which fails the meaning cue for handling a problem.",
+      "დ": "The noun form 'ჩაშლას' means disrupting or wrecking, which contradicts the goal of resolving a problem."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6721,7 +7261,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "„დაამთავრეს“ means „finished“. The sentence says the organization met the requests, expressed by „მოთხოვნები დააკმაყოფილეს“.",
+      "გ": "„მოახერხეს“ means „managed to do“. It needs an action to manage; requests are „დააკმაყოფილეს“ (met), not „მოახერხეს“.",
+      "დ": "„ჩაატარეს“ means „held/conducted“, used for events or procedures. Requests are met with „დააკმაყოფილეს“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6741,7 +7285,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice 'გამოხატვა' means 'expressing', which does not collocate correctly with 'რჩევის' (advice).",
+      "ბ": "Choice 'დადასტურება' means 'confirming', which fails the standard lexical pairing with 'რჩევის'.",
+      "დ": "Choice 'მოგვარება' means 'settling/solving', which fails to match the noun 'რჩევის'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6761,7 +7309,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "„მოხდენა“ means „happening/occurring“. The phrase asks us to find a solution: „გამოსავლის პოვნა“.",
+      "გ": "„შეძენა“ means „buying/acquiring“. A solution is found („პოვნა“), not purchased.",
+      "დ": "„ჩამოყალიბება“ means „formulating“. In this sentence we are looking for a way out; the expected collocation is „გამოსავლის პოვნა“."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6781,7 +7333,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice 'გაგრძელება' means 'continuing', which does not fit the collocation for spending free time.",
+      "გ": "Choice 'მოგვარება' means 'solving', which fails the lexical pairing with 'თავისუფალი დროის'.",
+      "დ": "Choice 'მომზადება' means 'preparing', which fails the standard phrase for free time."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6801,7 +7357,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice 'აღმოჩენა' means 'discovering', which does not collocate with 'მადლიერების' (gratitude).",
+      "გ": "Choice 'გაცემა' means 'giving out', which fails the idiomatic expression for expressing gratitude.",
+      "დ": "Choice 'მოგვარება' means 'solving', which is semantically incorrect for gratitude."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6821,7 +7381,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the time postposition 'შემდეგ' (after), which incorrectly contradicts the shelf life span.",
+      "ბ": "Option ბ uses the future tense verb 'დადგინდება' (will be established), which contradicts the stated shelf life.",
+      "დ": "Option დ uses the postposition 'შემდეგ' with 'რაც' indicating use after the period, violating the 3-year limit."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6841,7 +7405,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the stative verb form 'იცოდეთ' (you should know), whereas the prompt commands reading instructions.",
+      "ბ": "Option ბ introduces a universal claim about all medicines having special instructions, which is unsupported.",
+      "გ": "Option გ adds the condition 'აუცილებლობის შემთხვევაში' (if necessary), contradicting the imperative to read beforehand."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6861,7 +7429,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the preverb verb 'შეიტანეთ' (bring in/deposit), which fails the counting meaning of 'დაითვალეთ'.",
+      "გ": "Option გ uses the preverb verb 'გაიტანეთ' (take out), which contradicts the location and counting action.",
+      "დ": "Option დ uses the verb 'გადაახურდავეთ' (change money), which misinterprets the counting task 'დაითვალეთ'."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6881,7 +7453,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the noun 'ურთიერთობა' (relation/communication), failing the greeting meaning of 'მობრძანება'.",
+      "ბ": "Option ბ uses the noun 'ყოფნა' (being/presence), which does not match the arrival meaning of 'მობრძანება'.",
+      "გ": "Option გ uses the noun 'სიკეთე' (kindness), which incorrectly translates the welcome formula."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6901,7 +7477,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the imperative verb 'გაატარეთ' (let pass), which fails the safe travel wish of 'გზა მშვიდობისა'.",
+      "ბ": "Option ბ uses the modal verb form 'უნდა გადაუსწროთ' (must overtake), contradicting a peaceful journey wish.",
+      "გ": "Option გ uses the noun phrase 'სწრაფად სიარულს' (fast walking/driving), which contradicts a safe trip wish."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6921,7 +7501,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The excerpt states the cost of publishing an advertisement is 50 lari, not that the newspaper increases ad prices by 50 lari.",
+      "ბ": "The text indicates the publishing cost of an ad rather than defining the newspaper's general purpose.",
+      "დ": "The source specifies the cost of publishing an ad in the newspaper, not the price of the advertising newspaper itself."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6941,7 +7525,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The prompt states that entry for outsiders is prohibited, contradicting that everyone can enter at the end of the day.",
+      "ბ": "The sign prohibits entry for outsiders, whereas this option incorrectly extends the ban to employees.",
+      "დ": "The text restricts entry specifically for outsiders, contradicting the claim that it is forbidden for any person whatsoever."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6961,7 +7549,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The excerpt requires presenting an ID when buying tickets, but does not state that tickets and IDs are issued together.",
+      "ბ": "The text asks to present an ID during purchase, not cautioning against leaving it behind afterward.",
+      "გ": "The prompt asks to present an ID upon purchase as a requirement, rather than stating the ID itself is issued upon buying tickets."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -6981,7 +7573,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The prompt bans taking pictures, whereas this option incorrectly restricts visitor entry.",
+      "ბ": "The notice bans taking photographs. It does not say that bringing a camera inside is permitted.",
+      "გ": "The text explicitly states that taking pictures is prohibited, directly contradicting that it is permitted."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7001,7 +7597,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The prompt states sold medicine is not taken back, contradicting the idea that you can exchange it.",
+      "გ": "The source states sold medicine is not accepted back, contradicting the claim that some medicines are sold with a return guarantee.",
+      "დ": "The text strictly prohibits returning sold medicine, contradicting the claim that any medicine comes with a return guarantee."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7021,7 +7621,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა states entering the building with a cigarette is forbidden, whereas the sign means smoking itself is banned.",
+      "გ": "Option გ claims smoking is allowed, which directly contradicts the prohibition in the sign.",
+      "დ": "Option დ states buying cigarettes is possible, but the notice refers to smoking prohibition, not purchasing."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7041,7 +7645,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ tells you to continue the works carefully, but the sign only warns about ongoing work rather than instructing you to perform it.",
+      "გ": "Option გ instructs you to finish the works carefully, which fails the ongoing time cue (მიმდინარეობს) in the prompt.",
+      "დ": "Option დ tells you to start the works carefully, contradicting the ongoing nature of the repair work."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7061,7 +7669,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ suggests using electricity without restriction, which contradicts the command to save electricity (დაზოგეთ).",
+      "გ": "Option გ advises avoiding electricity use entirely, whereas the prompt asks to save it rather than shun usage.",
+      "დ": "Option დ instructs to get a permit for electricity use, which is unsupported by the instruction to conserve energy."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7081,7 +7693,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა states medicine can be bought without a prescription, directly contradicting the rule that it is not issued without one.",
+      "ბ": "Option ბ claims prescriptions are issued in every pharmacy, whereas the text regulates dispensing medicine.",
+      "გ": "Option გ states a prescription can be taken at the pharmacy, which contradicts the warning about needing one to get medicine."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7101,7 +7717,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა claims they rest for one hour per week, contradicting the schedule from 14:00 to 15:00.",
+      "ბ": "Option ბ states the break starts at three o'clock, whereas the schedule shows it begins at 14:00 (two o'clock).",
+      "გ": "Option გ claims they work without a break, which contradicts the stated break time."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7121,7 +7741,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The source text contains no time cue indicating that the prohibition is temporary.",
+      "გ": "The sign only says not to touch the exhibits. Saying that viewing is permitted does not restate that prohibition.",
+      "დ": "The source text contains no information stating that the exhibits are handmade."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7141,7 +7765,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The source text states that reader services are free, contradicting the claim that registration requires a fee.",
+      "გ": "The source text states that services are free, which contradicts the claim that paying a fee is mandatory.",
+      "დ": "The source text refers only to reader services being free and contains no information about library staff salaries."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7161,7 +7789,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The source text asks to turn off mobile phones before the play, but does not state that un-turned-off phones prevent admission.",
+      "ბ": "The source text requests turning off mobile phones, but does not state they must already be off upon arrival.",
+      "გ": "The source text requests turning off phones before the play, but does not state that phone status dictates when the play starts."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7181,7 +7813,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The source text instructs checking coats into the cloakroom before entering, contradicting the claim that entering with coats is allowed.",
+      "გ": "The source text instructs checking coats in before entering, but does not specify that viewers must enter from the cloakroom side.",
+      "დ": "The source text instructs checking coats before entering, but contains no detail about the cloakroom operating until the end of the play."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7201,7 +7837,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The source text states that posting is free only on the specified site, omitting that posting might be possible elsewhere with a fee.",
+      "ბ": "The source text states that free posting is restricted only to the specified site, contradicting the claim that it is free on any site.",
+      "გ": "The source text mentions free ad placement on a specific site, but contains no details about sites created exclusively for publishing ads."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7221,7 +7861,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice 'მაცივართან' fails because the excerpt states the speaker will get products from the refrigerator (მაცივრიდან), not wait by it.",
+      "გ": "Choice 'სალაროსთან' is incorrect because the dialogue assigns that exact spot to the other person, who is told to take a place in line there.",
+      "დ": "They have not yet joined the checkout line; one person is about to take a place there while the other gets products from the refrigerator."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7241,7 +7885,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა is incorrect because the excerpt mentions a 'სეანსზე' (screening/session), which contradicts an airport ticket office.",
+      "ბ": "Option ბ is incorrect because the excerpt mentions a 'სეანსზე' (screening/session), which contradicts a bus station ticket office.",
+      "დ": "Option დ is incorrect because the excerpt mentions a 'სეანსზე' (screening/session), which contradicts a market checkout."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7261,7 +7909,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The dialogue discusses seats in row 10 and row 12 and an upcoming performance, which contradicts the cloakroom (გარდერობში).",
+      "გ": "The conversation explicitly mentions rows and seats inside a performance space, contradicting the foyer (ფოიეში).",
+      "დ": "The dialogue occurs where seats and rows are checked before a performance begins, contradicting the entrance (შესასვლელში)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7281,7 +7933,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა (ავტოსადგომის დაცვასთან) is incorrect because the excerpt shows the dialogue is with the hotel administrator, not the parking security.",
+      "გ": "The speakers are checking in with the person explicitly identified as the hotel administrator. The manager is mentioned only for arranging lunch later.",
+      "დ": "Choice დ (ტექნიკურ პერსონალთან) is incorrect because technical staff are only met inside the room upon arrival, not for checking in."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7301,7 +7957,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the in-essive case form 'მეტროში' (in the metro), but the excerpt states they are looking for a hotel on this street ('ამ ქუჩაზე არისო').",
+      "ბ": "Option ბ uses 'მიწისქვეშა გადასასვლელთან' (at the underground passage), which is a landmark mentioned where they will see the hotel nearby, not their current meeting location.",
+      "გ": "Option გ uses 'სასტუმროს შესასვლელთან' (at the hotel entrance), but the hotel's name and exact entrance are unknown since they are still searching for it."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7321,7 +7981,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The dialogue takes place where souvenirs and jewelry replicas are sold and paid for, not in an archaeological museum displaying historical artifacts.",
+      "ბ": "The speaker is buying ready-made souvenirs and jewelry replicas rather than crafting ceramic items in a workshop.",
+      "გ": "The conversation involves purchasing ready items from a shop's vast assortment rather than manufacturing jewelry in an industrial enterprise."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7341,7 +8005,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The dialogue mentions paying for the items at a cash register (სალაროში), which contradicts borrowing books for free in a library.",
+      "ბ": "The customer is buying retail items from a shelf and paying at a cash register, rather than publishing books in a publishing house.",
+      "გ": "The customer is specifically buying dictionaries and a collection of folk fairy tales for a grandchild, which contradicts a shop specializing in souvenirs."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7361,7 +8029,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The speakers decide to enter the ticket office right away to get tickets, which contradicts standing by the theater hall.",
+      "გ": "The characters are discussing upcoming plays and planning to get tickets at the box office, not sitting inside the theater stalls (პარტერში).",
+      "დ": "The dialogue explicitly states they are reading tomorrow's playbills and deciding to go into the box office to get tickets, making the box office the destination rather than their current standing location at the playbill."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7381,7 +8053,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The customer is purchasing raw meat, a whole chicken, and cheese to take home, whereas a cafe is for consuming prepared drinks and snacks on-site.",
+      "გ": "The customer buys grocery items like meat and cheese to take away, which contradicts sitting down for a meal in a restaurant.",
+      "დ": "The dialogue mentions that a firm delivered products to the market, but the transaction of buying groceries and paying at the cash register happens at the market, not at the supplier firm itself."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7401,7 +8077,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "While the customer chooses to sit on the balcony, the dialogue as a whole takes place in a restaurant setting where tables, menus, and khinkali orders are managed.",
+      "ბ": "The presence of a menu, ordering khinkali, and discussing service times with a staff member contradict being in a private home.",
+      "გ": "Ordering from a restaurant menu and being served by staff in a table seating arrangement contradict a casual outdoor picnic."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7421,7 +8101,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the locative case form გაჩერებაზე ('at the bus stop'), which contradicts the dialogue about crossing the street at the pedestrian crossing ('ზებრაა').",
+      "ბ": "Option ბ uses the locative case form მეტროში ('in the metro'), which contradicts the dialogue establishing that they are crossing at the pedestrian crossing.",
+      "გ": "Option გ uses the locative case form მიწისქვეშა გადასასვლელთან ('at the underground crossing'), which contradicts the speaker's later realization that they are using the street-level pedestrian crossing."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7441,7 +8125,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the locative case form აფთიაქთან ('at the pharmacy'), which is a landmark mentioned on the corner rather than the starting point of the directions.",
+      "გ": "Option გ uses the locative case form სტადიონთან ('at the stadium'), which is the final destination rather than the starting metro station.",
+      "დ": "Option დ uses the locative case form შუქნიშანთან ('at the traffic light'), which is an intermediate point along the route rather than the starting station."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7461,7 +8149,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the locative case form ექთანთან ('with the nurse'), which contradicts the dialogue where the person states they called and registered at the front desk.",
+      "ბ": "Option ბ uses the locative case form ექიმთან ('with the doctor'), which contradicts the dialogue stating they telephoned the registry to sign up.",
+      "დ": "Option დ uses the locative case form რენტგენოლოგთან ('with the radiologist'), which contradicts the dialogue indicating they first need to get the registry appointment and results."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7481,7 +8173,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა uses the locative case form ბიბლიოთეკის დარბაზში ('in the library hall'), which refers to where the visitor plans to work later rather than where registration happens.",
+      "გ": "Option გ uses the locative case form წიგნების გამოფენაზე ('at the book exhibition'), which describes where new books are displayed rather than the registration process.",
+      "დ": "Option დ uses the locative case form წიგნების მაღაზიაში ('in the bookstore'), which contradicts the text establishing that this is a library registration."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7501,7 +8197,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "A nurse is mentioned as the person who will write a referral, but the speaker asks about symptoms and recommends the next step, indicating the outpatient doctor.",
+      "გ": "Option გ uses the locative case form ექიმ რადიოლოგთან ('with the radiologist doctor'), which contradicts the nurse's statement that she is writing a referral to that specialist.",
+      "დ": "Option დ uses the locative case form სასწრაფოს ექიმთან ('with the emergency doctor'), which contradicts the text stating the patient was advised to turn to the outpatient clinic."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7521,7 +8221,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The mother is away collecting the cake; the birthday guest is speaking with the aunt who is asked to open the door.",
+      "გ": "The friends have not arrived yet and are expected at six, so they are not the person being addressed now.",
+      "დ": "The neighbor baked the cake, but the speaker addresses the listener as „მამიდა“ (aunt) and asks her to open the door."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7541,7 +8245,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The dialogue begins with the speaker having already found a ticket and looking at the program, making the ticket-getting time incorrect.",
+      "გ": "The speakers are currently planning to enter the hall and take their seats before the concert starts, so the concert has not begun yet.",
+      "დ": "The speakers discuss going to someone's place after the concert, and one replies it is too late, which occurs before the event rather than during the intermission."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7561,7 +8269,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The dialogue concerns planning a trip and handling passports and tickets at a travel agency, not checking in at an airport registration desk.",
+      "ბ": "The customer is submitting a passport to a travel agency for tour arrangements and plane tickets, not buying tickets at a box office.",
+      "გ": "The conversation takes place at a travel agency where tour packages and plane tickets are discussed, not at a passport office."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7581,7 +8293,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The department head explicitly tells the visitor to put the documents in a folder and hand them to the secretary, not to leave them with the secretary at this point.",
+      "გ": "The dialogue states that the commission will review the documents in a week, not that the documents are being submitted to a commission member.",
+      "დ": "The text refers to the head of the department and a competition vacancy in an office setting, not an independent contest organizer."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7601,7 +8317,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The conversation involves purchasing medicine and paying at the cash desk, which takes place in a pharmacy rather than a doctor's examination room.",
+      "გ": "The customer asks about getting medicines without a prescription and pays for them, which occurs in a pharmacy rather than a clinic reception.",
+      "დ": "The customer asks about obtaining medicines and receives a prescription remedy, while the cash desk is only where the money is paid."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7621,7 +8341,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა is incorrect because the passage explicitly states its old name, mentioning it was referred to as Shuris Tsikhe in historical sources.",
+      "გ": "Choice გ contradicts the excerpt, which notes that the fortress was fortified with strong walls during David the Builder's reign, not destroyed during Mongol rule.",
+      "დ": "Choice დ is contradicted by the text, which states the name 'Narikala' was given during the Mongol domination, whereas David the Builder's reign saw the fortress expand."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7641,7 +8365,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა is incorrect because the passage states the parking lot is designed for 370 cars, contradicting the claim that it holds any number of cars.",
+      "გ": "Option გ is incorrect because the text explicitly states that using the parking lot is paid, contradicting the claim that it is free.",
+      "დ": "Option დ is incorrect because the excerpt states the airport was named after Shota Rustaveli in 2015, not at the time of its construction."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7661,7 +8389,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The passage places 16 stations on the Gldani–Varketili line and 7 on the Saburtalo line, not all 23 on one line.",
+      "გ": "The passage says most stations are deep underground, not only a small number.",
+      "დ": "The passage gives a 2.5-minute interval during rush hour, not four minutes."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7681,7 +8413,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Choice ა contradicts the passage detail stating that its chemical properties and composition do not change.",
+      "ბ": "Choice ბ contradicts the statement that Borjomi differs from many other mineral waters by not managing to cool in the ground.",
+      "გ": "Choice გ is excluded by archaeological evidence proving that Borjomi was used not only for drinking but also for baths."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7701,7 +8437,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The passage states that the Mtkvari originates in Turkey (რომელიც სათავეს თურქეთში იღებს), contradicting the claim that it originates on Georgian territory.",
+      "გ": "The text notes that the Mtkvari is fed by snow, rain, and groundwater (თოვლით, წვიმითა და მიწისქვეშა წყლებით საზრდოობს), contradicting the claim that it is fed primarily by its tributaries.",
+      "დ": "The excerpt states that water abundance characterizes it in spring while water scarcity occurs in winter and summer (გაზაფხულზე მას წყლის სიუხვე ახასიათებს, ზაფხულსა და ზამთარში – წყლის სიმცირე), contradicting the claim that it is high-water at any time of year."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7721,7 +8461,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The text states that Professor Andrei Krasnov headed the garden's development, not Iason Gordezian, who made a special contribution.",
+      "გ": "Only 104 of the garden's more than 2,000 plant species are identified as Caucasian in the passage; that is not a majority.",
+      "დ": "The passage lists tourism alongside decorative gardening, plant protection, and eco-education, without naming it the ultimate function."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7741,7 +8485,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The text explicitly states that Tbilisi has an important transit function now just as it did in ancient times.",
+      "გ": "The passage discusses Tbilisi's multi-ethnic population and historical role, but never mentions its population size compared to other cities.",
+      "დ": "The text mentions that churches of different faiths stand side by side due to the kings' loyal policy, but does not claim all temples were built by royal initiative."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7761,7 +8509,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The passage explicitly states that the Black Sea does not have large and small tides, contradicting this option.",
+      "გ": "The text states that the peculiar climate actually helps cultivate subtropical plants in this region rather than making it difficult.",
+      "დ": "The passage states that winters are warm and summers are cool in most of western Georgia due to the sea."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7781,7 +8533,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The text explicitly states that wine-making in qvevri in Georgia began 8 thousand years ago, contradicting the claim that it is undetermined.",
+      "ბ": "UNESCO recognized the unique method of wine-making in qvevri as ancient and gave it world cultural heritage status, making it known to the world.",
+      "გ": "The passage states that making a qvevri is a difficult and time-consuming process, directly contradicting this statement."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7801,7 +8557,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The text lists khashlama and chakapuli as traditional dishes of Kakheti, not Adjara.",
+      "ბ": "The passage states that Adjarian cuisine features dairy products and Kakhemian cuisine features dishes like mtsvadi, khashlama, and chakapuli.",
+      "დ": "The text highlights various regional preferences like meat in eastern Georgia and dairy in Adjara, rather than claiming Georgian cuisine is predominantly vegetarian."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7821,7 +8581,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Choice ბ is incorrect because the passage explicitly states their age was determined to be 1.8 million years (დადგინდა მათი ასაკიც – 1,8 მილიონი წელი).",
+      "გ": "Choice გ contradicts the text, which states that the discovery disproved the prior belief that the earliest humans came to Eurasia from Africa.",
+      "დ": "Choice დ is contradicted by the text, which states that archaeological excavations here have been ongoing since 1936 (არქეოლოგიური გათხრები აქ 1936 წლიდან მიმდინარეობს)."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7841,7 +8605,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The passage states that there are eight such distinguished parks in the world, contradicting the claim that it was built first in Shekvetili.",
+      "ბ": "The text states that the park covers 60 hectares in total (18 plus 42), not just 42 hectares of Shekvetili's territory.",
+      "გ": "The excerpt specifies that the thousand-year-old exotic plants were imported from all five continents of the world, not found only in Georgia."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7861,7 +8629,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "Option ა is incorrect because the text states that a wall with 28 towers surrounds Sighnaghi, contradicting the claim that only a small part remains.",
+      "ბ": "Option ბ is incorrect because the text explicitly notes that the town has survived in almost the exact same form as 200 years ago, meaning it has not lost its old appearance.",
+      "დ": "Option დ is incorrect because the text states that Sighnaghi was formed as a town during the time of King Erekle II, not that it was given the name Sighnaghi then."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7881,7 +8653,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "Option ბ is contradicted by the passage, which states that there are state, cultural, and public institutions located there, not exclusively cultural ones.",
+      "გ": "Option გ is incorrect because the excerpt specifies that intensive development began in 1860 and buildings were added gradually, rather than all being built in the 1860s.",
+      "დ": "Option დ contradicts the text, which explicitly states that intensive development began in 1860, while the name Rustaveli was given in 1918."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7901,7 +8677,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The excerpt states only that architect Giovanni Scuderi designed the 1847–1851 theater and caravansary buildings, not that he is the architect of most surviving buildings.",
+      "გ": "The text mentions specific 19th-century buildings like the Art Museum and Scuderi's structures, but does not state that 19th-century buildings predominantly adorn the square today.",
+      "დ": "The passage states that the plans were drawn by Vakhushti Batonishvili by the late 18th century, while the 1930s involved demolishing old buildings for reconstruction."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7921,7 +8701,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The text states that the water's unique healing properties were determined through research, contradicting the claim that they remain undetermined.",
+      "გ": "The excerpt explicitly notes that 65 sulfur baths existed in the 13th century and most are preserved today, contradicting this claim.",
+      "დ": "The text mentions that most of the sulfur baths from the 13th century are preserved to this day, contradicting their destruction."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7941,7 +8725,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The text states that Tbilisi was in fifth place in the Russian Empire by the number of subscribers, not first.",
+      "გ": "The passage notes that the automatic station was installed by the firm \"Ericsson,\" while Prince Giorgadze only laid a telephone line from his office.",
+      "დ": "The excerpt states that the telephone only started working in Tbilisi in 1882 and expanded gradually, contradicting universal use from the very beginning."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7961,7 +8749,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The passage states that the horse-drawn tram (\"konka\") was the first rail transport on Tbilisi streets, and other transport types appeared later.",
+      "ბ": "The text explicitly states that the new transport became a source of profit for foreign entrepreneurs, not Georgian ones.",
+      "დ": "The excerpt notes that the tram stop was regulated by a ticket seller, not by the passengers' wishes."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -7981,7 +8773,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ბ": "The text states Anton Kldiashvili only published a notice about creating a model and urged others to build a plane, as the public was uninterested.",
+      "გ": "The excerpt explicitly states that Shalva Eristavi built a similar aircraft in 1835 but failed to make it fly.",
+      "დ": "The text mentions a single notice published in 1911 in \"Sakartvelos Gazeti,\" rather than frequent publications about aviation history."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"
@@ -8001,7 +8797,11 @@
       }
     ],
     "reasoning_en": "This option is marked as correct in the supplied official bank file; the app preserves that marking as its answer baseline.",
-    "option_explanations": {},
+    "option_explanations": {
+      "ა": "The passage states that the European-type garden did not resemble previously existing gathering places, contradicting this claim.",
+      "გ": "The text states that Otto Simonson lived and worked in Tbilisi for a long time, contradicting the claim that he visited rarely.",
+      "დ": "The excerpt notes that Simonson's name is connected to many buildings and specific structures like pavilions and a palace, not just a single building."
+    },
     "checks": [
       "official_key",
       "pdf_crosscheck"

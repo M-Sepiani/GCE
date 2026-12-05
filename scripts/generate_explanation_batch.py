@@ -112,6 +112,8 @@ def validate_response(raw: str, records: list[dict[str, Any]]) -> dict[str, dict
                 raise ValueError(f"{record['id']} option {label}: reason must be text or null")
             if sentence_count(reason) not in (1, 2):
                 raise ValueError(f"{record['id']} option {label}: reason must be one or two sentences")
+            if len(reason.split()) > 50:
+                raise ValueError(f"{record['id']} option {label}: reason must be 50 words or fewer")
             clean[label] = reason.strip()
         normalized[record["id"]] = clean
     return normalized
@@ -154,10 +156,16 @@ def build_prompt(batch: dict[str, Any]) -> str:
     return (
         "Draft distractor explanations for the questions below. The marked official answer is immutable; "
         "do not reconsider or change it. Use only the quoted source excerpt for factual claims. "
-        "Write one or two short plain-English sentences per incorrect option. Name the specific distractor "
-        "and the fact, rule, date, place, or grammatical reason that makes it wrong. Do not write a generic "
-        "sentence saying only that another answer is correct. If the excerpt cannot establish why an option "
-        "is wrong, return null for that option. Return JSON exactly as {\"items\":[{\"id\":\"...\","
+        "Write one or two short plain-English sentences per incorrect option, at most 50 words total. "
+        "For Georgian-language items, name the specific grammatical contrast (such as case, verb form, "
+        "tense, agreement, pronoun, conjunction, or word order) only when supported by the question text. "
+        "For each wrong choice, identify its actual form and the grammatical role or time/meaning cue it "
+        "fails in this sentence. Do not use vague statements like 'does not fit the clause structure' or "
+        "'has the wrong case' without naming the required role and the relevant verb or phrase. For "
+        "reading-comprehension items, name the passage detail that contradicts or excludes the distractor. "
+        "Name the specific distractor and why it does not fit. Do not write a generic sentence saying only "
+        "that another answer is correct. If the excerpt cannot establish a specific reason, return null. "
+        "Return JSON exactly as {\"items\":[{\"id\":\"...\","
         "\"options\":{\"wrong Georgian option label\":\"reason or null\"}}]}. Include every requested ID "
         "and every listed wrong option, with no correct options.\n\nSOURCE:\n"
         + json.dumps(source_context, ensure_ascii=False)
