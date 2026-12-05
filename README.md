@@ -69,15 +69,41 @@ Run the app from the repository directory using `npm run dev`, then open the loc
 
 The owner-confirmed exam format has three sections: Georgian language, history of Georgia, and fundamentals of law. The supplied bank contains 600 multiple-choice questions, 200 in each section, with four options per question. The real exam simulator samples 10 questions from each section (30 total), in language, history, law order. It allows 20 minutes per section (60 minutes total); the learner must score at least 7 of 10 in every section to pass. Study and Practice are untimed by default.
 
-## Study features
+## Explore the app
 
-- Dashboard with section progress and an undetermined-answer counter.
-- Paginated Study bank, with up to 10 questions per page and filters for unseen, missed, bookmarked, and undetermined questions.
-- Short Course lessons, Tips and Tricks, and a mistake notebook.
-- Untimed Practice sets and a Real Exam simulator with the section timers and pass threshold above.
-- Result reviews that show all options and identify the learner's choice and the correct answer when determined.
-- Local progress export and import.
-- Light and dark themes; Georgian type is bundled with the app.
+Each area has a focused job: learn from the supplied question bank, practise the material you miss, and check readiness in the timed format.
+
+### Dashboard
+
+See how many questions you have reviewed in each exam section, along with an undetermined-answer count and a suggested next step. A readiness estimate based on determined questions offers a rough guide to your progress. Use the dashboard to decide where to spend your next study session.
+
+### Study bank
+
+Browse the Georgian questions by section, search by question text or ID, and filter for unseen, missed, bookmarked, or undetermined items. The bank shows up to 10 questions per page, with the supplied marked answer and source details for determined items. Use bookmarks to keep questions you want to revisit.
+
+### Course
+
+Study short lessons built around concepts and wording that appear in the bank. Lessons link to the questions they help explain and include source information, so you can focus on the material most relevant to this exam.
+
+### Tips and Tricks
+
+Review recurring question templates and frequently used Georgian words measured in the bank. The answer-position counts describe the supplied answer markings; they are not a reliable guessing strategy.
+
+### Practice
+
+Take untimed quizzes for one section at a time, choosing 10 questions, 20 questions, or the full section. Questions appear one at a time. Practice is for learning: when a source-backed explanation is available, a wrong choice can show its reason immediately.
+
+### Real Exam
+
+Try a timed simulation with 10 random bank questions in each section, in language, history, law order. Each section has 20 minutes, and you need at least 7 correct in every section to pass. Answers are held until the exam is over; the final review shows every option, your choice, and the correct answer when determined.
+
+### Mistake notebook
+
+Find questions you previously answered incorrectly and review them again. Its simple spaced-review schedule prioritizes missed questions that are due for another look.
+
+### Settings
+
+Switch between light and dark themes, export or import your local study progress, or reset it on this device. Progress remains in this browser unless you export it and move the backup yourself.
 
 Questions shown by the app come from the supplied bank. The Georgian question and option text is kept as provided; English glosses and transliteration are learning aids and do not replace the official text.
 
@@ -87,7 +113,7 @@ The owner confirmed that all three supplied question banks contain marked answer
 
 English reasons for incorrect Georgian-language options are AI-assisted learning explanations based on the question text, its options, the marked answer, and relevant passage context. They are not an official answer explanation key and may still contain errors. Treat them as study aids, not as a substitute for the Georgian source text or a qualified teacher's guidance.
 
-Questions whose answer is undetermined remain in every mode, including the Real Exam. The app displays **“The answer to this question has not been determined yet.”**, does not reveal a correct answer or wrong-option explanation for that question, and counts it as ungraded. A section result can be pending when ungraded questions could affect whether the 7/10 threshold is met.
+Questions whose answer is undetermined remain in every mode, including the Real Exam. The app displays: "The answer to this question has not been determined yet." It does not reveal a correct answer or wrong-option explanation for that question, and counts it as ungraded. A section result can be pending when ungraded questions could affect whether the 7/10 threshold is met.
 
 This project is an unofficial study aid. The official SDA question bank and current exam rules take precedence. Review records that need attention in `docs/needs_review.md` and `docs/answer_conflicts.md`; preserve the supplied answer baseline unless the project owner decides otherwise. See `docs/verification_report.md` for the scope and limits of answer checks.
 
