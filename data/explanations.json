@@ -10,6 +10,26 @@
         "ბ": "A candidate must be at least 40; 35 is below that minimum.",
         "დ": "Being an adult is not enough; the Constitution requires age 40."
       }
+    },
+    "HIST-001": {
+      "source_registry_id": "georgian-national-museum-dmanisi-discovery",
+      "retrieved": "2026-12-04",
+      "locator": "Paragraph beginning ?The remains of ancient man were first discovered in Dmanisi in 1991? (museum article, paragraph 4).",
+      "options": {
+        "ა": "The Georgian National Museum identifies Dmanisi as the site where the ancient human remains were discovered; Shulaveri is not the site named by the source.",
+        "გ": "The Georgian National Museum identifies Dmanisi as the discovery site, not Trialeti.",
+        "დ": "The source places the discovery at Dmanisi; Bolnisi is not the site named for these remains."
+      }
+    },
+    "HIST-002": {
+      "source_registry_id": "georgian-national-museum-dmanisi",
+      "retrieved": "2026-12-04",
+      "locator": "Dmanisi Museum-Reserve section, PDF p. 10 (printed p. 3)",
+      "options": {
+        "ა": "One million years is incorrect because the Dmanisi hominin remains are officially dated much earlier at approximately 1.8 million years ago according to the museum brochure.",
+        "გ": "Two point three million years is incorrect because official museum documentation dates the Dmanisi hominin remains significantly later at approximately 1.8 million years ago.",
+        "დ": "Two point nine million years is incorrect because the Georgian National Museum brochure dates the Dmanisi hominin remains to approximately 1.8 million years ago."
+      }
     }
   }
 }

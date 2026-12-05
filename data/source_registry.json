@@ -160,6 +160,16 @@
       "url": "https://museum.ge/files/broshurebi/brochure_-_geo.pdf",
       "retrieval_date": "2026-12-04",
       "locator": "Dmanisi Museum-Reserve section, PDF page 10 (printed page 3)"
+    },
+    {
+      "id": "georgian-national-museum-dmanisi-discovery",
+      "title": "Georgian National Museum: Dmanisi discoveries",
+      "type": "official museum article",
+      "authority": "Georgian National Museum article reporting the Dmanisi human remains and hominid finds.",
+      "local_path": null,
+      "url": "https://museum.ge/index.php?event_id=710&m=330",
+      "retrieval_date": "2026-12-04",
+      "locator": "Paragraph beginning ?The remains of ancient man were first discovered in Dmanisi in 1991? (museum article, paragraph 4)."
     }
   ]
 }
