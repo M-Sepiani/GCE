@@ -6,7 +6,7 @@ An unofficial, browser-based study aid for the Georgian citizenship test. It is 
 
 Open the published GitHub Pages site:
 
-**[https://m-sepiani.github.io/Georgian-Citizenship-Test/](https://m-sepiani.github.io/Georgian-Citizenship-Test/)**
+**[https://m-sepiani.github.io/GCE/](https://m-sepiani.github.io/GCE/)**
 
 No installation or account is needed. The site opens in a desktop or mobile browser. Progress is stored locally in that browser, so it does not automatically sync to another browser or device. Use the app's export/import controls to transfer a progress backup.
 
@@ -25,8 +25,8 @@ The runnable frontend and its npm scripts are currently on the `app/exam-simulat
 1. Open PowerShell and clone the app branch:
 
    ```powershell
-   git clone --branch app/exam-simulator --single-branch https://github.com/M-Sepiani/Georgian-Citizenship-Test.git
-   Set-Location Georgian-Citizenship-Test
+   git clone --branch app/exam-simulator --single-branch https://github.com/M-Sepiani/GCE.git
+   Set-Location GCE
    ```
 
 2. Create and activate a Python environment, then install the PDF dependency used by data validation:
