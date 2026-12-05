@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - app/exam-simulator
   workflow_dispatch:
 
 permissions:
