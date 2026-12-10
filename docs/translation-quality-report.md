@@ -9,7 +9,7 @@ Generated and validated on 2026-12-10 for the localization feature branch.
 | English question/option translations | 600 questions | 0 |
 | Persian question/option translations | 600 questions | 0 |
 | Persian existing wrong-option explanations | 609 option explanations across 203 questions | 0 |
-| Persian UI, lesson, glossary, and source-title messages | 276 of 276 messages | 0 placeholder/number flags |
+| Persian UI, lesson, glossary, and source-title messages | 277 of 277 messages | 0 placeholder/number flags |
 | Human-reviewed overrides | 3 English question records, 13 Persian question records, 18 Persian explanation records | applied during validation and loading |
 
 The review pass used visible Georgian and approved English/source explanations to resolve flagged content. Corrections live in separate manual override files and take precedence over generated records. The validator now reports zero remaining issues after including overrides. It checks source hashes, option keys, empty fields, suspicious length ratios, numeric values and dates, unmatched Georgian fragments, and explicit answer cues.
@@ -25,7 +25,7 @@ The Persian explanation resource has exactly the current 609 source option keys;
 
 ## Verification
 
-- `npm run validate:data` and `npm run validate:translations`: passed on the feature snapshot; 600 questions, 600 English glosses, 600 Persian glosses, 609 Persian explanation translations, and 276 UI/content strings validated with zero translation review flags. Existing audit scripts regenerated their reports without producing tracked changes.
+- `npm run validate:data` and `npm run validate:translations`: passed on the feature snapshot; 600 questions, 600 English glosses, 600 Persian glosses, 609 Persian explanation translations, and 277 UI/content strings validated with zero translation review flags. Existing audit scripts regenerated their reports without producing tracked changes.
 - `npm test`: passed, 22 tests across exam logic, translation display, timed exam behavior, language persistence, RTL attributes, navigation order, placeholders, fallback behavior, and localized glossary popups.
 - `npm run build`: passed. Vite reports a large JavaScript chunk (about 2.16 MB uncompressed, 457 KB gzip), which is a performance warning rather than a build failure.
 - Tracked-file secret scan: passed. Runtime source contains no Gemini endpoint or API-key header; the key is read only by offline scripts.
