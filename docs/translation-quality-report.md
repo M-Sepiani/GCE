@@ -25,10 +25,18 @@ The Persian explanation resource has exactly the current 609 source option keys;
 
 ## Verification
 
-- `npm run validate:data` and `npm run validate:translations`: passed structural checks; official question/answer data and the existing explanation source were not edited.
+- `npm run validate:data` and `npm run validate:translations`: passed on the feature snapshot; 600 questions, 600 English glosses, 600 Persian glosses, 609 Persian explanation translations, and 277 UI/content strings validated with zero translation review flags. Existing audit scripts regenerated their reports without producing tracked changes.
 - `npm test`: passed, 20 tests across exam logic, translation display, timed exam behavior, language persistence, RTL attributes, navigation order, placeholders, and fallback behavior.
-- `npm run build`: passed. Vite reports a large JavaScript chunk (about 2.14 MB uncompressed, 450 KB gzip), which is a performance warning rather than a build failure.
+- `npm run build`: passed. Vite reports a large JavaScript chunk (about 2.16 MB uncompressed, 456 KB gzip), which is a performance warning rather than a build failure.
 - Tracked-file secret scan: passed. Runtime source contains no Gemini endpoint or API-key header; the key is read only by offline scripts.
-- Browser visual checks at portrait, landscape, tablet, and desktop widths were not completed. The user reports installing Playwright MCP, but this session exposes no Playwright MCP tool, the Node REPL helper fails to start because its default directory is unavailable, and the worktree has no Playwright package installed.
+- Integrity check on 2026-12-10: no diffs in `data/explanations.json`, `data/questions.json`, `data/answers.json`, `data/official_key.json`, or files under `questions/`.
+
+## Browser and suggestion follow-up (2026-12-10)
+
+- Playwright MCP is exposed in this session, but navigation to the feature checkout's Vite server timed out at both `http://127.0.0.1:5173/` and `http://192.168.146.240:5173/`, even while Vite reported listening on `0.0.0.0`. The Windows Chrome session also reported `ERR_CONNECTION_TIMED_OUT` for both addresses. This points to browser/workspace network isolation; it is not evidence that the page rendered correctly.
+- As a fallback explicitly allowed by the task, Computer Use inspected the Windows Chrome page. It showed only the connection error, so no page-level visual, accessibility, interaction, console, overflow, or screenshot checks were completed. Phone portrait, phone landscape, tablet, and desktop remain unchecked.
+- The requested Georgian word popups are not implemented. The checked glossary files contain seven generic English UI terms and Persian equivalents, but no Georgian words or morphemes with reviewed meanings. No meanings were added because there is no verified entry source to support them.
+- Offline pronunciation is unavailable in the checked Windows speech environment: `System.Speech` listed only Microsoft Zira (`en-US`), with no Georgian voice. Browser speech synthesis could not be inspected because both browser routes failed to reach the app. A practical alternative is to add reviewed Georgian audio recordings or a vetted bundled offline Georgian TTS voice after one is selected and licensed; no online translation or speech service was called.
+- Exam translation, answer-hiding, drawer focus/Escape behavior, settings navigation position, answer-not-determined labels, Georgian/Persian mixing, Latin digits, timers, scores, and responsive layouts were not browser-verified in this run. Existing unit tests cover only the behaviors named in their test suite and do not replace these browser checks. No screenshots were captured.
 
 Machine translation may still miss context or nuance even when validators pass. Review the flagged entries before relying on them for study; Georgian remains visible alongside every question gloss.
