@@ -2,6 +2,7 @@ import { useState } from 'react';
 import english from '../data/translations/en.json';
 import persian from '../data/translations/fa.json';
 import persianExplanations from '../data/translations/fa.explanations.json';
+import { t } from './i18n';
 
 type Locale = 'en' | 'fa';
 type Props = {
@@ -26,7 +27,7 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
 
   return <div className="translation-aid">
     <button type="button" className="translation-toggle" aria-expanded={open} aria-controls={`translation-${questionId}`} disabled={disabledForExam || !hasGloss} onClick={() => setOpen(value => !value)}>
-      {open ? (language === 'fa' ? 'پنهان‌کردن ترجمه' : 'Hide translation') : (language === 'fa' ? 'ترجمه' : 'Translate')}
+      {open ? (language === 'fa' ? 'پنهان‌کردن ترجمه' : t('Hide translation', language)) : (language === 'fa' ? 'ترجمه' : t('Translate', language))}
     </button>
     {disabledForExam && <span className="translation-note">{language === 'fa' ? 'ترجمه در آزمون زمان‌دار غیرفعال است.' : 'Translation is disabled during the timed exam.'}</span>}
     {!hasGloss && <span className="translation-note">{language === 'fa' ? 'ترجمه‌ای موجود نیست.' : 'Translation unavailable.'}</span>}

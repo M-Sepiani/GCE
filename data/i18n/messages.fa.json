@@ -1,0 +1,705 @@
+{
+  "metadata": {
+    "language": "fa",
+    "direction": "rtl",
+    "digits": "Latin",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "fa-messages-v1",
+    "generated_at": "2026-12-10T12:33:42.471153+00:00",
+    "source_file": "data/i18n/messages.en.json"
+  },
+  "messages": {
+    "m_ac73f8088026": {
+      "translation": "پاسخ رسمی:",
+      "source_hash": "ac73f808802673f83032d3c4e832c8ab969d9365debda05ceccb03d0afd9246c"
+    },
+    "m_c707ee4ecc24": {
+      "translation": "منبع:",
+      "source_hash": "c707ee4ecc24044266322a90cf1a23752824f57a628facc169ddbe215ada4adb"
+    },
+    "m_1b7ec655c320": {
+      "translation": "| بازیابی شده",
+      "source_hash": "1b7ec655c320804766ddde2d05f86a5879cd26c7757074ac4c21b460bb522e6e"
+    },
+    "m_5bf4a92fb60d": {
+      "translation": "انتخاب شما",
+      "source_hash": "5bf4a92fb60d2717ad121c4d4630925427f6594ded43ec50a6dfa1c8c30065aa"
+    },
+    "m_fb019d338b43": {
+      "translation": "پاسخ صحیح",
+      "source_hash": "fb019d338b4305efe54477d99324fd5bf8d81299562d3f09a344ea259568ff76"
+    },
+    "m_adceb15c665f": {
+      "translation": "پاسخ شما:",
+      "source_hash": "adceb15c665f2cad310bd1211db8fe7a0ddf9d827d1020133ae8b42678ab9d66"
+    },
+    "m_4d659fb1085d": {
+      "translation": "پاسخ صحیح:",
+      "source_hash": "4d659fb1085d715b616bf45d04aea0f93daccb005f2937e00c038d5f82cf9445"
+    },
+    "m_68ea210ef52b": {
+      "translation": "پاسخ این سوال هنوز مشخص نشده است.",
+      "source_hash": "68ea210ef52bf9a886ecb1ced666688062c42012f8bea14f66a5bd5e05293540"
+    },
+    "m_e6b7eeab9914": {
+      "translation": "صفحات سوال",
+      "source_hash": "e6b7eeab9914ca33933421b0231244dec38d7dd2a13e41296e89ec027cfc2ff0"
+    },
+    "m_a57b08a480b8": {
+      "translation": "قبلی",
+      "source_hash": "a57b08a480b822a0a572b993391c292ede593bf8000b406675b180bbb16260fa"
+    },
+    "m_0a30a815d67d": {
+      "translation": "صفحه",
+      "source_hash": "0a30a815d67d7dd2018fe18f4e995a26f3b753369cd4327e9b6034b50a2cd153"
+    },
+    "m_28391d3bc64e": {
+      "translation": "از",
+      "source_hash": "28391d3bc64ec15cbb090426b04aa6b7649c3cc85f11230bb0105e02d15e3624"
+    },
+    "m_17d5efa695de": {
+      "translation": "سوالات",
+      "source_hash": "17d5efa695de036a7acb616c0b2c4db21b71f34962c3a1ecfa3ed77ef97d7822"
+    },
+    "m_1ff57a29d7c9": {
+      "translation": "بعدی",
+      "source_hash": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858"
+    },
+    "m_99904db30de4": {
+      "translation": "بستن ناوبری",
+      "source_hash": "99904db30de4a2a32ee6672a99e77e79c482d4e188860695723d3dd306749879"
+    },
+    "m_bbc0da211fda": {
+      "translation": "شهروندی (საქართველოს მოქალაქეობა) گرجستان",
+      "source_hash": "bbc0da211fda3063434cb53f91b5878576f72ca841bb562787626c10ea3ba52d"
+    },
+    "m_03041bd83d07": {
+      "translation": "همراه مطالعه",
+      "source_hash": "03041bd83d0796656df4cf98e7fc11e145a9ad6a53cc09fc4e26fd03b4b791e3"
+    },
+    "m_56b4540331ce": {
+      "translation": "یادگیری",
+      "source_hash": "56b4540331ceec4855ac59a3387173aa3a8ed967e5fb3f335d580e8dd5e9317d"
+    },
+    "m_67b696468610": {
+      "translation": "پیشخوان",
+      "source_hash": "67b696468610b879ed7f224dbf6b0861f27e39d20454cb9d7af1ec52d3e5eeaa"
+    },
+    "m_50fd754a666a": {
+      "translation": "بانک سوالات",
+      "source_hash": "50fd754a666af7e1950c4f6008d92e54f0a3cf35a152850e6bcf818f15129d47"
+    },
+    "m_2096cefba06a": {
+      "translation": "دوره",
+      "source_hash": "2096cefba06a32ba5c67955490d391a5a98442e61f63865f39659c25f52f2426"
+    },
+    "m_4f03116c3384": {
+      "translation": "نکات و ترفندها",
+      "source_hash": "4f03116c33841fc6ecae7b7071b1e3e0396fb8e42c0bf079b3fa9c885a25c01b"
+    },
+    "m_428bc75ca8b3": {
+      "translation": "دفترچه اشتباهات",
+      "source_hash": "428bc75ca8b38183b3422c743029f9543c2ce3bf450e64862018c97793c2d805"
+    },
+    "m_d3857b12b4ce": {
+      "translation": "تمرین",
+      "source_hash": "d3857b12b4cea2bc5d8ea0b8c2ce9cc3d5dc426e0bf3ea06394ddb906e6d60a0"
+    },
+    "m_b55240533c49": {
+      "translation": "آزمون واقعی",
+      "source_hash": "b55240533c491741334f35f92306ac2c39a80a0162bd59ec74e9af88461b72bf"
+    },
+    "m_74a883a037bc": {
+      "translation": "تنظیمات",
+      "source_hash": "74a883a037bc227f91891ab654a753d3a99f31ab06ae5b5d2b6e594a692b41f8"
+    },
+    "m_1dd0274b2e23": {
+      "translation": "نامشخص",
+      "source_hash": "1dd0274b2e23d9f77bb3fd04ce1cda04b055a4208adef56b11331eb84a88edf3"
+    },
+    "m_5820aaae33b0": {
+      "translation": "کمک‌درسی غیررسمی.",
+      "source_hash": "5820aaae33b00b0ed8449d76a126cec5ae13a0b12b392155d46cdc2a2857b370"
+    },
+    "m_8e33fd67ad9c": {
+      "translation": "فایل‌های آزمون ارائه شده مبنای پاسخ‌ها هستند.",
+      "source_hash": "8e33fd67ad9c1be4062780391856d6cfd2297a1005b67ff8b390314857531d5a"
+    },
+    "m_0ed77fd2619b": {
+      "translation": "باز کردن ناوبری",
+      "source_hash": "0ed77fd2619ba8ab3e1cce72c8e61d887d551ca1220164b88ab1aa66bba7177d"
+    },
+    "m_ade5400f2170": {
+      "translation": "ذخیره‌شده روی این دستگاه",
+      "source_hash": "ade5400f2170d79f7ea73f31931d0061eab6a8f1245a9724a8831f49a4d16ff2"
+    },
+    "m_6026719f081a": {
+      "translation": "تغییر تم",
+      "source_hash": "6026719f081a8f347126811d4076f41b445d5f7c2e329e72bf7cfc0decfa2e74"
+    },
+    "m_5ec6a8901b9c": {
+      "translation": "آمادگی شما",
+      "source_hash": "5ec6a8901b9c644f0333acf1d71aadf9c4a12a004933ac2be07edaf5e7684e3a"
+    },
+    "m_2b5ee52e6286": {
+      "translation": "اعتماد به نفس بسازید،",
+      "source_hash": "2b5ee52e6286be75fe5a7ed2f14b18a6cd497033a2e3443fee023fc42f4f4004"
+    },
+    "m_9f465f5f8d5c": {
+      "translation": "هر بار یک سوال.",
+      "source_hash": "9f465f5f8d5cf9688942ccefb6d935c25f8249f65e06a6511c3c666d284a3cf6"
+    },
+    "m_1447a26a652b": {
+      "translation": "روی بانک سوالات رسمی کار کنید، سپس آمادگی خود را در یک آزمون زمان‌دار بسنجید.",
+      "source_hash": "1447a26a652bc86d5d509252d4ada7da23eea656a13ec5059c61756ff8afdbb1"
+    },
+    "m_7e412fd41461": {
+      "translation": "ادامه مطالعه",
+      "source_hash": "7e412fd41461322fd7a25aea5d1e482fba7ad088a10b057d609ecdede86a7625"
+    },
+    "m_b9fe439e861a": {
+      "translation": "شروع آزمون واقعی",
+      "source_hash": "b9fe439e861a9eb6d97304c6d53423ff0b35e623f81aea53cb80a55422ea1e8a"
+    },
+    "m_c02669f40496": {
+      "translation": "گرجستان (Georgia)",
+      "source_hash": "c02669f404961c27082116f6847ae6f3f4903509cd3575ab1dedede7ce50c6d5"
+    },
+    "m_b541a9a96d56": {
+      "translation": "سوالاتی را که اهمیت دارند بیاموزید",
+      "source_hash": "b541a9a96d569904ab5cb18322f8a922ad3bd1d089e7a4d3c20ec7741f2b4950"
+    },
+    "m_433a720b7e1d": {
+      "translation": "پیشرفت شما",
+      "source_hash": "433a720b7e1d3cf6c54170cf42434922c2cd7b489b4bb596f950e1ca83aca9d1"
+    },
+    "m_147927353436": {
+      "translation": "تمرین زمان‌سنج ندارد. فقط حالت آزمون واقعی دارای زمان‌سنج است.",
+      "source_hash": "147927353436d8101bcfee86f4c279a3d98308a09b816cfdf2ca1ac83057f168"
+    },
+    "m_a32ffd966ea6": {
+      "translation": "مشاهده بانک سؤالات",
+      "source_hash": "a32ffd966ea6648a765bc8a34bf92336cf909e16ddc9651407d0a8983a40a0e3"
+    },
+    "m_7208794c984e": {
+      "translation": "مشاهده شده",
+      "source_hash": "7208794c984ea1c75d13877c7427336fe98722c41a056eeee4f37360ec367123"
+    },
+    "m_786fb2d689a7": {
+      "translation": "برآورد آمادگی",
+      "source_hash": "786fb2d689a79481a093c3a55454eea00efa79ff9a41c686de67ef425213781a"
+    },
+    "m_9b3146c45104": {
+      "translation": "بر اساس سؤالات پاسخ‌داده‌شده؛ شامل موارد نامشخص نمی‌شود.",
+      "source_hash": "9b3146c4510448705dfbd2a51bda8f7f396062e237613a5d1f0f0e22978ccf6c"
+    },
+    "m_636d8fce4843": {
+      "translation": "برای ساختن برآورد خود به تمرین ادامه دهید",
+      "source_hash": "636d8fce48437a775883846cfdb19a41509c46d8b0bf5efa01a5a7eaab4f94f6"
+    },
+    "m_aea68efa3f66": {
+      "translation": "با پاسخ دادن به سؤالات، نتایج شما در اینجا نمایش داده خواهند شد.",
+      "source_hash": "aea68efa3f66e91c719f8f5e5abe424049b6b8a8a620ea09c246357bbfe96460"
+    },
+    "m_fa505ca38768": {
+      "translation": "گام بعدی پیشنهادی",
+      "source_hash": "fa505ca38768426ecc418069235ad7d8faa7a9a63840fbbefc49adfd73d9adba"
+    },
+    "m_6f9e7260bc6e": {
+      "translation": "با الگوهای زبانی شروع کنید",
+      "source_hash": "6f9e7260bc6e70b43996aca819c0bf53068cbd64bd275f7ac67d6a3e2390217c"
+    },
+    "m_e5f044bfb9ec": {
+      "translation": "چند سؤال را بدون زمان‌سنج مرور کنید.",
+      "source_hash": "e5f044bfb9ec7b1b059ed2d44862da9b0d70a09c76bd83267d5f4d1ce4f5a77e"
+    },
+    "m_e07e2e75013b": {
+      "translation": "شروع مطالعه پیشنهادی",
+      "source_hash": "e07e2e75013b46de086607949eef3c9759914075a25f0a9608d6e6e2c76b911f"
+    },
+    "m_428b7bc9ccc4": {
+      "translation": "تمرین بدون زمان",
+      "source_hash": "428b7bc9ccc4ca0fd8dcac2ecd7ebe9c3ba7dabe036d66e6f37beb82425d4793"
+    },
+    "m_06699832cbc6": {
+      "translation": "یک مجموعه تمرین انتخاب کنید.",
+      "source_hash": "06699832cbc62e8bd2e7dc9312eaa9713d04aed2231c4269e7a43b1d09880ca4"
+    },
+    "m_e6307a2e75cb": {
+      "translation": "سؤالات را یک به یک حل کنید. تمرین محدودیت زمانی ندارد.",
+      "source_hash": "e6307a2e75cb6a3e2e7a4245dfdc41a4da928ae38af1e694f020bf5268c152f8"
+    },
+    "m_dfca5da56b8c": {
+      "translation": "بخش",
+      "source_hash": "dfca5da56b8cdb627309e2aa5a45e17b0e3e3e09e729209216b4fb0684ad8bae"
+    },
+    "m_9a72221a2747": {
+      "translation": "سؤالات",
+      "source_hash": "9a72221a27476f3e907767bc2614ae6aaa0a45c60543a23f89786b571897bb75"
+    },
+    "m_9ab551423e39": {
+      "translation": "10 سؤال",
+      "source_hash": "9ab551423e3996628028a50b913442fd3e5693aa67d2ee1002dc817343785859"
+    },
+    "m_59bc24e67549": {
+      "translation": "20 سؤال",
+      "source_hash": "59bc24e675491b2131b4944364217229a59bf9aceb0c1969627c9b0d9038fd20"
+    },
+    "m_ee22b0447de1": {
+      "translation": "همه 200 سؤال",
+      "source_hash": "ee22b0447de11601cd268fd858b6d0bc467ea1c2dcd1d390b69606ddf3cc164e"
+    },
+    "m_4cbcbcb07054": {
+      "translation": "شروع تمرین",
+      "source_hash": "4cbcbcb0705405fd54264814cd23fef73250f748685f91d3e608f291d2c470f2"
+    },
+    "m_ce493acc90c4": {
+      "translation": "شبیه‌ساز آزمون واقعی",
+      "source_hash": "ce493acc90c485b070d7e369aef1c0e44ffae897ebeddaa97e24f3a715850e76"
+    },
+    "m_7768169f1d39": {
+      "translation": "یک آزمون، سه بخش.",
+      "source_hash": "7768169f1d391c7e9a9e7c85c50f503e0fdd691ec57a2b05a5dd55301fd33863"
+    },
+    "m_8e7f4d24d531": {
+      "translation": "30 سوال از بانک رسمی. شما 20 دقیقه برای هر بخش زمان دارید و باید در هر بخش حداقل 7 از 10 کسب کنید.",
+      "source_hash": "8e7f4d24d531fea2082e8d44e65da273954168ad43b480d572b70b065ef228fe"
+    },
+    "m_755c963941d8": {
+      "translation": "زبان گرجی (ქართული ენა)",
+      "source_hash": "755c963941d8090902d3441752fb5c28642bd84d009a537e66addfa037fbdc67"
+    },
+    "m_cd04501cb57e": {
+      "translation": "20 دقیقه",
+      "source_hash": "cd04501cb57e64babec5c1a62b6c040d578ccaed5e0d6a30fa9b4cde4f487bee"
+    },
+    "m_4550067ed44b": {
+      "translation": "تاریخ گرجستان",
+      "source_hash": "4550067ed44bc0e0841f0a9e32f44db29caac4b35fb9733728ac52895693f2cb"
+    },
+    "m_766cebbda92c": {
+      "translation": "اصول حقوق",
+      "source_hash": "766cebbda92c68d42d0d6c2c3c787704b37f62730f8748d1b19edd4bbcb7afd5"
+    },
+    "m_8f2e215d2f33": {
+      "translation": "سوالات با پاسخ نامشخص همچنان گنجانده شده‌اند. آن‌ها به عنوان بدون نمره محاسبه می‌شوند و می‌توانند نتیجه یک بخش را در حالت انتظار قرار دهند.",
+      "source_hash": "8f2e215d2f333492f4456eb552eaee023c941d016860c359f3fe9172f386bfc4"
+    },
+    "m_7b0a0ac366a6": {
+      "translation": "شروع آزمون",
+      "source_hash": "7b0a0ac366a6ae02d7856ad96b1833be8f24091c9f56efd9429d59d3e7495560"
+    },
+    "m_19766ed6ccb2": {
+      "translation": "لغو",
+      "source_hash": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27"
+    },
+    "m_c0a80b5809bb": {
+      "translation": "بانک سوالات",
+      "source_hash": "c0a80b5809bb91cc7dc01c6cf5c104019197ef05833dc2dc3e4574f275bf5039"
+    },
+    "m_be6d02c0fe66": {
+      "translation": "با سرعت خود مطالعه کنید.",
+      "source_hash": "be6d02c0fe661915bcf3394783b90b6756e66619a946c26e660e873309c017fe"
+    },
+    "m_5a20e3c59448": {
+      "translation": "نامشخص",
+      "source_hash": "5a20e3c594485a5f725a4be08755157b44eaa4aabc187f2937f694675c41a8a4"
+    },
+    "m_7fa8a1cfca34": {
+      "translation": "جستجوی سوالات",
+      "source_hash": "7fa8a1cfca34e5592f268ac03b214b653e545accc111460c06cfc020a2cb81ee"
+    },
+    "m_5bf201cc7706": {
+      "translation": "جستجوی متن گرجی یا شناسه",
+      "source_hash": "5bf201cc7706a626771d00687ab13a59be994afe4496dcfac3b5edd2c0e416f6"
+    },
+    "m_7471fc96ca15": {
+      "translation": "کلید رسمی",
+      "source_hash": "7471fc96ca15cccca27a4646ec96d8fd86d4f2930661ac839eea2f64a9ebb097"
+    },
+    "m_01497006aef2": {
+      "translation": "، صفحه",
+      "source_hash": "01497006aef2cb755d3bbf98acc7afb02638cf1fe64eb1c75a37e2f1310e476c"
+    },
+    "m_d4e22c4335e2": {
+      "translation": "هیچ سوالی با این فیلتر مطابقت ندارد.",
+      "source_hash": "d4e22c4335e21f13a5d27742672d4e16b7db9e1375a181c28c720dfd7377ac02"
+    },
+    "m_4d980d994f23": {
+      "translation": "دوره",
+      "source_hash": "4d980d994f23f76dd11c9ca988a25525156cf65101b9076f6c30ec5395ec5dd0"
+    },
+    "m_ea58eac39a3d": {
+      "translation": "درس‌های کوتاه برای بانک آزمون.",
+      "source_hash": "ea58eac39a3dbf1ecabf00c77f7ec0f03171b89d57f43f716758f74cd01169bc"
+    },
+    "m_62776f16c26f": {
+      "translation": "درس‌های منبع‌دار حدود 5 تا 10 دقیقه طول می‌کشند. معادل‌های انگلیسی و لاتین‌نویسی ابزارهای یادگیری هستند؛ متن پرسش گرجی بدون تغییر باقی می‌ماند.",
+      "source_hash": "62776f16c26f52e2e0e0e762428cf910684cf7f17fa9a01d47cc4a21be068a43"
+    },
+    "m_b80051ac6fa2": {
+      "translation": "هنوز هیچ درس مستقل درباره واقعیت تاریخی آماده نیست. از سؤالات بانک ارائه‌شده استفاده کنید؛ پاسخ‌های رسمی پرونده آن‌ها در صورت نمایش، همچنان در دست بررسی است.",
+      "source_hash": "b80051ac6fa2f52e51024e6b3c9fe0059d75403f9a9ca3ec089fe76d261e6bf2"
+    },
+    "m_3cd828d79f6d": {
+      "translation": "دقیقه |",
+      "source_hash": "3cd828d79f6d7b77cec37e08a932e450e998807c92ae32e81474d0aaa815a435"
+    },
+    "m_177eaad5e957": {
+      "translation": "سؤالات بانک",
+      "source_hash": "177eaad5e95766a410eabc800af97cc27f8358da1b612814d2fb40b43ae892a1"
+    },
+    "m_9e640a9ea1a2": {
+      "translation": "اهداف یادگیری",
+      "source_hash": "9e640a9ea1a22ac593f270c26790cebb037596ea908221eb84bf2c501ae43e1a"
+    },
+    "m_09e19a28010c": {
+      "translation": "باز کردن راهنمای لاتین‌نویسی 33 حرفی",
+      "source_hash": "09e19a28010c4a95bace9dccf764db956a6e264703ce22947afde3921324b54a"
+    },
+    "m_29a08c3df0ad": {
+      "translation": "فرم‌های سطحی با بسامد بالا | اندازه‌گیری‌شده در بانک",
+      "source_hash": "29a08c3df0add9470a78779f7d8656e60983a24e469d71b2c7bf9169404df202"
+    },
+    "m_59cc37abb94c": {
+      "translation": "(راهنمای معادل)",
+      "source_hash": "59cc37abb94c2446516f05f686909024603b25f1e9b35d25e72fab6d33273f3d"
+    },
+    "m_e65310431fbc": {
+      "translation": "موارد تکرار",
+      "source_hash": "e65310431fbc23b6e0abada2f793c2540563062e614609b163e48914c007ccf9"
+    },
+    "m_4e7ee1877e04": {
+      "translation": "منبع فرهنگ لغت",
+      "source_hash": "4e7ee1877e0407804883f64c22694cc9fac99c7bcca98353dd4dd72b1d18537f"
+    },
+    "m_38015ed61ab6": {
+      "translation": "| منبع بازیابی‌شدۀ",
+      "source_hash": "38015ed61ab62d4436eaeaa51cff5ffba87cfc62e64a3da7be75d63bdcc91d65"
+    },
+    "m_62910eabf758": {
+      "translation": "منابع (",
+      "source_hash": "62910eabf758959c2450b7c5780d2af3660d5ecd1a6693303a815cba884252dc"
+    },
+    "m_0e570ca6fabe": {
+      "translation": "منبع",
+      "source_hash": "0e570ca6fabe24f94e52c1833f3ffd25567022beb826fa16891f3322051bc221"
+    },
+    "m_e4bb9f1ece9a": {
+      "translation": "شروع",
+      "source_hash": "e4bb9f1ece9af9264a3b9e3913bbdb2cf497457167b14ced5f85688bfde74644"
+    },
+    "m_bc39c960ddcf": {
+      "translation": "-بررسی سؤال",
+      "source_hash": "bc39c960ddcf20bf72054a0c701c0074abcc6aef3db1b0314ccb15c10490f482"
+    },
+    "m_fc87d91ea5ad": {
+      "translation": "بررسی سؤال: حداکثر 10 مورد در هر درس",
+      "source_hash": "fc87d91ea5adb04052c57e094ae5681a1d18a9935723516b1d65f14bec95ac93"
+    },
+    "m_fcd33b491ddd": {
+      "translation": "شروع تمرین بانک 10 سؤالی",
+      "source_hash": "fcd33b491ddda98821c58e7a0313722e85c1356a460ecb3b3e7d6545452d3bed"
+    },
+    "m_9669dcc17ffc": {
+      "translation": "پاسخ‌ها پیرو علامت‌گذاری‌های پرونده ارائه‌شده هستند. توضیحات فقط در جاهایی ظاهر می‌شوند که استدلال مستند موجود باشد.",
+      "source_hash": "9669dcc17ffc4d70ac1881ef112c6944b61eb66a30b03450775e50a1633ab8d5"
+    },
+    "m_b645b3f8928e": {
+      "translation": "نکات و ترفندها",
+      "source_hash": "b645b3f8928ec3961dc5864c6a34d484848510a47e813dcab043c2b92b4de375"
+    },
+    "m_684e796af2f6": {
+      "translation": "الگوهای بانک برای یادگیری.",
+      "source_hash": "684e796af2f6bf02b5d4c229aaf7c7374dc40b1627eb6049fb9639f457405373"
+    },
+    "m_a65761c81fbb": {
+      "translation": "این‌ها مقادیر اندازه‌گیری‌شده از پاسخ‌های علامت‌گذاری‌شده ارائه‌شده هستند. آن‌ها این بانک را توصیف می‌کنند؛ و استراتژی حدس‌زدن ایمنی ایجاد نمی‌کنند.",
+      "source_hash": "a65761c81fbbba0dae7ae34a9a337c5750925913fb24186d026cd48cdef5aa5d"
+    },
+    "m_0ada2ef4b4d6": {
+      "translation": "موقعیت پاسخ علامت‌گذاری‌شده (تعداد از 200)",
+      "source_hash": "0ada2ef4b4d6f4f8b683a00c55c6e45857b9bf6b6923c26a61cf623ab4466eb6"
+    },
+    "m_7aca92ed41de": {
+      "translation": "هیچ میانبر قابل اعتمادی برای آزمون دادن از روی تعداد موقعیت‌های پاسخ ادعا نمی‌شود. علامت‌گذاری‌های فایل ارائه‌شده به عنوان مبنای پاسخ باقی می‌مانند؛ موقعیت‌ها توصیفی هستند و استراتژی حدس‌زدن محسوب نمی‌شوند.",
+      "source_hash": "7aca92ed41dea3a81a53c00d9520d3d15719495a3d1a924d829957f820310b76"
+    },
+    "m_5ed9edc79996": {
+      "translation": "دفترچه اشتباهات",
+      "source_hash": "5ed9edc799961bf370b43611d36a0c4819fb28594fca0dcb3f6f69ffdac9b516"
+    },
+    "m_3ea49b3cedc5": {
+      "translation": "سوالاتی برای مرور مجدد.",
+      "source_hash": "3ea49b3cedc5d9bdc35f87b023a5aa3009183250df683c14a76b5182a79b09f6"
+    },
+    "m_ec0d64bc8e57": {
+      "translation": "سوالات قطعی نادرست در اینجا ذخیره شده و بر اساس تاریخ مرور لایتنر مرتب می‌شوند. سوالات نامشخص را نمی‌توان به عنوان نادرست علامت‌گذاری کرد.",
+      "source_hash": "ec0d64bc8e57d6fd7b301b3011fa9b8dff5e4c8a105604365336a612b23e8051"
+    },
+    "m_ccc7d2b08466": {
+      "translation": "ذخیره‌شده |",
+      "source_hash": "ccc7d2b084665ea9c3ec8d84bf882e67110883f1f40cafb45b0f6993a7fb60a3"
+    },
+    "m_cfc76a565663": {
+      "translation": "سررسید اکنون",
+      "source_hash": "cfc76a5656631cff1b56f5fa9151a5f88c78f1f870b1d7c12d4a6f08e32b3e72"
+    },
+    "m_a0de102ce3c1": {
+      "translation": "باز کردن در بانک مطالعه",
+      "source_hash": "a0de102ce3c14762d3ebe6bc13af4105e7df4cf7066fa5114423063c43f5b643"
+    },
+    "m_0c88272a930d": {
+      "translation": "هنوز سوال نادرستی وجود ندارد. پاسخ‌های قطعی نادرست در اینجا نمایش داده خواهند شد.",
+      "source_hash": "0c88272a930d2703b68a57a2f6588ac36874e8665931a88869ca45787d889ac3"
+    },
+    "m_02f6ea12816a": {
+      "translation": "تنظیمات",
+      "source_hash": "02f6ea12816a9e7b8ce846f149281b130033cf5145d260dfea7405bc8866ee1e"
+    },
+    "m_13ec48501f3c": {
+      "translation": "داده‌های مطالعه شما.",
+      "source_hash": "13ec48501f3c1bf2a661db3d6651ba4e4221e1c0ae7cef5789b03b40a19973e6"
+    },
+    "m_83746fbe5331": {
+      "translation": "پیشرفت در همین مرورگر باقی می‌ماند. یک نسخه پشتیبان صادر کنید یا یکی را از دستگاه دیگری وارد کنید.",
+      "source_hash": "83746fbe5331af8f3caaa57a12b801aa4e07f216bb2be34f48f856921a871c40"
+    },
+    "m_a4fe65264ef7": {
+      "translation": "زبان",
+      "source_hash": "a4fe65264ef7dbb38d104b1e81eb3350f3142f3d16f32bdec39b1d9b42c1b8d1"
+    },
+    "m_63d7ac785a91": {
+      "translation": "زبان رابط کاربری و ترجمه را انتخاب کنید.",
+      "source_hash": "63d7ac785a91178d3998b723772c21b999d03504aa4f605d8cd0b77d9d0f6a90"
+    },
+    "m_11a045e402c3": {
+      "translation": "زبان نمایش",
+      "source_hash": "11a045e402c3075300872244d81b30ab2c60da8d3f4c535bdc57d8226c6e77bb"
+    },
+    "m_ba118bf7fc9c": {
+      "translation": "انگلیسی",
+      "source_hash": "ba118bf7fc9c1aedc1edb28a0aa86e0b43b681f222af6616e13c43be87815b06"
+    },
+    "m_9203f62b0b14": {
+      "translation": "ترجمه آزمون واقعی",
+      "source_hash": "9203f62b0b145d79378d67d11f3898d7bee07b09ccfd30087f47552f8cc30b7b"
+    },
+    "m_ff4383d69f33": {
+      "translation": "دکمه ترجمه را در طول آزمون زمان‌بندی‌شده مجاز کنید. به طور پیش‌فرض مسدود است.",
+      "source_hash": "ff4383d69f3337b330c5c367a426df8fc8051ed8c21c185f329d29e5ef0c495e"
+    },
+    "m_20e70db472ea": {
+      "translation": "اجازه ترجمه در آزمون واقعی",
+      "source_hash": "20e70db472eaaf5cad8a0bc106594699388ca90e873128631bc16b3f6d41cfb3"
+    },
+    "m_3907fa7f8072": {
+      "translation": "ظاهر",
+      "source_hash": "3907fa7f80722a6fc58cd8c1bd30abf7638095d6774f183b6e831b7093957d1b"
+    },
+    "m_fa4e5d42d7ea": {
+      "translation": "انتخاب تم نمایش. متن گرجی از فونت Noto Sans Georgian همراه استفاده می‌کند.",
+      "source_hash": "fa4e5d42d7ea312d53bffe6c4ea8d4d017df9bead93c6d66b30a2031ee8102d5"
+    },
+    "m_71b71bcf2818": {
+      "translation": "تغییر به",
+      "source_hash": "71b71bcf2818c86943fe49acb2040ca96edd7357b336c12a16cbdb8508558318"
+    },
+    "m_3cb8201e7ff1": {
+      "translation": "تم",
+      "source_hash": "3cb8201e7ff1e7777446032ef1bf4338535aadbabe464c15411cdce8c2317590"
+    },
+    "m_aba54c3a3097": {
+      "translation": "پشتیبان‌گیری پیشرفت",
+      "source_hash": "aba54c3a30978d1666a9206b499f772526010a5bbb6a82489b7c9726165ac015"
+    },
+    "m_fd7a8b5f7cb9": {
+      "translation": "خروجی گرفتن یا بازیابی نشانک‌ها و تاریخچه مطالعه. فایل‌های واردشده با شناسه‌های شناخته‌شده سوالات بررسی می‌شوند.",
+      "source_hash": "fd7a8b5f7cb91c909fbd4b3cf753b0a64bbaf40f1ad9679aa7576f9aa4d23f39"
+    },
+    "m_19a57657b8aa": {
+      "translation": "خروجی گرفتن از پیشرفت",
+      "source_hash": "19a57657b8aacb6926d3fc241dff54501fbe71bc0387cdf41ef4b345e180261b"
+    },
+    "m_d3d5b27efc6d": {
+      "translation": "وارد کردن پیشرفت",
+      "source_hash": "d3d5b27efc6d23afc75d99700893c0620458b111c06cecc21a4df0b83c46b00e"
+    },
+    "m_c2062c7b7eca": {
+      "translation": "وارد کردن فایل پیشرفت",
+      "source_hash": "c2062c7b7ecabd223f7e74e07775fb2d5f784062489c52be49c291c22c03507a"
+    },
+    "m_7ca56a63dd9b": {
+      "translation": "بازنشانی پیشرفت محلی",
+      "source_hash": "7ca56a63dd9bdbc51d0e8932a914a0438069aae4e6cf21ea1051509505ffc133"
+    },
+    "m_ae60781aa868": {
+      "translation": "حذف نشانک‌ها و تاریخچه مطالعه ذخیره‌شده روی این دستگاه.",
+      "source_hash": "ae60781aa868cc92f1c8ef1577e1a2ab4262efdef0c58ef381c105f0a3acee02"
+    },
+    "m_0b026c02baf8": {
+      "translation": "بازنشانی پیشرفت",
+      "source_hash": "0b026c02baf80825067915c85cc2147a387566a7215e763b9037fc2a2338186a"
+    },
+    "m_d17d84a60499": {
+      "translation": "خروج",
+      "source_hash": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999"
+    },
+    "m_289aff12b042": {
+      "translation": "سوال",
+      "source_hash": "289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236"
+    },
+    "m_4aa70a38c6d2": {
+      "translation": "نتایج",
+      "source_hash": "4aa70a38c6d2c471fde92f15af760b7e7cb182d243375d280693da48d28da413"
+    },
+    "m_d12ad30676b9": {
+      "translation": "دانه نمونه سوال:",
+      "source_hash": "d12ad30676b9253560323586b007a2dc1a5838b18deb508d71b983eff55bb52e"
+    },
+    "m_de0a8b712e34": {
+      "translation": "نتیجه کلی آزمون:",
+      "source_hash": "de0a8b712e34783fe13d9f7c58f2e5541f9961459be5403099abf27caf17c2ff"
+    },
+    "m_0159e4d8cbe1": {
+      "translation": "تصحیح شده درست |",
+      "source_hash": "0159e4d8cbe1810c33a794a8d67467ecef8ec23fc7a85ca8cc103f3eb0e5ed98"
+    },
+    "m_eb9066a15ec8": {
+      "translation": "تصحیح نشده | ممکن",
+      "source_hash": "eb9066a15ec87f3e8b7fa043e4d1420e8b15245698289d9feaf5e6a266e3eabb"
+    },
+    "m_663ea1bfffe5": {
+      "translation": "تا",
+      "source_hash": "663ea1bfffe5038f3f0cf667f14c4257eff52d77ce7f2a218f72e9286616ea39"
+    },
+    "m_c220be5ae51d": {
+      "translation": "نتیجه در انتظار بررسی: به پاسخ‌های نامشخص بستگی دارد.",
+      "source_hash": "c220be5ae51de7cbe5e1ba57dd349697c02ed64eddc947b8b0b57e61c6e3d443"
+    },
+    "m_1bb548bc8507": {
+      "translation": "بازگشت به داشبورد",
+      "source_hash": "1bb548bc8507b92aafc0d24468acb4b4eb898bd0f124583fc31fafb542bcaabb"
+    },
+    "m_0580136cf6c4": {
+      "translation": "راهنمای سریع الگوها",
+      "source_hash": "0580136cf6c4372a0e4362fc5dd8cac81c9ecaf55bbb3c656576235ee01e8186"
+    },
+    "m_e93a1bb290c0": {
+      "translation": "پیش از گزینه‌ها، صورت سوال را بخوانید.",
+      "source_hash": "e93a1bb290c00343dcebeb575ae849fa574019f77ea003128d5d76e13325bcb4"
+    },
+    "m_1ee7a676d0ac": {
+      "translation": "با الهام از رویکرد چارچوب سوال در درس مرتبط، این راهنما از الگوهای سنجیده‌شده در بانک سوالات خودمان استفاده می‌کند. تعدادها جستجوی دقیق در متن سوال هستند؛ آن‌ها می‌توانند همپوشانی داشته باشند و پیش‌بینی آزمون نیستند.",
+      "source_hash": "1ee7a676d0ac865a19df890428b547b98a43bd6fdcc9bb707e7ee3af945a3b03"
+    },
+    "m_6eff3e7d39fd": {
+      "translation": "یافتن کلمه پرسشی",
+      "source_hash": "6eff3e7d39fda995e2ae7f1c74c950f88bafa513a3490aea0d7bf4c5a316bbbf"
+    },
+    "m_4a551bb86adb": {
+      "translation": "تشخیص دهید که آیا صورت سوال کدام، چه کسی، کجا، چه زمانی یا چندتا را می‌پرسد. از مثال‌های مرتبط برای دیدن هر چارچوب در زمینه اصلی‌اش استفاده کنید.",
+      "source_hash": "4a551bb86adb4e3da3045d09665b0c4ba76a2e9433ab31f843e8bdb744ec6336"
+    },
+    "m_61f7fb511916": {
+      "translation": "بررسی هدایت‌گر بخش",
+      "source_hash": "61f7fb511916e30215d9f8fc6b3cf284334446d36bf41a13b9e4af53edbb0779"
+    },
+    "m_b32771c7ebca": {
+      "translation": "پیش از خواندن گزینه‌ها، توجه کنید که آیا صورت سوال عبارت درست را می‌خواهد یا نادرست را. هر دوی این نشانه‌های متضاد در بانک سوالات وجود دارند.",
+      "source_hash": "b32771c7ebcaf6911e25d3801168c8ce430805184caf212b3985f95fcc422ab9"
+    },
+    "m_de8521849cb4": {
+      "translation": "مقایسه تک‌تک گزینه‌ها",
+      "source_hash": "de8521849cb4c72889fa999b90f012544dae20c306fbe8df3305f317c3edbd25"
+    },
+    "m_465ffe867216": {
+      "translation": "هر گزینه را با بخش دقیق مطابقت دهید. تکرار ساقه سوال تضمین‌کننده یکسان بودن گزینه‌ها یا پاسخ علامت‌زده‌شده نیست.",
+      "source_hash": "465ffe8672164b4c45e34ef8a5eed44c0a38be880050493a53d9ea7667e4355b"
+    },
+    "m_76aa170aeae2": {
+      "translation": "کلمات پرسشی و نشانه‌های بخش",
+      "source_hash": "76aa170aeae2f850b88f4729a34cb2062ed571fd41652c71c99d2b0f1b5913b2"
+    },
+    "m_9570963ad398": {
+      "translation": "عبارات گرجی و تعداد سوالات از بانک گرفته شده‌اند. لاتین‌نویسی و معانی انگلیسی ابزار یادگیری هستند. لینک‌های نمونه سوال دقیق بانک را باز می‌کنند.",
+      "source_hash": "9570963ad398fb710f5727474a3357a7d0ee2b4e883947dd2cdbd13de0224510"
+    },
+    "m_eb7526362ee7": {
+      "translation": "صورت‌های سوال",
+      "source_hash": "eb7526362ee7678cb5650f67d90cfdb84485363ca148ff3993ded032560941fb"
+    },
+    "m_1889f03338b7": {
+      "translation": "مثال‌ها:",
+      "source_hash": "1889f03338b79bbad8bdcdc925ef5e83069569c17e433174ef9a49f62e7d5ee7"
+    },
+    "m_c6a63ee1190a": {
+      "translation": "منبع معانی:",
+      "source_hash": "c6a63ee1190a419bd372248296fd2e8d1e5bf6caf766d18642af990027b5b03b"
+    },
+    "m_34880ca84aec": {
+      "translation": "?درست? و ?نادرست? را دو بار بخوانید",
+      "source_hash": "34880ca84aec74719394990fbd30e0eacd8613c0e2d78e75c0494a1dcce38027"
+    },
+    "m_a630bf52a5ec": {
+      "translation": "این‌ها وظایف متضادی هستند. پیش از انتخاب گزینه، تصمیم بگیرید که سوال کدام یک را می‌پرسد. تعدادها مطابق املای دقیق در ساقه سوالات هستند.",
+      "source_hash": "a630bf52a5ece95990c41a7253d8e51afc78647dd3c0a027aad1dca1e8ed4411"
+    },
+    "m_5770c3acc198": {
+      "translation": "فرهنگ لغت:",
+      "source_hash": "5770c3acc198a144bdf56ed1e325b760c8227ab58befb90fca7103a89cdfb473"
+    },
+    "m_49afd2802371": {
+      "translation": "ساقه‌های تکرارشده: گزینه‌ها را دوباره بررسی کنید",
+      "source_hash": "49afd2802371967d0d4d8cfba4d13c62f68d9045f2442545d9acf6efda7ded69"
+    },
+    "m_1af341153251": {
+      "translation": "بانک برخی از متن‌های دقیق سوال را با مجموعه‌های گزینه متفاوت دوباره استفاده می‌کند. ارقام زیر عبارت‌های یکسان سوال را در هر بخش گروه‌بندی می‌کنند؛ آن‌ها سوالات را ادغام یا تغییر نمی‌دهند.",
+      "source_hash": "1af341153251d2c5232db5c6c8c62f72f81164f36c0008719e31ddcbd773a34a"
+    },
+    "m_efbe57ef4f16": {
+      "translation": "سوالات در",
+      "source_hash": "efbe57ef4f16fd8efcc2b2d1eaa44bbb2026bd9699224d2f40b579804d803fa9"
+    },
+    "m_dd13795d0e0b": {
+      "translation": "تکرارشده",
+      "source_hash": "dd13795d0e0b52c84e793c55a3754654186130d99f9e44200bf50700c626ccfb"
+    },
+    "m_a9d22770a067": {
+      "translation": "بزرگ‌ترین گروه:",
+      "source_hash": "a9d22770a067472d04bbc68411516b0ab31b917b969c5c95788040380d5c403f"
+    },
+    "m_bbf5c50f0d65": {
+      "translation": "ساقه‌های تطبیق‌یافته و",
+      "source_hash": "bbf5c50f0d65a2cc2bb5f0dbbc267b83ccaf79031c4abeea6445ee83d807fe39"
+    },
+    "m_fc1b7673fe11": {
+      "translation": "مجموعه‌های گزینه مرتب‌شده متمایز. حروف پاسخ مشخص‌شده در این گروه:",
+      "source_hash": "fc1b7673fe116e864f8ba20fe14c6306bc1cf6fa104d070663baf782dcc48b37"
+    },
+    "m_d6a84f43eb9a": {
+      "translation": "نقاط داغ بانک برای بررسی اول",
+      "source_hash": "d6a84f43eb9a0a0d2e128ff92e4dfb3676d317b3adc293b7f944c926d9cd8bfa"
+    },
+    "m_34d52ae4b801": {
+      "translation": "هر عدد یک جستجوی زیررشته‌ای تحت‌اللفظی در متن سوال است، نه یک دسته‌بندی موضوعی کامل. شمارش‌ها ممکن است هم‌پوشانی داشته باشند. آن‌ها نشان می‌دهند که این اصطلاحات دقیق کجا تکرار می‌شوند، نه اینکه یک موضوع چقدر احتمال دارد در آزمون شما ظاهر شود.",
+      "source_hash": "34d52ae4b8019acecc5cba7e300e201b2bdf2dc669e221661e408636dc20d7d9"
+    },
+    "m_8f4e8680f6c8": {
+      "translation": "ساقه‌های سوال",
+      "source_hash": "8f4e8680f6c8fc723751a7bddcea97d97c2bce9f6d600207dfe5961fea571a2a"
+    },
+    "m_6f9e6faf7b88": {
+      "translation": "کلمات پرکاربرد زبان",
+      "source_hash": "6f9e6faf7b888fd201201603e72e493e51e7be47680308dce175a3fa460ac419"
+    },
+    "m_d3e8d27a050e": {
+      "translation": "شمارش فرم ظاهری از متن سوال زبان و گزینه‌ها. معنی انگلیسی یک کلمه یک راهنمای دیکشنری کوتاه است، نه یک ترجمه کامل.",
+      "source_hash": "d3e8d27a050e05e8bed1f007121f27d17e05a35a362185c8f798e68dd8b93df9"
+    },
+    "m_d008840ff914": {
+      "translation": "منبع دیکشنری:",
+      "source_hash": "d008840ff914ed697b4bd1325162a033cfc1eba4d3e2245a5bffe48b6d71bf42"
+    }
+  }
+}
