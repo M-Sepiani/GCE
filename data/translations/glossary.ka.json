@@ -1,0 +1,36 @@
+{
+  "source": "Comprehensive English-Georgian Online Dictionary (Dictionary.ge)",
+  "retrieved": "2026-12-10",
+  "entries": {
+    "რა": {
+      "en": "what",
+      "fa": "چه",
+      "sourceUrl": "https://dictionary.ge/en/word/what/"
+    },
+    "ვინ": {
+      "en": "who",
+      "fa": "چه کسی",
+      "sourceUrl": "https://dictionary.ge/en/word/who%C2%B9/"
+    },
+    "სად": {
+      "en": "where",
+      "fa": "کجا",
+      "sourceUrl": "https://dictionary.ge/en/word/where%2BI/"
+    },
+    "როგორ": {
+      "en": "how",
+      "fa": "چطور",
+      "sourceUrl": "https://dictionary.ge/ka/word/how%C2%B9/"
+    },
+    "რატომ": {
+      "en": "why",
+      "fa": "چرا",
+      "sourceUrl": "https://dictionary.ge/en/word/why/"
+    },
+    "როდის": {
+      "en": "when",
+      "fa": "چه وقت",
+      "sourceUrl": "https://dictionary.ge/en/word/when%2BII/"
+    }
+  }
+}

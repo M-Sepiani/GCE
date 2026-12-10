@@ -36,6 +36,29 @@ describe('TranslationAid', () => {
     expect(screen.queryByRole('region')).toBeNull();
   });
 
+  it('reveals only reviewed Georgian word meanings with an accessible button and Escape dismissal', () => {
+    render(<TranslationAid {...question} questionKa="რა არის ეს? უცნობი." language="en" />);
+    fireEvent.click(screen.getByRole('button', { name: 'Translate' }));
+    const word = screen.getByRole('button', { name: 'რა: what' });
+    expect(screen.queryByRole('button', { name: /უცნობი/ })).toBeNull();
+    expect(word.getAttribute('aria-expanded')).toBe('false');
+    fireEvent.click(word);
+    expect(screen.getByRole('tooltip').textContent).toBe('what');
+    expect(word.getAttribute('aria-expanded')).toBe('true');
+    fireEvent.keyDown(word, { key: 'Escape' });
+    expect(screen.queryByRole('tooltip')).toBeNull();
+    expect(word.getAttribute('aria-expanded')).toBe('false');
+  });
+
+  it('shows the reviewed Persian meaning for a matched word', () => {
+    render(<TranslationAid {...question} questionKa="სად არის ეს?" language="fa" />);
+    fireEvent.click(screen.getByRole('button', { name: t('Translate', 'fa') }));
+    const word = screen.getByRole('button', { name: 'სად: کجا' });
+    fireEvent.click(word);
+    expect(screen.getByRole('tooltip').textContent).toBe('کجا');
+    expect(word.getAttribute('aria-expanded')).toBe('true');
+  });
+
   it('blocks translation during a timed exam by default', () => {
     render(<TranslationAid {...question} language="fa" examActive />);
     expect(screen.getByRole('button', { name: t('Translate', 'fa') }).hasAttribute('disabled')).toBe(true);

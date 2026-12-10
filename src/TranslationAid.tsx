@@ -5,6 +5,7 @@ import persianExplanations from '../data/translations/fa.explanations.json';
 import englishOverrides from '../data/translations/manual-overrides.en.json';
 import persianOverrides from '../data/translations/manual-overrides.fa.json';
 import persianExplanationOverrides from '../data/translations/manual-overrides.fa.explanations.json';
+import georgianGlossary from '../data/translations/glossary.ka.json';
 import { type AppLanguage, t } from './i18n';
 
 type Locale = AppLanguage;
@@ -31,6 +32,42 @@ export function applyTranslationOverrides(base: TranslationResource, overrides: 
 }
 const enData = applyTranslationOverrides(english as TranslationResource, englishOverrides as TranslationOverrides);
 const faData = applyTranslationOverrides(persian as TranslationResource, persianOverrides as TranslationOverrides);
+const wordGlossary = georgianGlossary.entries as Record<string, { en: string; fa: string; sourceUrl: string }>;
+
+function GlossaryText({ text, language, activeWord, onToggle, idPrefix }: {
+  text: string;
+  language: Locale;
+  activeWord: string | null;
+  onToggle: (word: string | null) => void;
+  idPrefix: string;
+}) {
+  const parts = text.split(/([\u10A0-\u10FF\u1C90-\u1CBF]+)/u);
+  return <>
+    {parts.map((part, index) => {
+      const entry = wordGlossary[part];
+      if (!entry) return <span key={index}>{part}</span>;
+      const wordId = `${idPrefix}:${part}`;
+      const expanded = activeWord === wordId;
+      const popupId = `${idPrefix}-word-${index}`;
+      return <button
+        key={index}
+        type="button"
+        className="glossary-word"
+        lang="ka"
+        dir="ltr"
+        aria-label={`${part}: ${entry[language]}`}
+        aria-expanded={expanded}
+        aria-describedby={expanded ? popupId : undefined}
+        title={entry[language]}
+        onClick={() => onToggle(expanded ? null : wordId)}
+        onKeyDown={event => { if (event.key === 'Escape') { event.stopPropagation(); onToggle(null); } }}
+      >
+        {part}{expanded && <span className="glossary-word-popup" id={popupId} role="tooltip" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>{entry[language]}</span>}
+      </button>;
+    })}
+  </>;
+}
+
 export function applyExplanationOverrides(
   base: { items: Record<string, Record<string, { translation: string }>> },
   overrides: { items: Record<string, Record<string, { translation: string }>> },
@@ -51,6 +88,7 @@ const faExplanationData = applyExplanationOverrides(
 
 export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false, visibleExplanationOption }: Props) {
   const [open, setOpen] = useState(false);
+  const [activeWord, setActiveWord] = useState<string | null>(null);
   const record = (language === 'fa' ? faData : enData).translations[questionId];
   const disabledForExam = examActive && !allowExamTranslation;
   const hasGloss = Boolean(record?.question && Object.keys(optionsKa).every(key => record.options?.[key]));
@@ -63,8 +101,8 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
     {!hasGloss && <span className="translation-note">{t('Translation unavailable.', language)}</span>}
     {open && record && <div id={`translation-${questionId}`} className="translation-interlinear" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>
       <div className="translation-aid-label">{t('Translation aid', language)}</div>
-      <div className="gloss-line"><span lang="ka" dir="ltr">{questionKa}</span><span>{record.question}</span></div>
-      {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr">{text}</span><span>{record.options[letter]}</span></div>)}
+      <div className="gloss-line"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><span>{record.question}</span></div>
+      {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr"><GlossaryText text={text} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-${letter}`} /></span><span>{record.options[letter]}</span></div>)}
       {language === 'fa' && visibleExplanationOption && faExplanationData.items[questionId]?.[visibleExplanationOption]?.translation && <div className="gloss-explanation"><strong>{t('Explanation translation', language)}</strong><p>{faExplanationData.items[questionId][visibleExplanationOption].translation}</p></div>}
     </div>}
   </div>;
