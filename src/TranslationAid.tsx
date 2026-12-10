@@ -2,9 +2,11 @@ import { useState } from 'react';
 import english from '../data/translations/en.json';
 import persian from '../data/translations/fa.json';
 import persianExplanations from '../data/translations/fa.explanations.json';
-import { t } from './i18n';
+import englishOverrides from '../data/translations/manual-overrides.en.json';
+import persianOverrides from '../data/translations/manual-overrides.fa.json';
+import { type AppLanguage, t } from './i18n';
 
-type Locale = 'en' | 'fa';
+type Locale = AppLanguage;
 type Props = {
   questionId: string;
   questionKa: string;
@@ -15,8 +17,18 @@ type Props = {
   visibleExplanationOption?: string;
 };
 
-const enData = english as { translations: Record<string, { question: string; options: Record<string, string> }> };
-const faData = persian as { translations: Record<string, { question: string; options: Record<string, string> }> };
+type QuestionTranslation = { question: string; options: Record<string, string> };
+type TranslationResource = { translations: Record<string, QuestionTranslation> };
+export function applyTranslationOverrides(base: TranslationResource, overrides: TranslationResource): TranslationResource {
+  const translations = { ...base.translations };
+  for (const [id, override] of Object.entries(overrides.translations)) {
+    const current = translations[id] || { question: '', options: {} };
+    translations[id] = { question: override.question || current.question, options: { ...current.options, ...override.options } };
+  }
+  return { translations };
+}
+const enData = applyTranslationOverrides(english as TranslationResource, englishOverrides as TranslationResource);
+const faData = applyTranslationOverrides(persian as TranslationResource, persianOverrides as TranslationResource);
 const faExplanationData = persianExplanations as { items: Record<string, Record<string, { translation: string }>> };
 
 export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false, visibleExplanationOption }: Props) {
@@ -27,15 +39,15 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
 
   return <div className="translation-aid">
     <button type="button" className="translation-toggle" aria-expanded={open} aria-controls={`translation-${questionId}`} disabled={disabledForExam || !hasGloss} onClick={() => setOpen(value => !value)}>
-      {open ? (language === 'fa' ? 'پنهان‌کردن ترجمه' : t('Hide translation', language)) : (language === 'fa' ? 'ترجمه' : t('Translate', language))}
+      {t(open ? 'Hide translation' : 'Translate', language)}
     </button>
-    {disabledForExam && <span className="translation-note">{language === 'fa' ? 'ترجمه در آزمون زمان‌دار غیرفعال است.' : 'Translation is disabled during the timed exam.'}</span>}
-    {!hasGloss && <span className="translation-note">{language === 'fa' ? 'ترجمه‌ای موجود نیست.' : 'Translation unavailable.'}</span>}
+    {disabledForExam && <span className="translation-note">{t('Translation is disabled during the timed exam.', language)}</span>}
+    {!hasGloss && <span className="translation-note">{t('Translation unavailable.', language)}</span>}
     {open && record && <div id={`translation-${questionId}`} className="translation-interlinear" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>
-      <div className="translation-aid-label">{language === 'fa' ? 'راهنمای ترجمه' : 'Translation aid'}</div>
+      <div className="translation-aid-label">{t('Translation aid', language)}</div>
       <div className="gloss-line"><span lang="ka" dir="ltr">{questionKa}</span><span>{record.question}</span></div>
       {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr">{text}</span><span>{record.options[letter]}</span></div>)}
-      {language === 'fa' && visibleExplanationOption && faExplanationData.items[questionId]?.[visibleExplanationOption]?.translation && <div className="gloss-explanation"><strong>ترجمهٔ توضیح</strong><p>{faExplanationData.items[questionId][visibleExplanationOption].translation}</p></div>}
+      {language === 'fa' && visibleExplanationOption && faExplanationData.items[questionId]?.[visibleExplanationOption]?.translation && <div className="gloss-explanation"><strong>{t('Explanation translation', language)}</strong><p>{faExplanationData.items[questionId][visibleExplanationOption].translation}</p></div>}
     </div>}
   </div>;
 }

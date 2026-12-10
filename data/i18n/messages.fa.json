@@ -5,7 +5,7 @@
     "digits": "Latin",
     "model": "gemini-3.5-flash-lite",
     "prompt_version": "fa-messages-v1",
-    "generated_at": "2026-12-10T12:33:42.471153+00:00",
+    "generated_at": "2026-12-10T13:14:37.164374+00:00",
     "source_file": "data/i18n/messages.en.json"
   },
   "messages": {
@@ -700,6 +700,422 @@
     "m_d008840ff914": {
       "translation": "منبع دیکشنری:",
       "source_hash": "d008840ff914ed697b4bd1325162a033cfc1eba4d3e2245a5bffe48b6d71bf42"
+    },
+    "m_0431d832f582": {
+      "translation": "نادرست / غلط",
+      "source_hash": "0431d832f58210ac02c9b0f1acae36206f859473ab33908787ba9b41c81e64c3"
+    },
+    "m_1072fcdcbf5e": {
+      "translation": "مکانی را که در HIST-001 نام برده شده است، به یاد بیاورید.",
+      "source_hash": "1072fcdcbf5ef76a3b527021c8a9c6efa66c2b561acf748d233f3f2971fa8945"
+    },
+    "m_15eaa75240ae": {
+      "translation": "چه زمانی",
+      "source_hash": "15eaa75240aed625be3e142205df3adbbb7051802b32f450e40276be8582b6d8"
+    },
+    "m_1c34f88707b5": {
+      "translation": "تایید شده",
+      "source_hash": "1c34f88707b55e6104c4eb20e71ffa3d33e414b71ef689a15fad0640d0ac58cb"
+    },
+    "m_1e9355f48218": {
+      "translation": "درس منبع‌دار",
+      "source_hash": "1e9355f48218e2de609a0a2c43fa0fa20e0a39ffe4325c9a6a20974601161617"
+    },
+    "m_254bb97b57f1": {
+      "translation": "نه / نیست",
+      "source_hash": "254bb97b57f12e1608fefc4517de768427b2fd6d2cffbbfcbc09f3c818198d5f"
+    },
+    "m_29fda38cab46": {
+      "translation": "درس‌های منبع‌دار",
+      "source_hash": "29fda38cab464bb14193c04400e1b6349aaf3850c8ae806436076f653751294a"
+    },
+    "m_2c89eef6c1d8": {
+      "translation": "یک کارت اطلاعاتی فشرده مرتبط با بانک. مکان و تاریخ تقریبی زیر توسط یک نشریه رسمی موزه ملی گرجستان (Georgian National Museum) پشتیبانی می‌شوند.",
+      "source_hash": "2c89eef6c1d8c8e9cf4b9b4ac4fb20b26d0c24a033e453e2263bbd89c5a179d5"
+    },
+    "m_2f0c3d9a1262": {
+      "translation": "نتایج تمرین",
+      "source_hash": "2f0c3d9a1262ce42eca2aeb73895d3dd33f4451124f88deaa3453a27598c95bc"
+    },
+    "m_2f9acb02faa1": {
+      "translation": "قبولی",
+      "source_hash": "2f9acb02faa121bb2a3621951f57b4c690655337edee2e5ac350be2b3be88ea8"
+    },
+    "m_357e9d8b3b3b": {
+      "translation": "نشانگرهای منفی و عدم توانایی پایه را تشخیص دهید.",
+      "source_hash": "357e9d8b3b3bdead3674b2df11547652c8cca585332a341e18adac37b10abcb2"
+    },
+    "m_36c3d9336675": {
+      "translation": "تمرین بانکی",
+      "source_hash": "36c3d9336675db21e6b74dc0546dd2c4a59d2baa557194654c6385995a1fd6df"
+    },
+    "m_39a416920861": {
+      "translation": "جمله را کامل کنید",
+      "source_hash": "39a416920861c4ff56fddaa613170533668583a3da8bbde4bd9b1d065b63c05a"
+    },
+    "m_3c5ac5568bb2": {
+      "translation": "حداقل سن ذکر شده در LAW-001 را به یاد بیاورید.",
+      "source_hash": "3c5ac5568bb2a2f95259e61284eb0b25d419fafa2d9cf8b8addf27a848a4c613"
+    },
+    "m_425305e25df9": {
+      "translation": "مردود",
+      "source_hash": "425305e25df9df108e011164f7ca97522276cf1bc67b8aec3a7139cd60fb9a81"
+    },
+    "m_42fd890b2e6c": {
+      "translation": "نمره‌گذاری‌نشده",
+      "source_hash": "42fd890b2e6cd97be86c4ba783c214c774e8a4e8f866d858813444ef914002b6"
+    },
+    "m_4842f5c73140": {
+      "translation": "چند / چقدر؟",
+      "source_hash": "4842f5c7314074a91d564526873400797bae02f09eba1651a80cd78e046a8409"
+    },
+    "m_4d15fadb9ac7": {
+      "translation": "شرایط نامزدی ریاست‌جمهوری: سن و اقامت",
+      "source_hash": "4d15fadb9ac74a904f3fbc8c6ee3bb22fb8d406d059aead58bb018a369833ea6"
+    },
+    "m_58ea35e6886a": {
+      "translation": "هنوز هیچ توضیح مستندی برای این گزینه موجود نیست.",
+      "source_hash": "58ea35e6886a8c7ae65c4bd27dd49fb887819888dff131229ed4837b65abe166"
+    },
+    "m_6b99d23fe746": {
+      "translation": "همه پیشرفت‌های مطالعاتی محلی بازنشانی شوند؟",
+      "source_hash": "6b99d23fe746ee113a1c97132c73c8f62536a11701abefb86957d8e6e5aaddfb"
+    },
+    "m_6bc88c5c840d": {
+      "translation": "آیا از این جلسه {mode} خارج می‌شوید؟ پیشرفت شما ذخیره شد.",
+      "source_hash": "6bc88c5c840de3d94033fbc3b88dfa237ebdb4e1181507b9bfea57037dc6acd9"
+    },
+    "m_6bd5567b8a6e": {
+      "translation": "نمی‌تواند / قادر نیست",
+      "source_hash": "6bd5567b8a6e7b31dc7abd84bdda3425a7873a8398a1502dfda8163b9ddde922"
+    },
+    "m_6d7d03f561b5": {
+      "translation": "پیشرفت محلی بازنشانی شد.",
+      "source_hash": "6d7d03f561b500772fa453112bce1b181b287ece627aa44bf2d6b3f5748a6480"
+    },
+    "m_6ed0337140bd": {
+      "translation": "چه کسی",
+      "source_hash": "6ed0337140bd32b4adc5000f76333bd8ca6b2b2c9e0bc354335cf341456290e8"
+    },
+    "m_74ce4fd1dae4": {
+      "translation": "واقعیت و منبع زیر را مطالعه کنید.",
+      "source_hash": "74ce4fd1dae47b40aaf8f6d755722670a2811534f4e321f984cf4be7a744a27d"
+    },
+    "m_7711c34e3842": {
+      "translation": "چه تعداد / چقدر",
+      "source_hash": "7711c34e3842177a58da960eba76e9803c66f1849c6e72d5f139f52286f45ca9"
+    },
+    "m_77bc06c55d29": {
+      "translation": "کدام",
+      "source_hash": "77bc06c55d29ee3cfa295b4592e4b2a85a16bb06a8974726b7bfa3d4ca36d5ae"
+    },
+    "m_837672c76b1d": {
+      "translation": "کجا…؟ (راهنمای معنی)",
+      "source_hash": "837672c76b1d0be6b2d36b5e0662d67ef4b7160a682fa2235239922e40f14e11"
+    },
+    "m_84e8fb313a6c": {
+      "translation": "پاسخ بانک سوال را از قاعده کامل واجد شرایط بودن حقوقی متمایز کنید.",
+      "source_hash": "84e8fb313a6c644ba1b9e0da25104cb31556dd1328832a60de605c426c4a5e27"
+    },
+    "m_8de51c6cb45f": {
+      "translation": "این جدول لاتین‌نویسی راهنمایی برای خواندن معادل‌های حروف لاتین است. متن رسمی گرجی را به عنوان سوال نگه دارید؛ لاتین‌نویسی فقط یک راهنما است.",
+      "source_hash": "8de51c6cb45fe723f4eb20e127581d95620e1c4cf469f965557fa9e5c09945d0"
+    },
+    "m_8e29bd4fb065": {
+      "translation": "پاسخ‌ها و توضیحات پس از اتمام آزمون ظاهر می‌شوند.",
+      "source_hash": "8e29bd4fb0658d024cd9b9d284673af90a788abb742ff4498e2d38984b151b1a"
+    },
+    "m_8fc48574323d": {
+      "translation": "صحیح / معتبر (راهنمای معنی)",
+      "source_hash": "8fc48574323dea84c596f043731635d42d09e004cb9077166b9299b8ba20e868"
+    },
+    "m_92b9c077e39a": {
+      "translation": "نشانک {id}",
+      "source_hash": "92b9c077e39adbef9fd664a4bb6265158150dcefe1d745c3a295baf617aa6c24"
+    },
+    "m_96c3848f6b7d": {
+      "translation": "هنگام نگاه کردن به متن گرجی، از ستون لاتین‌نویسی ملی به عنوان راهنمای خواندن استفاده کنید.",
+      "source_hash": "96c3848f6b7dff3f789e3a5c17e290084af99e3a76e9f1ca17e60086ba7fe2bf"
+    },
+    "m_99a7026172d4": {
+      "translation": "سبک / روشن",
+      "source_hash": "99a7026172d42714d0293e5598ec1c8e8260d7d0c4b8582ad002c1883494e216"
+    },
+    "m_9ae66cd223f4": {
+      "translation": "نتیجه در انتظار",
+      "source_hash": "9ae66cd223f47d2c567f0bc06876bc4f2c5aaa21399c24a81f0b7b155f0b6f19"
+    },
+    "m_a8a57dbc0767": {
+      "translation": "نادرست",
+      "source_hash": "a8a57dbc076774bf9ccc791d7f0d74fada5e36e20004eb080d5de7773ba17de2"
+    },
+    "m_aa9654ee3ec0": {
+      "translation": "پاسخ‌داده‌نشده",
+      "source_hash": "aa9654ee3ec07c9738112d07ee3de2d608c22757c9e3479960af7241c7ca58c6"
+    },
+    "m_aca01a1a3a27": {
+      "translation": "صحیح",
+      "source_hash": "aca01a1a3a27d35c264a8104b0f2817aa31a8a29f8eec1e6cceddc6ac208c723"
+    },
+    "m_b204e5781103": {
+      "translation": "ماده 50 بند 2 می‌گوید نامزد باید شهروند گرجستان با حق رای باشد، 40 سال تمام داشته باشد و حداقل 15 سال در گرجستان زندگی کرده باشد.",
+      "source_hash": "b204e57811036639cbb870b08d4a57991c71d5451a722faafa5136f7fb1b7ad8"
+    },
+    "m_b39dcf53fdf0": {
+      "translation": "ابتدا این شکل‌های سطحی را بخوانید. فهرست بر اساس تعداد وقوع اندازه‌گیری‌شده آن‌ها در متن سوالات و گزینه‌ها مرتب شده است؛ اشکال تصریف‌شده یا ادغام‌شده ممکن است با آن‌ها شمارش نشده باشند. معانی انگلیسی، تعاریف کوتاه لغت‌نامه هستند، نه ترجمه‌های کامل.",
+      "source_hash": "b39dcf53fdf0f71582731183339546110b0059dc4ee0ffdcf94421c9b97c7d14"
+    },
+    "m_b48111c10c65": {
+      "translation": "کجا",
+      "source_hash": "b48111c10c65fc119368edafb19f97451759ee90b3f44647368135ca47aa4753"
+    },
+    "m_b8cbd7e29a2b": {
+      "translation": "سن تقریبی در HIST-002 را به خاطر بسپارید.",
+      "source_hash": "b8cbd7e29a2b0f13dcbaeb306900ed66573201b6a55b10f90d13f2caab442d44"
+    },
+    "m_bdb42d6d8543": {
+      "translation": "33 حرف فعلی مخدْرولی (Mkhedruli) را بشناسید.",
+      "source_hash": "bdb42d6d8543336317c286e881c5cc17c548b1a9b574dd582da643deb1e52e1d"
+    },
+    "m_c42fba37e2b2": {
+      "translation": "قبل از ترجمه بقیه پرسش، کلمات پرسشی را شناسایی کنید.",
+      "source_hash": "c42fba37e2b214ab344de58e8a54ea8d9ec8f742b3a93ef0d914770f83b85d1d"
+    },
+    "m_c6e332314bb1": {
+      "translation": "نتایج آزمون",
+      "source_hash": "c6e332314bb1175ed178244f5a968eed3588882ebb03510f7f4f707c417606d8"
+    },
+    "m_dbd3a70437ef": {
+      "translation": "آزمون واقعی",
+      "source_hash": "dbd3a70437ef1119a97f0c8cdadf308dd9e7d563170db63b871b2cad9e342e29"
+    },
+    "m_de8ad3d3a59f": {
+      "translation": "گزینه‌های نادرست دلیل خود را بلافاصله نشان می‌دهند.",
+      "source_hash": "de8ad3d3a59f2c1aa1f459bde3a521f107cfdd5e7a748cf43c21f7f8cc0c1456"
+    },
+    "m_e0c1325b414f": {
+      "translation": "چه کسی ...؟ (راهنمای معنی)",
+      "source_hash": "e0c1325b414fcbc26503e85617c25dd62bf92dedd3e411fd2499621e6af404c8"
+    },
+    "m_e6bb5689beec": {
+      "translation": "تاریک",
+      "source_hash": "e6bb5689beec52c4672bd4df92c3613d128d30cdc2b704f76953fe43d89c4ae8"
+    },
+    "m_e7932041b701": {
+      "translation": "تمرین",
+      "source_hash": "e7932041b7015d184f77bc5a4befcd13a1910a2735567c087c89afc794135c09"
+    },
+    "m_e945e57b850e": {
+      "translation": "در دمانیسی، موزه ملی گرجستان (Georgian National Museum) بقایای انسان‌تباران، فسیل‌های حوانات و ابزارهای سنگی قدمت‌یافته به حدود 1.8 میلیون سال پیش را توصیف می‌کند.",
+      "source_hash": "e945e57b850e69c30ea3734fdb4bf1985089ef7b8edc5b77702e74a386981249"
+    },
+    "m_ed5f38845467": {
+      "translation": "حروف مخدْرولی (Mkhedruli) را بخوانید",
+      "source_hash": "ed5f38845467ceed2a9d1d8e5612975aacdfc0b8c381143bbbfd5dc3c2e132b1"
+    },
+    "m_f37a649e40e1": {
+      "translation": "دمانیسی و قدیمی‌ترین بقایای انسانی",
+      "source_hash": "f37a649e40e18d9ea61bf44bb55a4e91a58abd68175d34f8c69bc3a794e660af"
+    },
+    "m_f3c24d87aed0": {
+      "translation": "رمزگشایی کلمات پرسشی رایج",
+      "source_hash": "f3c24d87aed0b0ee214c8d9bb6ca0a8f74d8c88f4be5fa559847df9b4a587094"
+    },
+    "m_f6877f84a4eb": {
+      "translation": "کدام ...؟ (راهنمای معنی)",
+      "source_hash": "f6877f84a4eb3c02081cb5a6d33a0b9f60b91661310ad916f398f6096a8e9e8a"
+    },
+    "m_f9d1884ff5fa": {
+      "translation": "چه زمانی ...؟ (راهنمای معنی)",
+      "source_hash": "f9d1884ff5fa0c0033117487158edf9e9d877c8fc2142b43598753c1b8cfe40f"
+    },
+    "m_53496827fe19": {
+      "translation": "خروج از این {mode} آن را به پایان می‌رساند. ادامه می‌دهید؟",
+      "source_hash": "53496827fe19c3c41539b1741825df790f0977de6b9daa99bffd01024a2465b8"
+    },
+    "m_55b91a3c295c": {
+      "translation": "{count} درس برگرفته شده",
+      "source_hash": "55b91a3c295ca1e6bb8584a68692a6ac0246894ac11dfaba1c17ca77ee32fd16"
+    },
+    "m_a8cd9438d34e": {
+      "translation": "{count} درس برگرفته شده",
+      "source_hash": "a8cd9438d34e0bcbb67163ea4ac3895d5954b4ae3f8c7e8a1b4e7ba3c543a39e"
+    },
+    "m_00054e0c560f": {
+      "translation": "بازبینی اکنون موعد است",
+      "source_hash": "00054e0c560f4280179019cdbb1b0355e35942b04c735f3e549ca600e60d6642"
+    },
+    "m_189d3d8e67c0": {
+      "translation": "پیشرفت صادر شد.",
+      "source_hash": "189d3d8e67c01b96fd8298c50d524841a5e03e13af056cc6428cbc404579ec2b"
+    },
+    "m_3d86eb082e36": {
+      "translation": "پاسخ‌داده‌نشده",
+      "source_hash": "3d86eb082e3605a86d207bf5a080fadfa335c5c569dcd8b1bef8dc7b1a204a08"
+    },
+    "m_401baa07e981": {
+      "translation": "آن پرونده یک فایل خروجی پیشرفت معتبر نیست. پیشرفت فعلی شما حفظ شد.",
+      "source_hash": "401baa07e981d7227408b0d096233ce868ba2ff5fe087ea9924bfa7b557346bd"
+    },
+    "m_5314becbd61c": {
+      "translation": "همه سوالات",
+      "source_hash": "5314becbd61c45e7ba843d263b3a7f77238e88c1d1accaad405a064f4c54bdf1"
+    },
+    "m_616fdd791a2b": {
+      "translation": "تاریخ ناموجود",
+      "source_hash": "616fdd791a2b8b0facd3b4f1c661b3e2f2c8cae829c8ef43ac52947a2a4ca75c"
+    },
+    "m_6cd9b33ac1be": {
+      "translation": "پیشرفت وارد شد.",
+      "source_hash": "6cd9b33ac1be32c2072aea0e32e259d527113f5b57b054928de3bf1da582457b"
+    },
+    "m_7e49c68db30e": {
+      "translation": "بدون پاسخ",
+      "source_hash": "7e49c68db30e39dc72d346ee51ddc7e9a283ce3ad6ece4fa786612919313d8ab"
+    },
+    "m_8234ee48db1d": {
+      "translation": "بازبینی بعدی {date}",
+      "source_hash": "8234ee48db1d98db4d3b60e0877a9d978b5811af81a50470d80f036abb168482"
+    },
+    "m_aa69cfa701a6": {
+      "translation": "نشان‌شده",
+      "source_hash": "aa69cfa701a651315b392b214a48c98804d89ea665e005ef05c557b7ac7c51a5"
+    },
+    "m_af8923e3b87d": {
+      "translation": "دیده نشده",
+      "source_hash": "af8923e3b87d7a7ddc2b6c2a3433d28a0ab932a7678e0d1403160597badfd037"
+    },
+    "m_b158bc3b70a9": {
+      "translation": "ادامه بخش",
+      "source_hash": "b158bc3b70a927373d4cb25e3fbdb0cdf551c86b1c39802be4f3ca1150a9816b"
+    },
+    "m_cfef78efd713": {
+      "translation": "جلسه تمرین",
+      "source_hash": "cfef78efd713c69f636dd1d25a51f4470538b6e9ab797cacc6a1c19b20d6d475"
+    },
+    "m_deeebf0e5d5d": {
+      "translation": "آزمون واقعی",
+      "source_hash": "deeebf0e5d5df513318ca570a9b1f25a2b954bbcd1c48fc5756caa3f0cb4affe"
+    },
+    "m_f7a9d7437e96": {
+      "translation": "سوال بعدی",
+      "source_hash": "f7a9d7437e96463835a47a3a8332a40fa38870f56ff117c1cc0a041958c95beb"
+    },
+    "m_050b75c61a6a": {
+      "translation": "تبدیل مارک‌داون قانون گرجی (Georgian Law)",
+      "source_hash": "050b75c61a6a2c1e698096d86cf4b28b17b271b3a95c90e823fd59c3db1af1fd"
+    },
+    "m_09e90a7f63d8": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: بسیاری",
+      "source_hash": "09e90a7f63d897a6fe2035528ae3f8c70a5f8b43ad5e2f4413e09e63b98bf173"
+    },
+    "m_219c7e71d617": {
+      "translation": "بانک سوالات آزمون شهروندی زبان گرجی",
+      "source_hash": "219c7e71d617aa3463994ca7c911a244a63970b316d3b8a789329f48fbc553df"
+    },
+    "m_2ed832f49f4d": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: بد",
+      "source_hash": "2ed832f49f4d6a852d0d823b541225c42746d1eb76a6ec4b6d4a1882ad7121c6"
+    },
+    "m_4125e6f54fde": {
+      "translation": "تبدیل مارک‌داون زبان گرجی (Georgian Language)",
+      "source_hash": "4125e6f54fde7e12eebed6b3d29c7c1f27197d450d195b35ad559189e3a43152"
+    },
+    "m_4ad06cb21b71": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: توانستن",
+      "source_hash": "4ad06cb21b714b6ec97af067c35c9d61bd3e2663b9aabdd495a6b8221f0fd177"
+    },
+    "m_4c8f23affb06": {
+      "translation": "موزه ملی گرجستان: بروشور منطقه حفاظت شده موزه دمانیسی",
+      "source_hash": "4c8f23affb064e9d2ddaa06d3a7c78be64552ce2cadc8c291b556c851891c030"
+    },
+    "m_4ded19709bb8": {
+      "translation": "گروه‌های ساقه",
+      "source_hash": "4ded19709bb858417b271adebb20cd5cf1ae6973410f94810b72718945853f6c"
+    },
+    "m_6bee49b35fc7": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: نه",
+      "source_hash": "6bee49b35fc7cf48da38c1f32068a1ff4b06c51613771a0d333757ea52ee0f14"
+    },
+    "m_7a94acf09d99": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: چه زمانی",
+      "source_hash": "7a94acf09d99f97df392fb8a577fdbc8f7905480ab8c7bda2f9a77fc66c1a0e6"
+    },
+    "m_7dd2f48977d7": {
+      "translation": "قانون اساسی گرجستان، نسخه تلفیق‌شده (نهایی)",
+      "source_hash": "7dd2f48977d7fd37e265afb251e29c790514f93dbeacebdbfc11bfca46cefc83"
+    },
+    "m_82ae9add2f18": {
+      "translation": "بانک سوالات آزمون شهروندی قانون گرجی",
+      "source_hash": "82ae9add2f18cfe3766bc551ca85907a6d71d5a4edfb5b36e6dca9a831416482"
+    },
+    "m_86c8a9e8268e": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: درست",
+      "source_hash": "86c8a9e8268ef15af679d5cea3dae5bd4a2393d90110908253f74932ce4d6fb6"
+    },
+    "m_8b2331eb6535": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: چه کسی",
+      "source_hash": "8b2331eb65351ceb6a997ec301079544cecefcacee3a7f1ba1505eff391933f8"
+    },
+    "m_af8f063b4b7c": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: کدام",
+      "source_hash": "af8f063b4b7cfd088890e264bf5a4bc26576ae04f5093959ab26ff4608f6b2e3"
+    },
+    "m_be9c99a4a331": {
+      "translation": "بانک سوالات آزمون شهروندی تاریخ گرجی",
+      "source_hash": "be9c99a4a33186118f405272e63cef95db1e42e152669d3dca490233e68bc36c"
+    },
+    "m_c1204e9cb148": {
+      "translation": "گروه ساقه",
+      "source_hash": "c1204e9cb148dbbaee3d8e15b27d051323cf7ca1aa2cf7f73d3cb461d0a8e6e0"
+    },
+    "m_dedc9dd5c0e6": {
+      "translation": "جدول لاتین‌نویسی ملی گرجستان 2011",
+      "source_hash": "dedc9dd5c0e6efd84c519f45e449b21a1fe10d3c4e224cf86515e1f71b5a490e"
+    },
+    "m_e3e62f7edd49": {
+      "translation": "فرهنگ لغت آنلاین جامع انگلیسی-گرجی: کجا",
+      "source_hash": "e3e62f7edd49c49022d90591687bce5bcf8fea026a0e324583e40eb8767a8900"
+    },
+    "m_eb196d169907": {
+      "translation": "تبدیل مارک‌داون تاریخ گرجی (Georgian History)",
+      "source_hash": "eb196d1699077920f75497f17880d6418cc4da6a2dbc5c2649909093238b6b8d"
+    },
+    "m_fbfd11c5a3bf": {
+      "translation": "موزه ملی گرجستان: کشفیات دمانیسی (Georgian National Museum: Dmanisi discoveries)",
+      "source_hash": "fbfd11c5a3bfde77a262ab28c9b615b28fb4faf5fa05aaa9ff9658e8398ed7d3"
+    },
+    "m_0b5595b447f1": {
+      "translation": "بدون نمره",
+      "source_hash": "0b5595b447f1faae13b1bb9fef7680179290980826782e0ef6fc04d159afa621"
+    },
+    "m_1d4ffa2b3478": {
+      "translation": "پاسخ داده نشده",
+      "source_hash": "1d4ffa2b34782393b95387ce5d785c317d0d1286db7d01b8d2abd4e1c9bba993"
+    },
+    "m_52b71c2f79e3": {
+      "translation": "ترجمه در دسترس نیست.",
+      "source_hash": "52b71c2f79e3b70d46abdf261f9b582fe3f863ab682565e5e8b22253e22de507"
+    },
+    "m_53ce6cad67a4": {
+      "translation": "پنهان کردن ترجمه",
+      "source_hash": "53ce6cad67a4d1beba9d751a91f38bfbce99d5ec57ae1f4ddd3436630c8b462c"
+    },
+    "m_8fe147696fbf": {
+      "translation": "ترجمه",
+      "source_hash": "8fe147696fbf47f30d37aeb7ba669ce027c1a598e0d260cbbf0532c64f88a57e"
+    },
+    "m_9e939388ad47": {
+      "translation": "راهنمای ترجمه",
+      "source_hash": "9e939388ad472c3946c3cd87b71215ad3c44892e4af3d1f6871750b1783d4ebe"
+    },
+    "m_adbff43d5675": {
+      "translation": "ترجمه در طول آزمون زمان‌دار غیرفعال است.",
+      "source_hash": "adbff43d567542f5f1435ee148f0fc5d518f03fd00079c14ed3ff8da169ad65c"
+    },
+    "m_fd11e0048ea9": {
+      "translation": "ترجمه توضیحات",
+      "source_hash": "fd11e0048ea95964484b820c34785ee9182abf6a9792941d188aff26b8e0ab81"
     }
   }
 }

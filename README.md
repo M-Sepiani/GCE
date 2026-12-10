@@ -44,3 +44,7 @@ The supplied answer markings are the baseline and are preserved verbatim. Missin
 ## Hosting
 
 The Vite build is static and can be hosted on GitHub Pages or another static host. `.github/workflows/pages.yml` validates and builds the app with the repository path, then deploys only the `dist/` output after pushes to `main` or a manual workflow run. GitHub Pages is not enabled for this repository yet. A repository admin must set the Pages publishing source to **GitHub Actions** before deployment can succeed. The repository is currently private; GitHub Pages availability for private repositories depends on the account or organization plan, and a published Pages site is public on the internet. Repository settings and visibility have not been changed. See [GitHub's Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). GitHub Actions also runs data validation, unit tests, and the production build on pushes and pull requests.
+
+## Persian and question translations
+
+English and Persian question glosses are separate from the official Georgian bank. Persian interface and lesson content use right-to-left layout, Vazirmatn, and Latin digits. Translation generation runs offline from scripts with keys read only from the process environment; the app makes no Gemini calls. See [the translation workflow](docs/translation-workflow.md) and [the quality report](docs/translation-quality-report.md).

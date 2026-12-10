@@ -1,6 +1,6 @@
 # Persian UI and content pilot
 
-40 sample strings from current app labels and source-backed teaching content. Generated directly from English with `gemini-3.5-flash-lite`; Latin digits requested. These drafts need human review before full Persian UI/content generation.
+40 sample strings from current app labels and source-backed teaching content. Generated directly from English with `gemini-3.5-flash-lite`; Latin digits requested. The user approved this pilot for full Persian UI/content generation. The full message resource and its automated review are summarized in `translation-quality-report.md`.
 
 Automated checks flagged two entries for number/citation review (`ui.all_questions`, `ui.exam_instructions`). Placeholder checks passed. The Georgian terms in the explanation are intentionally retained in Georgian script.
 

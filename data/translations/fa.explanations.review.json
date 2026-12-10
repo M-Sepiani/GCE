@@ -244,6 +244,55 @@
       "issues": [
         "numbers/dates differ; review"
       ]
+    },
+    {
+      "id": "LAW-001",
+      "option": "ა",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "LAW-001",
+      "option": "ბ",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "LAW-001",
+      "option": "დ",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "HIST-002",
+      "option": "ა",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "HIST-002",
+      "option": "გ",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "HIST-002",
+      "option": "დ",
+      "issues": [
+        "number/date differs; review"
+      ]
+    },
+    {
+      "id": "LANG-060",
+      "option": "გ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
     }
   ]
 }

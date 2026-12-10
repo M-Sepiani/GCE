@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
-import { TranslationAid } from './TranslationAid';
+import { applyTranslationOverrides, TranslationAid } from './TranslationAid';
+import { t } from './i18n';
 
 const question = {
   questionId: 'LANG-001',
@@ -12,6 +13,13 @@ const question = {
 afterEach(cleanup);
 
 describe('TranslationAid', () => {
+  it('lets documented manual overrides take precedence without changing generated records', () => {
+    const generated = { translations: { Q1: { question: 'generated question', options: { 'ა': 'generated option', 'ბ': 'second option' } } } };
+    const overridden = applyTranslationOverrides(generated, { translations: { Q1: { question: 'reviewed question', options: { 'ა': 'reviewed option' } } } });
+    expect(overridden.translations.Q1).toEqual({ question: 'reviewed question', options: { 'ა': 'reviewed option', 'ბ': 'second option' } });
+    expect(generated.translations.Q1.question).toBe('generated question');
+  });
+
   it('shows the source and option glosses only after the learner toggles it', () => {
     render(<TranslationAid {...question} language="en" />);
     expect(screen.queryByText(/Giorgi this year finished/)).toBeNull();
@@ -29,17 +37,17 @@ describe('TranslationAid', () => {
 
   it('blocks translation during a timed exam by default', () => {
     render(<TranslationAid {...question} language="fa" examActive />);
-    expect(screen.getByRole('button', { name: 'ترجمه' }).hasAttribute('disabled')).toBe(true);
-    expect(screen.getByText('ترجمه در آزمون زمان‌دار غیرفعال است.')).toBeTruthy();
+    expect(screen.getByRole('button', { name: t('Translate', 'fa') }).hasAttribute('disabled')).toBe(true);
+    expect(screen.getByText(t('Translation is disabled during the timed exam.', 'fa'))).toBeTruthy();
   });
 
   it('does not show explanations unless the caller says an explanation is already visible', () => {
     const { rerender } = render(<TranslationAid {...question} language="fa" />);
-    fireEvent.click(screen.getByRole('button', { name: 'ترجمه' }));
-    expect(screen.queryByText('ترجمهٔ توضیح')).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: 'پنهان‌کردن ترجمه' }));
+    fireEvent.click(screen.getByRole('button', { name: t('Translate', 'fa') }));
+    expect(screen.queryByText(t('Explanation translation', 'fa'))).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: t('Hide translation', 'fa') }));
     rerender(<TranslationAid {...question} language="fa" visibleExplanationOption="გ" />);
-    fireEvent.click(screen.getByRole('button', { name: 'ترجمه' }));
-    expect(screen.getByText('ترجمهٔ توضیح')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: t('Translate', 'fa') }));
+    expect(screen.getByText(t('Explanation translation', 'fa'))).toBeTruthy();
   });
 });
