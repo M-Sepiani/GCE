@@ -1,0 +1,284 @@
+{
+  "failures": [
+    {
+      "id": "LANG-001",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-001",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-001",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-002",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-002",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-002",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-003",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-003",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-003",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-004",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-004",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-004",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-005",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-005",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-005",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-006",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-006",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-006",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-007",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-007",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-007",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-008",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-008",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-008",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-009",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-009",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-009",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-010",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-010",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-010",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-011",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-011",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-011",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-012",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-012",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-012",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-013",
+      "option": "ბ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-013",
+      "option": "გ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-013",
+      "option": "დ",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    },
+    {
+      "id": "LANG-014",
+      "option": "ა",
+      "issues": [
+        "Georgian text present; verify quoted terms and glosses"
+      ]
+    }
+  ]
+}
