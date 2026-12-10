@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-`npm run validate:data` validates the question bank and answer provenance, regenerates the explanation coverage and language explanation audit, and enforces the 50-word language limit. `npm run build` runs those checks before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests. `npm run analyze:bank` regenerates the descriptive analysis report.
+`npm run validate:data` validates the question bank and answer provenance, regenerates the explanation coverage and language explanation audit, and enforces the 50-word language limit. `npm run validate:translations` checks all generated language resources, source hashes, option keys, numbers, placeholders, length ratios, and possible answer cues. `npm run build` runs those checks before TypeScript compilation and the Vite build. `npm test` runs the exam-core unit tests. `npm run analyze:bank` regenerates the descriptive analysis report.
 
 ## Answer handling
 

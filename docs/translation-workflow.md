@@ -33,7 +33,7 @@ To translate available wrong-option explanations without modifying their source,
 
 ## Review and override
 
-Inspect the generated `.review.json` reports after each run. They flag missing or empty strings, number/date differences, placeholder changes, and retained Georgian-term differences. A flag is a request for human review, not proof the translation is wrong. Review the original Georgian and approved English source before correcting anything.
+Run `python scripts/validate_translations.py` after generation; it checks every existing record and writes deterministic `.review.json` reports. Inspect those reports after each run. They flag missing or empty strings, number/date differences, placeholder changes, and retained Georgian-term differences. A flag is a request for human review, not proof the translation is wrong. Review the original Georgian and approved English source before correcting anything.
 
 Do not hand-edit generated question translations. For a reviewed correction, add only that field to the matching `manual-overrides.<language>.json`; the loader merges it over generated content. No manual overrides are currently present. The question translator writes a separate review report and stores source hashes so changed source records are regenerated.
 

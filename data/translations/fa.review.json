@@ -27,26 +27,20 @@
     {
       "id": "HIST-033",
       "issues": [
-        "leftover Georgian script"
-      ]
-    },
-    {
-      "id": "HIST-035",
-      "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option ა"
       ]
     },
     {
       "id": "HIST-036",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option გ"
       ]
     },
     {
       "id": "HIST-074",
       "issues": [
-        "leftover Georgian script",
-        "leftover Georgian script"
+        "unmatched Georgian script: option ა",
+        "unmatched Georgian script: option გ"
       ]
     },
     {
@@ -76,27 +70,27 @@
     {
       "id": "HIST-086",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option ბ"
       ]
     },
     {
       "id": "HIST-098",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option ბ"
       ]
     },
     {
       "id": "HIST-100",
       "issues": [
-        "leftover Georgian script",
-        "leftover Georgian script",
-        "leftover Georgian script"
+        "unmatched Georgian script: option ა",
+        "unmatched Georgian script: option ბ",
+        "unmatched Georgian script: option გ"
       ]
     },
     {
       "id": "HIST-103",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option ბ"
       ]
     },
     {
@@ -114,7 +108,7 @@
     {
       "id": "HIST-135",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option დ"
       ]
     },
     {
@@ -136,21 +130,15 @@
       ]
     },
     {
-      "id": "HIST-156",
-      "issues": [
-        "leftover Georgian script"
-      ]
-    },
-    {
       "id": "HIST-186",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: option დ"
       ]
     },
     {
       "id": "HIST-196",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: question"
       ]
     },
     {
@@ -168,8 +156,8 @@
     {
       "id": "LANG-181",
       "issues": [
-        "leftover Georgian script",
-        "leftover Georgian script"
+        "unmatched Georgian script: option დ",
+        "unmatched Georgian script: question"
       ]
     },
     {
@@ -181,8 +169,8 @@
     {
       "id": "LANG-183",
       "issues": [
-        "leftover Georgian script",
-        "numbers or dates changed or missing"
+        "numbers or dates changed or missing",
+        "unmatched Georgian script: question"
       ]
     },
     {
@@ -194,7 +182,7 @@
     {
       "id": "LANG-190",
       "issues": [
-        "leftover Georgian script"
+        "unmatched Georgian script: question"
       ]
     },
     {
