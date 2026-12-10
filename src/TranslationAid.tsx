@@ -4,6 +4,7 @@ import persian from '../data/translations/fa.json';
 import persianExplanations from '../data/translations/fa.explanations.json';
 import englishOverrides from '../data/translations/manual-overrides.en.json';
 import persianOverrides from '../data/translations/manual-overrides.fa.json';
+import persianExplanationOverrides from '../data/translations/manual-overrides.fa.explanations.json';
 import { type AppLanguage, t } from './i18n';
 
 type Locale = AppLanguage;
@@ -19,7 +20,8 @@ type Props = {
 
 type QuestionTranslation = { question: string; options: Record<string, string> };
 type TranslationResource = { translations: Record<string, QuestionTranslation> };
-export function applyTranslationOverrides(base: TranslationResource, overrides: TranslationResource): TranslationResource {
+type TranslationOverrides = { translations: Record<string, Partial<QuestionTranslation> & { options?: Record<string, string> }> };
+export function applyTranslationOverrides(base: TranslationResource, overrides: TranslationOverrides): TranslationResource {
   const translations = { ...base.translations };
   for (const [id, override] of Object.entries(overrides.translations)) {
     const current = translations[id] || { question: '', options: {} };
@@ -27,9 +29,25 @@ export function applyTranslationOverrides(base: TranslationResource, overrides: 
   }
   return { translations };
 }
-const enData = applyTranslationOverrides(english as TranslationResource, englishOverrides as TranslationResource);
-const faData = applyTranslationOverrides(persian as TranslationResource, persianOverrides as TranslationResource);
-const faExplanationData = persianExplanations as { items: Record<string, Record<string, { translation: string }>> };
+const enData = applyTranslationOverrides(english as TranslationResource, englishOverrides as TranslationOverrides);
+const faData = applyTranslationOverrides(persian as TranslationResource, persianOverrides as TranslationOverrides);
+export function applyExplanationOverrides(
+  base: { items: Record<string, Record<string, { translation: string }>> },
+  overrides: { items: Record<string, Record<string, { translation: string }>> },
+) {
+  const items = { ...base.items };
+  for (const [id, options] of Object.entries(overrides.items)) {
+    items[id] = { ...items[id] };
+    for (const [letter, entry] of Object.entries(options)) {
+      items[id][letter] = { ...items[id][letter], ...entry };
+    }
+  }
+  return { items };
+}
+const faExplanationData = applyExplanationOverrides(
+  persianExplanations as { items: Record<string, Record<string, { translation: string }>> },
+  persianExplanationOverrides as { items: Record<string, Record<string, { translation: string }>> },
+);
 
 export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false, visibleExplanationOption }: Props) {
   const [open, setOpen] = useState(false);

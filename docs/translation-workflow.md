@@ -7,6 +7,7 @@ The production app is local-first. All translations are bundled as JSON resource
 - `data/translations/en.json` and `fa.json` contain per-question glosses, keyed by question ID and option letter. Each record stores a source hash; file metadata records the model, generation date, prompt version, source, and text direction.
 - `data/translations/fa.explanations.json` holds Persian versions of existing wrong-option explanations. It is separate from `data/explanations.json`.
 - `data/translations/manual-overrides.en.json` and `manual-overrides.fa.json` are optional human-reviewed question overrides. Put only corrected fields in `translations[QUESTION_ID]`; an override for a question or option takes precedence over its generated value. Keep the generated files untouched.
+- `data/translations/manual-overrides.fa.explanations.json` contains human-reviewed Persian explanation corrections keyed by question ID and option. It takes precedence over `fa.explanations.json`; both remain separate from `data/explanations.json`.
 - `data/i18n/messages.en.json` and `messages.fa.json` hold translated interface, lesson, glossary, and source-title strings. `messages.fa.review.json` records automated checks.
 - `data/translations/glossary.en.json` and `glossary.fa.json` are the shared terminology lists. Question glosses use literal, readable Georgian-order phrasing; Persian UI and teaching prose use natural standard Persian and Latin digits.
 
@@ -35,7 +36,7 @@ To translate available wrong-option explanations without modifying their source,
 
 Run `python scripts/validate_translations.py` after generation; it checks every existing record and writes deterministic `.review.json` reports. Inspect those reports after each run. They flag missing or empty strings, number/date differences, placeholder changes, and retained Georgian-term differences. A flag is a request for human review, not proof the translation is wrong. Review the original Georgian and approved English source before correcting anything.
 
-Do not hand-edit generated question translations. For a reviewed correction, add only that field to the matching `manual-overrides.<language>.json`; the loader merges it over generated content. No manual overrides are currently present. The question translator writes a separate review report and stores source hashes so changed source records are regenerated.
+Do not hand-edit generated question or explanation translations. For a reviewed correction, add only that field to the matching manual override file; the app merges it over generated content. Explanation override entries also store the corresponding source hash. The question translator writes a separate review report and stores source hashes so changed source records are regenerated.
 
 ## Add another language
 

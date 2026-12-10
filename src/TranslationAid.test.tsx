@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import { applyTranslationOverrides, TranslationAid } from './TranslationAid';
 import { t } from './i18n';
+import persian from '../data/translations/fa.json';
 
 const question = {
   questionId: 'LANG-001',
@@ -39,6 +40,14 @@ describe('TranslationAid', () => {
     render(<TranslationAid {...question} language="fa" examActive />);
     expect(screen.getByRole('button', { name: t('Translate', 'fa') }).hasAttribute('disabled')).toBe(true);
     expect(screen.getByText(t('Translation is disabled during the timed exam.', 'fa'))).toBeTruthy();
+  });
+
+  it('allows an opted-in timed-exam gloss without exposing an explanation or answer status', () => {
+    const { container } = render(<TranslationAid {...question} language="fa" examActive allowExamTranslation />);
+    fireEvent.click(screen.getByRole('button', { name: t('Translate', 'fa') }));
+    expect(screen.getByText((persian as any).translations['LANG-001'].question)).toBeTruthy();
+    expect(container.querySelector('.gloss-explanation')).toBeNull();
+    expect(screen.queryByText(t('Correct answer', 'fa'))).toBeNull();
   });
 
   it('does not show explanations unless the caller says an explanation is already visible', () => {

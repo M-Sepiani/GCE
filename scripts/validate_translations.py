@@ -35,17 +35,124 @@ def question_hash(question: dict[str, Any]) -> str:
     return hashlib.sha256(source.encode("utf-8")).hexdigest()
 
 
-def normalized_numbers(text: str) -> list[str]:
-    def roman_value(value: str) -> int:
-        values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
-        total = 0
-        for index, char in enumerate(value):
-            amount = values[char]
-            total += -amount if index + 1 < len(value) and amount < values[value[index + 1]] else amount
-        return total
+DIGIT_MAP = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+ROMAN_VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
 
-    values = NUMBER.findall(text)
-    return sorted(str(roman_value(value)) if re.fullmatch(r"[IVXLCDM]{2,}", value) else value for value in values)
+
+def roman_value(value: str) -> int:
+    total = 0
+    for index, char in enumerate(value):
+        amount = ROMAN_VALUES[char]
+        total += -amount if index + 1 < len(value) and amount < ROMAN_VALUES[value[index + 1]] else amount
+    return total
+
+
+def canonical_roman(value: str) -> bool:
+    number = roman_value(value)
+    if number < 1 or number > 3999:
+        return False
+    numerals = ((1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
+    rest = number
+    canonical = ""
+    for amount, symbol in numerals:
+        count, rest = divmod(rest, amount)
+        canonical += symbol * count
+    return canonical == value
+
+
+def normalized_numbers(text: str) -> list[str]:
+    text = text.translate(DIGIT_MAP)
+    # Treat a space/comma between a 1–3 digit group and a three-digit group as
+    # a thousands separator (Georgian source uses 422 000; Persian may use 422000).
+    text = re.sub(r"(?<=\d)[ ,](?=\d{3}(?:\D|$))", "", text)
+    values = re.findall(r"\d+", text)
+    for match in re.finditer(r"\b[IVXLCDM]+\b", text):
+        token = match.group(0)
+        before = text[max(0, match.start() - 24):match.start()]
+        after = text[match.end():match.end() + 32]
+        # Roman numerals are compared when they explicitly denote a century;
+        # elsewhere they are usually part of proper names and may be rendered
+        # as words in English or Persian.
+        century_marker = r"(?:century|საუკუნ[\u10A0-\u10FF]*|قرن[^\s]{0,5}|سده(?:[‌ ]ی|[‌ ]?های)?)"
+        is_century = bool(
+            re.match(rf"\s+{century_marker}", after, re.IGNORECASE)
+            or re.match(rf"[-–—]\s*[IVXLCDM]+\s+{century_marker}", after, re.IGNORECASE)
+            or re.search(rf"{century_marker}\s*$", before, re.IGNORECASE)
+            or re.search(rf"{century_marker}\s+[IVXLCDM]+[-–—]\s*$", before, re.IGNORECASE)
+            or re.search(rf"{century_marker}\s+[IVXLCDM]+\s+(?:to|تا)\s*$", before, re.IGNORECASE)
+        )
+        if is_century and canonical_roman(token):
+            values.append(str(roman_value(token)))
+    return sorted(values)
+
+
+def spelled_numbers(text: str) -> list[str]:
+    """Return common written cardinal/ordinal equivalents for fallback comparison."""
+    values: list[str] = []
+    ordinal_groups = [
+        (1, r"\bfirst\b|(?<![\u0600-\u06FF])(?:اول(?:ین)?|نخست(?:ین)?)(?![\u0600-\u06FF])|პირველ[\u10A0-\u10FF]*"),
+        (2, r"\bsecond\b|(?<![\u0600-\u06FF])دوم(?![\u0600-\u06FF])|მეორე[\u10A0-\u10FF]*"),
+        (3, r"\bthird\b|(?<![\u0600-\u06FF])سوم(?![\u0600-\u06FF])|\bმესამე(?:ს|ის|ში|მა|ზე)?"),
+        (4, r"\bfourth\b|(?<![\u0600-\u06FF])چهارم(?![\u0600-\u06FF])|\bმეოთხე(?:ს|ის|ში|მა|ზე)?"),
+        (5, r"\bfifth\b|(?<![\u0600-\u06FF])پنجم(?![\u0600-\u06FF])|\bმეხუთე(?:ს|ის|ში|მა|ზე)?"),
+        (6, r"\bsixth\b|(?<![\u0600-\u06FF])ششم(?![\u0600-\u06FF])|\bმეექვსე(?:ს|ის|ში|მა|ზე)?"),
+        (7, r"\bseventh\b|(?<![\u0600-\u06FF])هفتم(?![\u0600-\u06FF])|\bმეშვიდე(?:ს|ის|ში|მა|ზე)?"),
+        (8, r"\beighth\b|(?<![\u0600-\u06FF])هشتم(?![\u0600-\u06FF])|\bმერვე(?:ს|ის|ში|მა|ზე)?"),
+        (9, r"\bninth\b|(?<![\u0600-\u06FF])نهم(?![\u0600-\u06FF])|\bმეცხრე(?:ს|ის|ში|მა|ზე)?"),
+        (10, r"\btenth\b|(?<![\u0600-\u06FF])دهم(?![\u0600-\u06FF])|\bმეათე(?:ს|ის|ში|მა|ზე)?"),
+        (11, r"\beleventh\b|(?<![\u0600-\u06FF])یازدهم(?![\u0600-\u06FF])|\bმეთერთმეტე(?:ს|ის|ში|მა|ზე)?"),
+        (12, r"\btwelfth\b|(?<![\u0600-\u06FF])دوازدهم(?![\u0600-\u06FF])|\bმეთორმეტე(?:ს|ის|ში|მა|ზე)?"),
+        (13, r"\bthirteenth\b|(?<![\u0600-\u06FF])سیزدهم(?![\u0600-\u06FF])"),
+        (14, r"\bfourteenth\b|(?<![\u0600-\u06FF])چهاردهم(?![\u0600-\u06FF])"),
+        (15, r"\bfifteenth\b|(?<![\u0600-\u06FF])پانزدهم(?![\u0600-\u06FF])"),
+        (16, r"\bsixteenth\b|(?<![\u0600-\u06FF])شانزدهم(?![\u0600-\u06FF])"),
+        (17, r"\bseventeenth\b|(?<![\u0600-\u06FF])هفدهم(?![\u0600-\u06FF])"),
+        (18, r"\beighteenth\b|(?<![\u0600-\u06FF])هجدهم(?![\u0600-\u06FF])"),
+        (19, r"\bnineteenth\b|(?<![\u0600-\u06FF])نوزدهم(?:ی|های)?(?![\u0600-\u06FF])"),
+        (20, r"\btwentieth\b|(?<![\u0600-\u06FF])بیستم(?![\u0600-\u06FF])"),
+    ]
+    cardinal_groups = [
+        (1, r"\bone\b|(?<![\u0600-\u06FF])یک(?![\u0600-\u06FF])|\bერთი(?:ს|ის|ში|მა|ზე)?|\bერთ-[ეი]რი"),
+        (2, r"\btwo\b|(?<![\u0600-\u06FF])دو(?![\u0600-\u06FF])|\bორი(?:ს|ის|ში|მა|ზე)?"),
+        (3, r"\bthree\b|(?<![\u0600-\u06FF])سه(?![\u0600-\u06FF])|\bსამი(?:ს|ის|ში|მა|ზე)?"),
+        (4, r"\bfour\b|(?<![\u0600-\u06FF])چهار(?![\u0600-\u06FF])|\bოთხი(?:ს|ის|ში|მა|ზე)?"),
+        (5, r"\bfive\b|(?<![\u0600-\u06FF])پنج(?![\u0600-\u06FF])|\bხუთი(?:ს|ის|ში|მა|ზე)?"),
+        (6, r"\bsix\b|(?<![\u0600-\u06FF])شش(?![\u0600-\u06FF])|\bექვსი(?:ს|ის|ში|მა|ზე)?"),
+        (7, r"\bseven\b|(?<![\u0600-\u06FF])هفت(?![\u0600-\u06FF])|\bშვიდი(?:ს|ის|ში|მა|ზე)?"),
+        (8, r"\beight\b|(?<![\u0600-\u06FF])هشت(?![\u0600-\u06FF])|\bრვა(?:ს|ში|ზე)?"),
+        (9, r"\bnine\b|(?<![\u0600-\u06FF])نه(?![\u0600-\u06FF])|\bცხრა(?:ს|ში|ზე)?"),
+        (10, r"\bten\b|(?<![\u0600-\u06FF])ده(?![\u0600-\u06FF])|\bათი(?:ს|ში|ზე)?"),
+    ]
+    for number, pattern in [*ordinal_groups, *cardinal_groups]:
+        values.extend([str(number)] * len(re.findall(pattern, text, re.IGNORECASE)))
+    return sorted(values)
+
+
+def numbers_match(source: str, translated: str) -> bool:
+    source_explicit = normalized_numbers(source)
+    translated_explicit = normalized_numbers(translated)
+    if source_explicit == translated_explicit:
+        return True
+    # Word-form comparison is only meaningful when a numeric token anchors the
+    # record (e.g. Roman regnal numerals rendered as Persian ordinal words).
+    if not source_explicit and not translated_explicit:
+        return True
+    def combine(explicit: list[str], words: list[str]) -> list[str]:
+        explicit_counts = {value: explicit.count(value) for value in set(explicit)}
+        word_counts = {value: words.count(value) for value in set(words)}
+        # A written-out equivalent replaces a numeral; it does not add a
+        # second occurrence when both forms appear together in one text.
+        return sorted(
+            value
+            for number, count in (explicit_counts | word_counts).items()
+            for value in [number] * max(explicit_counts.get(number, 0), word_counts.get(number, 0))
+        )
+
+    source_all = combine(source_explicit, spelled_numbers(source))
+    translated_all = combine(translated_explicit, spelled_numbers(translated))
+    # Compare the represented values here, not repetitions: the same date can
+    # appear once as a digit and again as a written ordinal in some languages.
+    return set(source_all) == set(translated_all)
 
 
 def add_issue(report: dict[str, list[dict[str, Any]]], key: str, issues: list[str], structural: list[str], message: str) -> None:
@@ -69,6 +176,16 @@ def validate_question_bank(language: str, questions: list[dict[str, Any]], struc
     path = ROOT / f"data/translations/{language}.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     translations = data.get("translations", {})
+    overrides_path = ROOT / f"data/translations/manual-overrides.{language}.json"
+    overrides = json.loads(overrides_path.read_text(encoding="utf-8")).get("translations", {})
+    translations = {**translations}
+    for question_id, override in overrides.items():
+        current = translations.get(question_id, {"question": "", "options": {}})
+        translations[question_id] = {
+            **current,
+            **({"question": override["question"]} if "question" in override else {}),
+            "options": {**current.get("options", {}), **override.get("options", {})},
+        }
     report: dict[str, list[dict[str, Any]]] = {"failures": []}
     for question_id, question in source_by_id.items():
         issues: list[str] = []
@@ -105,7 +222,7 @@ def validate_question_bank(language: str, questions: list[dict[str, Any]], struc
                 issues.append("suspicious length ratio: question")
             if any(word not in source_georgian for word in GEORGIAN_WORD.findall(question_gloss)):
                 issues.append("unmatched Georgian script: question")
-        if normalized_numbers(original_all) != normalized_numbers(" ".join(str(text) for text in translated_texts)):
+        if not numbers_match(original_all, " ".join(str(text) for text in translated_texts)):
             issues.append("numbers or dates changed or missing")
         if any(ANSWER_CUES.search(text) for text in translated_texts if isinstance(text, str)):
             issues.append("possible added answer cue")
@@ -127,6 +244,11 @@ def validate_explanations(source: dict[str, Any], structural: list[str]) -> dict
     path = ROOT / "data/translations/fa.explanations.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     translations = data.get("items", {})
+    overrides_path = ROOT / "data/translations/manual-overrides.fa.explanations.json"
+    overrides = json.loads(overrides_path.read_text(encoding="utf-8")).get("items", {})
+    translations = {**translations}
+    for question_id, options in overrides.items():
+        translations[question_id] = {**translations.get(question_id, {}), **options}
     report: dict[str, list[dict[str, Any]]] = {"failures": []}
     expected: set[tuple[str, str]] = set()
     for question_id, record in source.items():
@@ -140,7 +262,7 @@ def validate_explanations(source: dict[str, Any], structural: list[str]) -> dict
             if translated and translated.get("source_hash") != digest(original):
                 add_issue(report, question_id, issues, structural, f"explanation source hash mismatch: {option}")
             if text:
-                if normalized_numbers(original) != normalized_numbers(text):
+                if not numbers_match(original, text):
                     issues.append(f"number/date differs: {option}")
                 if ratio_issue(original, text, 0.2, 5.0):
                     issues.append(f"suspicious length ratio: {option}")

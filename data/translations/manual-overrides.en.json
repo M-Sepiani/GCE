@@ -1,4 +1,22 @@
 {
-  "metadata": { "language": "en", "kind": "manual-overrides" },
-  "translations": {}
+  "metadata": {
+    "language": "en",
+    "kind": "manual-overrides"
+  },
+  "translations": {
+    "LAW-147": {
+      "question": "According to the Constitution of Georgia, convicts shall be pardoned by:"
+    },
+    "HIST-183": {
+      "options": {
+        "ა": "the 10s of the 20th century",
+        "ბ": "the 30s of the 20th century",
+        "გ": "the 50s of the 20th century",
+        "დ": "the 70s of the 20th century"
+      }
+    },
+    "HIST-186": {
+      "question": "Who were the founders of the anti-Soviet dissident organization, the “Helsinki Union”, created in Georgia in the 70s of the 20th century?"
+    }
+  }
 }
