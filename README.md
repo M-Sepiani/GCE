@@ -75,11 +75,13 @@ Each area has a focused job: learn from the supplied question bank, practise the
 
 ### Dashboard
 
-See how many questions you have reviewed in each exam section, along with an undetermined-answer count and a suggested next step. A readiness estimate based on determined questions offers a rough guide to your progress. Use the dashboard to decide where to spend your next study session.
+See how many questions you have reviewed in each exam section, along with an undetermined-answer count and a suggested next step. A readiness estimate based on determined questions offers a rough guide to your progress. Use the dashboard to decide where to spend your next study session. The dashboard features the coat of arms of Georgia, displayed over the active theme background.
 
 ### Study bank
 
-Browse the Georgian questions by section, search by question text or ID, and filter for unseen, missed, bookmarked, or undetermined items. The bank shows up to 10 questions per page, with the supplied marked answer and source details for determined items. Use bookmarks to keep questions you want to revisit.
+Browse the Georgian questions by section, search by question text or ID, and filter for unseen, missed, bookmarked, or undetermined items. The bank shows up to 10 questions per page, with the supplied marked answer and source details for determined items. Use bookmarks to keep questions you want to revisit. Georgian questions and options retain their original left-to-right layout, including when Persian is selected.
+
+Each question has a translation aid for its Georgian question and four options. It displays reviewed English or Persian inline translations. Persian follows right-to-left layout and uses Latin digits; Georgian source text remains left-to-right. The timed Real Exam blocks translation by default. Tapping or keyboard-activating a Georgian word with a reviewed glossary entry opens its meaning; words without an entry remain unchanged.
 
 ### Course
 
@@ -103,7 +105,11 @@ Find questions you previously answered incorrectly and review them again. Its si
 
 ### Settings
 
-Switch between light and dark themes, export or import your local study progress, or reset it on this device. Progress remains in this browser unless you export it and move the backup yourself.
+Switch between English and Persian, light and dark themes, export or import your local study progress, or reset it on this device. Progress remains in this browser unless you export it and move the backup yourself. Navigation adapts to phone, tablet, and desktop sizes; the mobile drawer supports keyboard focus and Escape to close.
+
+### Languages and translation
+
+The interface is available in English and Persian. The Georgian question bank remains the source text; English and Persian translations are learning aids. Persian interface text uses Vazirmatn, right-to-left direction, and Latin digits, while Georgian questions and options stay left-to-right. Translation data is bundled with the app, which makes no Gemini or other translation-service calls in the browser. The translation pipeline and review counts are documented in [the translation workflow](docs/translation-workflow.md) and [the translation quality report](docs/translation-quality-report.md).
 
 Questions shown by the app come from the supplied bank. The Georgian question and option text is kept as provided; English glosses and transliteration are learning aids and do not replace the official text.
 
