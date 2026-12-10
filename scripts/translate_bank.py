@@ -23,7 +23,7 @@ GEORGIAN = re.compile(r"[\u10A0-\u10FF]")
 NUMBER = re.compile(r"\d+(?:[.,:/-]\d+)*|(?<![A-Za-z])[IVXLCDM]{2,}(?![A-Za-z])")
 LANGUAGES = {
     "en": {"name": "English", "dir": "ltr", "prompt_version": "literal-gloss-v2"},
-    "fa": {"name": "Persian (Farsi)", "dir": "rtl", "prompt_version": "literal-gloss-fa-v2"},
+    "fa": {"name": "Persian (Farsi)", "dir": "rtl", "prompt_version": "literal-gloss-fa-v3"},
 }
 SCHEMA = {
     "type": "ARRAY",
@@ -124,8 +124,8 @@ def request_batch(batch: list[dict[str, Any]], args: argparse.Namespace, key: st
         examples = EXAMPLES
     else:
         task = "Translate each Georgian examination question and every option directly into Persian (Farsi), as a literal, order-preserving gloss. Do not translate through English."
-        rules = ["Keep Georgian order and sentence parts as close as grammatical, readable Persian permits.", "Write short, clear Persian; do not produce a string of awkward fragments.", "Avoid unnecessary hyphens; use natural Persian equivalents for grammatical relationships while preserving order.", "Translate all content and grammatical markers; only proper names may be transliterated consistently.", "Preserve every number, date, and name. Use Latin digits in output.", "For each option, translate only the source text under that exact same Georgian letter. Never move, reorder, swap, or infer option text across letters. Preserve all four supplied option keys exactly.", "Do not add explanations, answers, hints, or answer-status information.", "Use the supplied Persian glossary consistently.", "Return translations only."]
-        examples = "Translate directly from Georgian into modern standard Persian. Keep Georgian source order where Persian remains readable. Use Latin numerals. For example, option key ა must contain only a translation of the input option labeled ა; the same applies independently to ბ, გ, and დ."
+        rules = ["Write grammatical, readable, standard modern Persian.", "Keep Georgian word order as close as Persian permits while preserving clear Persian grammar.", "Avoid unnecessary hyphens; prefer ordinary Persian phrasing.", "Do not turn the gloss into awkward fragments or add commentary.", "Translate all content and grammatical markers; only proper names may be transliterated consistently.", "Preserve every number, date, and name. Use Latin digits in output.", "For each option, translate only the source text under that exact same Georgian letter. Never move, reorder, swap, or infer option text across letters. Preserve all four supplied option keys exactly.", "Do not add explanations, answers, hints, or answer-status information.", "Use the supplied Persian glossary consistently.", "Return translations only."]
+        examples = "Translate directly from Georgian into grammatical, readable standard Persian. Keep Georgian word order as close as Persian permits, and avoid unnecessary hyphens. Use Latin numerals. For example, option key ა must contain only a translation of the input option labeled ა; the same applies independently to ბ, გ, and დ."
     prompt = {
         "task": task,
         "target_language": language["name"],
@@ -190,6 +190,8 @@ def main() -> int:
     report_path = output_dir / f"{args.language}.review.json"
     data = load_json(out_path, {"language": args.language, "metadata": {}, "translations": {}})
     reviews = load_json(report_path, {"failures": []})
+    if not isinstance(reviews, dict) or not isinstance(reviews.get("failures"), list):
+        reviews = {"failures": []}
     cache_is_current = data.get("metadata", {}).get("prompt_version") == prompt_version and data.get("metadata", {}).get("model") == args.model
     todo = [q for q in questions if not cache_is_current or data["translations"].get(q["id"], {}).get("source_hash") != digest(q)]
     print(f"selected={len(questions)} pending={len(todo)} model={args.model} dry_run={args.dry_run}")

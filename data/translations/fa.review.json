@@ -1,3 +1,219 @@
 {
-  "failures": []
-}\n
+  "failures": [
+    {
+      "id": "HIST-021",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-022",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-023",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-024",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-033",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-035",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-036",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-074",
+      "issues": [
+        "leftover Georgian script",
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-075",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-076",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-078",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-079",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-086",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-098",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-100",
+      "issues": [
+        "leftover Georgian script",
+        "leftover Georgian script",
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-103",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-130",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-133",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-135",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-148",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-150",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-153",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-156",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-186",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "HIST-196",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "LANG-155",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-170",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-181",
+      "issues": [
+        "leftover Georgian script",
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "LANG-182",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-183",
+      "issues": [
+        "leftover Georgian script",
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-188",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-190",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    },
+    {
+      "id": "LANG-191",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-193",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LAW-154",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    }
+  ]
+}
