@@ -45,6 +45,21 @@ describe('app localization', () => {
     expect(localStorage.getItem('app-language')).toBe('fa');
   });
 
+  it('traps drawer focus and returns focus to the menu button on Escape', async () => {
+    const { container } = render(<App />);
+    const menu = screen.getByRole('button', { name: 'Open navigation' });
+    fireEvent.click(menu);
+    const sidebar = container.querySelector('.sidebar') as HTMLElement;
+    await waitFor(() => expect(sidebar.classList.contains('drawer-open')).toBe(true));
+    const close = container.querySelector('.drawer-close') as HTMLButtonElement;
+    screen.getByRole('button', { name: 'Settings' }).focus();
+    fireEvent.keyDown(document, { key: 'Tab' });
+    expect(document.activeElement).toBe(close);
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(sidebar.classList.contains('drawer-open')).toBe(false);
+    expect(document.activeElement).toBe(menu);
+  });
+
   it('interpolates translated placeholders and falls back quietly for missing messages', () => {
     expect(t('{count} sourced lessons', 'fa', { count: 4 })).not.toContain('{count}');
     expect(t('Unregistered source text', 'fa')).toBe('Unregistered source text');

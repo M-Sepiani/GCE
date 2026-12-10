@@ -26,7 +26,7 @@ The Persian explanation resource has exactly the current 609 source option keys;
 ## Verification
 
 - `npm run validate:data`: passed; official question/answer data and the existing explanation source were not edited.
-- `npm test`: passed, 18 tests across exam logic, translation display, language persistence, RTL attributes, navigation order, placeholders, and fallback behavior.
+- `npm test`: passed, 19 tests across exam logic, translation display, language persistence, RTL attributes, navigation order, placeholders, and fallback behavior.
 - `npm run build`: passed. Vite reports a large JavaScript chunk (about 2.14 MB uncompressed, 450 KB gzip), which is a performance warning rather than a build failure.
 - Tracked-file secret scan: passed. Runtime source contains no Gemini endpoint or API-key header; the key is read only by offline scripts.
 - Browser visual checks at portrait, landscape, tablet, and desktop widths were not completed. Playwright is not installed in this worktree, and the computer-use helper failed to start because its default directory is unavailable in this environment.
