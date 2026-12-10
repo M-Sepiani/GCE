@@ -43,7 +43,7 @@ The supplied answer markings are the baseline and are preserved verbatim. Missin
 
 ## Hosting
 
-The Vite build is static and can be hosted on GitHub Pages or another static host. `.github/workflows/pages.yml` validates and builds the app with the repository path, then deploys only the `dist/` output after pushes to `main` or a manual workflow run. GitHub Pages is not enabled for this repository yet. A repository admin must set the Pages publishing source to **GitHub Actions** before deployment can succeed. The repository is currently private; GitHub Pages availability for private repositories depends on the account or organization plan, and a published Pages site is public on the internet. Repository settings and visibility have not been changed. See [GitHub's Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). GitHub Actions also runs data validation, unit tests, and the production build on pushes and pull requests.
+The live study app is published at [m-sepiani.github.io/GCE](https://m-sepiani.github.io/GCE/). `.github/workflows/pages.yml` validates and builds the app, then deploys only the `dist/` output after pushes to `main` or `app/exam-simulator`, or a manual workflow run. GitHub Pages is configured to publish through **GitHub Actions**. The build workflow also runs data validation, unit tests, and the production build on pushes and pull requests.
 
 ## Persian and question translations
 
