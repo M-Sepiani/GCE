@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { Volume2 } from 'lucide-react';
 import english from '../data/translations/en.json';
 import persian from '../data/translations/fa.json';
 import persianExplanations from '../data/translations/fa.explanations.json';
@@ -89,9 +90,28 @@ const faExplanationData = applyExplanationOverrides(
 export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false, visibleExplanationOption }: Props) {
   const [open, setOpen] = useState(false);
   const [activeWord, setActiveWord] = useState<string | null>(null);
+  const [localGeorgianVoice, setLocalGeorgianVoice] = useState<SpeechSynthesisVoice | null>(null);
+  useEffect(() => {
+    if (!('speechSynthesis' in window)) return;
+    const updateVoice = () => setLocalGeorgianVoice(
+      window.speechSynthesis.getVoices().find(voice => voice.localService && /^ka(?:-|$)/i.test(voice.lang)) || null,
+    );
+    updateVoice();
+    window.speechSynthesis.addEventListener('voiceschanged', updateVoice);
+    return () => window.speechSynthesis.removeEventListener('voiceschanged', updateVoice);
+  }, []);
   const record = (language === 'fa' ? faData : enData).translations[questionId];
   const disabledForExam = examActive && !allowExamTranslation;
   const hasGloss = Boolean(record?.question && Object.keys(optionsKa).every(key => record.options?.[key]));
+  const playPronunciation = (text: string) => {
+    if (!localGeorgianVoice || !('speechSynthesis' in window)) return;
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.voice = localGeorgianVoice;
+    utterance.lang = localGeorgianVoice.lang;
+    utterance.rate = 0.85;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(utterance);
+  };
 
   return <div className="translation-aid">
     <button type="button" className="translation-toggle" aria-expanded={open} aria-controls={`translation-${questionId}`} disabled={disabledForExam || !hasGloss} onClick={() => setOpen(value => !value)}>
@@ -101,8 +121,9 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
     {!hasGloss && <span className="translation-note">{t('Translation unavailable.', language)}</span>}
     {open && record && <div id={`translation-${questionId}`} className="translation-interlinear" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>
       <div className="translation-aid-label">{t('Translation aid', language)}</div>
-      <div className="gloss-line"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><span>{record.question}</span></div>
-      {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr"><GlossaryText text={text} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-${letter}`} /></span><span>{record.options[letter]}</span></div>)}
+      <div className="gloss-line"><div className="georgian-with-audio"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><button type="button" className="pronounce-button" aria-label={t('Play Georgian pronunciation', language)} title={t('Play Georgian pronunciation', language)} disabled={!localGeorgianVoice} onClick={() => playPronunciation(questionKa)}><Volume2 size={15} aria-hidden="true"/></button></div><span>{record.question}</span></div>
+      {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><div className="georgian-with-audio"><span lang="ka" dir="ltr"><GlossaryText text={text} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-${letter}`} /></span><button type="button" className="pronounce-button" aria-label={t('Play Georgian pronunciation', language)} title={t('Play Georgian pronunciation', language)} disabled={!localGeorgianVoice} onClick={() => playPronunciation(text)}><Volume2 size={15} aria-hidden="true"/></button></div><span>{record.options[letter]}</span></div>)}
+      {!localGeorgianVoice && <p className="translation-note" role="status">{t('No local Georgian voice is available.', language)}</p>}
       {language === 'fa' && visibleExplanationOption && faExplanationData.items[questionId]?.[visibleExplanationOption]?.translation && <div className="gloss-explanation"><strong>{t('Explanation translation', language)}</strong><p>{faExplanationData.items[questionId][visibleExplanationOption].translation}</p></div>}
     </div>}
   </div>;

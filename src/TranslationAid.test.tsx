@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { applyTranslationOverrides, TranslationAid } from './TranslationAid';
 import { t } from './i18n';
 import persian from '../data/translations/fa.json';
@@ -12,6 +12,7 @@ const question = {
 };
 
 afterEach(cleanup);
+afterEach(() => vi.unstubAllGlobals());
 
 describe('TranslationAid', () => {
   it('lets documented manual overrides take precedence without changing generated records', () => {
@@ -57,6 +58,24 @@ describe('TranslationAid', () => {
     fireEvent.click(word);
     expect(screen.getByRole('tooltip').textContent).toBe('کجا');
     expect(word.getAttribute('aria-expanded')).toBe('true');
+  });
+
+  it('speaks the Georgian text only with a locally provided Georgian voice', () => {
+    const localVoice = { lang: 'ka-GE', localService: true } as SpeechSynthesisVoice;
+    const cloudVoice = { lang: 'ka-GE', localService: false } as SpeechSynthesisVoice;
+    const speak = vi.fn();
+    const synthesis = { getVoices: () => [cloudVoice, localVoice], addEventListener: vi.fn(), removeEventListener: vi.fn(), cancel: vi.fn(), speak };
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: synthesis });
+    class MockUtterance { text: string; voice?: SpeechSynthesisVoice; lang = ''; rate = 1; constructor(text: string) { this.text = text; } }
+    vi.stubGlobal('SpeechSynthesisUtterance', MockUtterance);
+    render(<TranslationAid {...question} language="en" />);
+    fireEvent.click(screen.getByRole('button', { name: 'Translate' }));
+    const play = screen.getAllByRole('button', { name: t('Play Georgian pronunciation', 'en') })[0] as HTMLButtonElement;
+    expect(play.disabled).toBe(false);
+    fireEvent.click(play);
+    expect(synthesis.cancel).toHaveBeenCalledOnce();
+    expect(speak).toHaveBeenCalledOnce();
+    expect(speak.mock.calls[0][0]).toMatchObject({ text: question.questionKa, voice: localVoice, lang: 'ka-GE', rate: 0.85 });
   });
 
   it('blocks translation during a timed exam by default', () => {
