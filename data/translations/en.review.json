@@ -1,0 +1,70 @@
+{
+  "failures": [
+    {
+      "id": "HIST-021",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-135",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-177",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-183",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "HIST-186",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-116",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-155",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-183",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LANG-191",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LAW-026",
+      "issues": [
+        "numbers or dates changed or missing"
+      ]
+    },
+    {
+      "id": "LAW-147",
+      "issues": [
+        "leftover Georgian script"
+      ]
+    }
+  ]
+}\n
