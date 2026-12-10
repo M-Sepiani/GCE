@@ -7,7 +7,7 @@ import rawAnswers from '../data/answers.json';
 import rawExplanations from '../data/explanations.json';
 import rawLessons from '../content/lessons.json';
 import rawSources from '../data/source_registry.json';
-import coatOfArms from '../static/image/Greater_coat_of_arms_of_Georgia.svg';
+import coatOfArms from '../static/image/Greater_coat_of_arms_of_Georgia.png';
 import {EXAM_CONFIG} from './timing';
 import {aggregateResult,composeExam,grade,pageSlice,seededSample,type Answer,type Item,type Question,type Section} from './exam';
 import {isReviewDue,scheduleLeitner} from './scheduler';
