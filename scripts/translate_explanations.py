@@ -43,6 +43,7 @@ def retained_georgian_terms(text: str) -> str:
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--pilot", action="store_true", help="translate 40 language wrong-option explanations")
+    p.add_argument("--all-sections", action="store_true", help="include every existing English explanation, not only language explanations")
     p.add_argument("--limit", type=int)
     p.add_argument("--batch-size", type=int, default=int(os.getenv("GEMINI_BATCH_SIZE", "10")))
     p.add_argument("--rpm", type=float, default=float(os.getenv("GEMINI_RPM", "10")))
@@ -52,7 +53,7 @@ def main() -> int:
     p.add_argument("--dry-run", action="store_true")
     a = p.parse_args()
     source = json.loads(SOURCE.read_text(encoding="utf-8"))["items"]
-    rows = [{"id": qid, "option": letter, "source": text} for qid, record in source.items() if qid.startswith("LANG-") for letter, text in record.get("options", {}).items()]
+    rows = [{"id": qid, "option": letter, "source": text} for qid, record in source.items() if a.all_sections or qid.startswith("LANG-") for letter, text in record.get("options", {}).items()]
     if a.pilot:
         rows = rows[:40]
     if a.limit:
@@ -73,7 +74,7 @@ def main() -> int:
     for pos in range(0, len(pending), a.batch_size):
         batch = pending[pos:pos + a.batch_size]
         prompt = {
-            "task": "Translate English explanations of wrong Georgian-language answer options into Persian.",
+            "task": "Translate the provided English explanations of incorrect exam answer options into Persian.",
             "rules": [
                 "Write grammatical, readable, standard modern Persian.",
                 "Keep facts, reasoning, and terminology faithful. Do not add a new claim, hint, answer, or explanation.",
@@ -121,6 +122,20 @@ def main() -> int:
         REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if pos + a.batch_size < len(pending):
             time.sleep(60 / max(a.rpm, 0.1))
+    if a.all_sections and not a.pilot and a.limit is None:
+        valid = {qid: set(record.get("options", {})) for qid, record in source.items()}
+        for qid in list(data.get("items", {})):
+            if qid not in valid:
+                del data["items"][qid]
+            else:
+                for option in list(data["items"][qid]):
+                    if option not in valid[qid]:
+                        del data["items"][qid][option]
+                if not data["items"][qid]:
+                    del data["items"][qid]
+        report["failures"] = [row for row in report.get("failures", []) if row.get("id") in valid and row.get("option") in valid[row["id"]]]
+        OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"written={OUT.relative_to(ROOT)} flags={len(report['failures'])}")
     return 0
 
