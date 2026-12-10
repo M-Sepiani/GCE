@@ -109,7 +109,7 @@ Switch between English and Persian, light and dark themes, export or import your
 
 ### Languages and translation
 
-The interface is available in English and Persian. The Georgian question bank remains the source text; English and Persian translations are learning aids. Persian interface text uses Vazirmatn, right-to-left direction, and Latin digits, while Georgian questions and options stay left-to-right. Translation data is bundled with the app, which makes no Gemini or other translation-service calls in the browser. The translation pipeline and review counts are documented in [the translation workflow](docs/translation-workflow.md) and [the translation quality report](docs/translation-quality-report.md).
+The interface is available in English and Persian. The Georgian question bank remains the source text; English and Persian translations are learning aids. Persian interface text uses Vazirmatn, right-to-left direction, and Latin digits, while Georgian questions and options stay left-to-right. Translation data is bundled with the app, which makes no Gemini or other translation-service calls in the browser. The translation pipeline and review counts are documented in [the translation workflow](https://github.com/M-Sepiani/GCE/blob/app/exam-simulator/docs/translation-workflow.md) and [the translation quality report](https://github.com/M-Sepiani/GCE/blob/app/exam-simulator/docs/translation-quality-report.md).
 
 Questions shown by the app come from the supplied bank. The Georgian question and option text is kept as provided; English glosses and transliteration are learning aids and do not replace the official text.
 
