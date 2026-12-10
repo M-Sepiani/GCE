@@ -10,3 +10,6 @@ tmp/
 *.tsbuildinfo
 .playwright-mcp/
 data/explanation_drafts/
+
+__pycache__/
+*.pyc

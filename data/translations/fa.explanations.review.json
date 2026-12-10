@@ -1,283 +1,248 @@
 {
   "failures": [
     {
-      "id": "LANG-001",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-001",
-      "option": "გ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-001",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-002",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-002",
-      "option": "გ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-002",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-003",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-003",
-      "option": "გ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-003",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-004",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-004",
-      "option": "გ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-004",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-005",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-005",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-005",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-006",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-006",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-006",
-      "option": "გ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-007",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-007",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
       "id": "LANG-007",
       "option": "დ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-008",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-008",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-008",
+      "id": "LANG-032",
       "option": "გ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-009",
+      "id": "LANG-041",
       "option": "ა",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-009",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-009",
+      "id": "LANG-046",
       "option": "გ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-010",
+      "id": "LANG-051",
       "option": "ა",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-010",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-010",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-011",
+      "id": "LANG-053",
       "option": "ა",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-011",
+      "id": "LANG-054",
       "option": "ბ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-011",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-012",
-      "option": "ა",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-012",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-012",
-      "option": "დ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-013",
-      "option": "ბ",
-      "issues": [
-        "Georgian text present; verify quoted terms and glosses"
-      ]
-    },
-    {
-      "id": "LANG-013",
+      "id": "LANG-060",
       "option": "გ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "missing or empty translation"
       ]
     },
     {
-      "id": "LANG-013",
+      "id": "LANG-069",
       "option": "დ",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
       ]
     },
     {
-      "id": "LANG-014",
+      "id": "LANG-071",
+      "option": "დ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-072",
+      "option": "ბ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-073",
       "option": "ა",
       "issues": [
-        "Georgian text present; verify quoted terms and glosses"
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-103",
+      "option": "გ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-106",
+      "option": "დ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-118",
+      "option": "დ",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-123",
+      "option": "ა",
+      "issues": [
+        "quoted Georgian terms differ from source; review"
+      ]
+    },
+    {
+      "id": "LANG-141",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-146",
+      "option": "ა",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-155",
+      "option": "ა",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-155",
+      "option": "ბ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-182",
+      "option": "ა",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-182",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-183",
+      "option": "ბ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-183",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-186",
+      "option": "გ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-194",
+      "option": "გ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-194",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-195",
+      "option": "ბ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-195",
+      "option": "გ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-195",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-196",
+      "option": "გ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-196",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-197",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-199",
+      "option": "გ",
+      "issues": [
+        "numbers/dates differ; review"
+      ]
+    },
+    {
+      "id": "LANG-199",
+      "option": "დ",
+      "issues": [
+        "numbers/dates differ; review"
       ]
     }
   ]

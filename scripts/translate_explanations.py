@@ -34,6 +34,12 @@ def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def retained_georgian_terms(text: str) -> str:
+    # Ignore one-character option labels, and join adjacent runs so a model's
+    # different punctuation spacing does not flag an intact Georgian phrase.
+    return "".join(token for token in __import__("re").findall(r"[\u10A0-\u10FF]+", text) if len(token) > 1)
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--pilot", action="store_true", help="translate 40 language wrong-option explanations")
@@ -101,8 +107,8 @@ def main() -> int:
             issues = []
             if not text:
                 issues.append("empty translation")
-            if any("\u10a0" <= ch <= "\u10ff" for ch in text):
-                issues.append("Georgian text present; verify quoted terms and glosses")
+            if original and retained_georgian_terms(original["source"]) != retained_georgian_terms(text):
+                issues.append("quoted Georgian terms differ from source; review")
             if original and sorted(__import__("re").findall(r"\d+", original["source"])) != sorted(__import__("re").findall(r"\d+", text)):
                 issues.append("number/date differs; review")
             data.setdefault("items", {}).setdefault(item["id"], {})[item["option"]] = {"translation": text, "source_hash": sha(original["source"]) if original else ""}
