@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "fa-ui-v1",
+    "generated_at": "2026-12-10T11:59:49.168790+00:00",
+    "source_file": "data/i18n/pilot.en.json",
+    "language": "fa",
+    "direction": "rtl",
+    "digits": "Latin"
+  },
+  "translations": {
+    "ui.preparation": {
+      "translation": "آمادگی شما",
+      "source_hash": "5ec6a8901b9c644f0333acf1d71aadf9c4a12a004933ac2be07edaf5e7684e3a"
+    },
+    "ui.welcome_title": {
+      "translation": "با هر سوال، اعتماد به نفس خود را بسازید.",
+      "source_hash": "09eb8911948257c161ff16ca197442b157bb1ce0c6297547a13f4c555712b1ee"
+    },
+    "ui.welcome_intro": {
+      "translation": "روی بانک سوالات رسمی کار کنید، سپس آمادگی خود را در یک آزمون زمان‌بندی‌شده بسنجید.",
+      "source_hash": "1447a26a652bc86d5d509252d4ada7da23eea656a13ec5059c61756ff8afdbb1"
+    },
+    "ui.continue_studying": {
+      "translation": "ادامه مطالعه",
+      "source_hash": "7e412fd41461322fd7a25aea5d1e482fba7ad088a10b057d609ecdede86a7625"
+    },
+    "ui.start_real_exam": {
+      "translation": "شروع آزمون واقعی",
+      "source_hash": "b9fe439e861a9eb6d97304c6d53423ff0b35e623f81aea53cb80a55422ea1e8a"
+    },
+    "ui.progress": {
+      "translation": "پیشرفت شما",
+      "source_hash": "433a720b7e1d3cf6c54170cf42434922c2cd7b489b4bb596f950e1ca83aca9d1"
+    },
+    "ui.practice_timer_note": {
+      "translation": "تمرین زمان‌سنج ندارد. فقط حالت آزمون واقعی زمان‌بندی شده است.",
+      "source_hash": "147927353436d8101bcfee86f4c279a3d98308a09b816cfdf2ca1ac83057f168"
+    },
+    "ui.view_question_bank": {
+      "translation": "مشاهده بانک سوالات",
+      "source_hash": "a32ffd966ea6648a765bc8a34bf92336cf909e16ddc9651407d0a8983a40a0e3"
+    },
+    "ui.readiness_estimate": {
+      "translation": "برآورد آمادگی",
+      "source_hash": "786fb2d689a79481a093c3a55454eea00efa79ff9a41c686de67ef425213781a"
+    },
+    "ui.readiness_scope": {
+      "translation": "بر اساس سوالات پاسخ‌داده‌شده؛ موارد نامشخص را شامل نمی‌شود.",
+      "source_hash": "9b3146c4510448705dfbd2a51bda8f7f396062e237613a5d1f0f0e22978ccf6c"
+    },
+    "ui.readiness_empty": {
+      "translation": "برای ساختن تخمین خود به تمرین ادامه دهید",
+      "source_hash": "636d8fce48437a775883846cfdb19a41509c46d8b0bf5efa01a5a7eaab4f94f6"
+    },
+    "ui.results_empty": {
+      "translation": "نتایج شما با پاسخ دادن به سوالات در اینجا ظاهر خواهند شد.",
+      "source_hash": "aea68efa3f66e91c719f8f5e5abe424049b6b8a8a620ea09c246357bbfe96460"
+    },
+    "ui.practice_set_title": {
+      "translation": "یک مجموعه تمرین انتخاب کنید.",
+      "source_hash": "06699832cbc62e8bd2e7dc9312eaa9713d04aed2231c4269e7a43b1d09880ca4"
+    },
+    "ui.practice_intro": {
+      "translation": "هر بار به یک سوال پاسخ دهید. تمرین محدودیت زمانی ندارد.",
+      "source_hash": "e6307a2e75cb6a3e2e7a4245dfdc41a4da928ae38af1e694f020bf5268c152f8"
+    },
+    "ui.section": {
+      "translation": "بخش",
+      "source_hash": "dfca5da56b8cdb627309e2aa5a45e17b0e3e3e09e729209216b4fb0684ad8bae"
+    },
+    "ui.questions": {
+      "translation": "سوالات",
+      "source_hash": "9a72221a27476f3e907767bc2614ae6aaa0a45c60543a23f89786b571897bb75"
+    },
+    "ui.all_questions": {
+      "translation": "همه ۲۰۰ سوال",
+      "source_hash": "ee22b0447de11601cd268fd858b6d0bc467ea1c2dcd1d390b69606ddf3cc164e"
+    },
+    "ui.start_practice": {
+      "translation": "شروع تمرین",
+      "source_hash": "4cbcbcb0705405fd54264814cd23fef73250f748685f91d3e608f291d2c470f2"
+    },
+    "ui.exam_title": {
+      "translation": "یک آزمون، سه بخش.",
+      "source_hash": "7768169f1d391c7e9a9e7c85c50f503e0fdd691ec57a2b05a5dd55301fd33863"
+    },
+    "ui.exam_instructions": {
+      "translation": "۳۰ سوال از بانک رسمی. شما ۲۰ دقیقه برای هر بخش زمان دارید و باید در هر بخش حداقل نمره ۷ از ۱۰ را کسب کنید.",
+      "source_hash": "8e7f4d24d531fea2082e8d44e65da273954168ad43b480d572b70b065ef228fe"
+    },
+    "ui.study_data_title": {
+      "translation": "داده‌های مطالعه شما.",
+      "source_hash": "13ec48501f3c1bf2a661db3d6651ba4e4221e1c0ae7cef5789b03b40a19973e6"
+    },
+    "ui.study_data_intro": {
+      "translation": "پیشرفت در همین مرورگر ذخیره می‌شود. یک نسخه پشتیبان صادر کنید یا نسخه‌ای را از دستگاه دیگری وارد کنید.",
+      "source_hash": "83746fbe5331af8f3caaa57a12b801aa4e07f216bb2be34f48f856921a871c40"
+    },
+    "ui.appearance": {
+      "translation": "ظاهر",
+      "source_hash": "3907fa7f80722a6fc58cd8c1bd30abf7638095d6774f183b6e831b7093957d1b"
+    },
+    "ui.theme_intro": {
+      "translation": "تم نمایشی را انتخاب کنید. متن‌های گرجی از فونت داخلی Noto Sans Georgian استفاده می‌کنند.",
+      "source_hash": "fa4e5d42d7ea312d53bffe6c4ea8d4d017df9bead93c6d66b30a2031ee8102d5"
+    },
+    "ui.progress_backup": {
+      "translation": "پشتیبان‌گیری از پیشرفت",
+      "source_hash": "aba54c3a30978d1666a9206b499f772526010a5bbb6a82489b7c9726165ac015"
+    },
+    "ui.backup_intro": {
+      "translation": "نشانک‌ها و تاریخچه مطالعه را صادر یا بازیابی کنید. فایل‌های واردشده با شناسه‌های شناخته‌شده سوالات بررسی می‌شوند.",
+      "source_hash": "fd7a8b5f7cb91c909fbd4b3cf753b0a64bbaf40f1ad9679aa7576f9aa4d23f39"
+    },
+    "ui.export_progress": {
+      "translation": "صدور پیشرفت",
+      "source_hash": "19a57657b8aacb6926d3fc241dff54501fbe71bc0387cdf41ef4b345e180261b"
+    },
+    "ui.import_progress": {
+      "translation": "وارد کردن پیشرفت",
+      "source_hash": "d3d5b27efc6d23afc75d99700893c0620458b111c06cecc21a4df0b83c46b00e"
+    },
+    "ui.reset_progress": {
+      "translation": "بازنشانی پیشرفت",
+      "source_hash": "0b026c02baf80825067915c85cc2147a387566a7215e763b9037fc2a2338186a"
+    },
+    "ui.answer_undetermined": {
+      "translation": "پاسخ این سوال هنوز مشخص نشده است.",
+      "source_hash": "68ea210ef52bf9a886ecb1ced666688062c42012f8bea14f66a5bd5e05293540"
+    },
+    "ui.translation_aid": {
+      "translation": "راهنمای ترجمه",
+      "source_hash": "9e939388ad472c3946c3cd87b71215ad3c44892e4af3d1f6871750b1783d4ebe"
+    },
+    "content.lesson_title": {
+      "translation": "واجد شرایط بودن برای ریاست جمهوری: سن و اقامت",
+      "source_hash": "4d15fadb9ac74a904f3fbc8c6ee3bb22fb8d406d059aead58bb018a369833ea6"
+    },
+    "content.lesson_fact": {
+      "translation": "ماده 50(2) بیان می‌کند که نامزد باید شهروند گرجستان (საქართველო) با حق رأی باشد، حداقل 40 سال سن داشته باشد و حداقل 15 سال در گرجستان (საქართველო) زندگی کرده باشد.",
+      "source_hash": "b204e57811036639cbb870b08d4a57991c71d5451a722faafa5136f7fb1b7ad8"
+    },
+    "content.history_title": {
+      "translation": "دومانیسی (დმანისი) و کهن‌ترین بقایای انسانی",
+      "source_hash": "f37a649e40e18d9ea61bf44bb55a4e91a58abd68175d34f8c69bc3a794e660af"
+    },
+    "content.history_fact": {
+      "translation": "در دومانیسی (დმანისი)، موزه ملی گرجستان (საქართველოს ეროვნული მუზეუმი) بقایای انسان‌واران، فسیل‌های جانوری و ابزارهای سنگی متعلق به حدود 1.8 میلیون سال پیش را توصیف می‌کند.",
+      "source_hash": "e945e57b850e69c30ea3734fdb4bf1985089ef7b8edc5b77702e74a386981249"
+    },
+    "content.lesson_goal": {
+      "translation": "تفکیک پاسخ بانک سوالات از قاعده کامل واجد شرایط بودن قانونی.",
+      "source_hash": "84e8fb313a6c644ba1b9e0da25104cb31556dd1328832a60de605c426c4a5e27"
+    },
+    "content.language_explanation": {
+      "translation": "واژه „დაიწყო“ یک فعل ائوریست متعدی است، بنابراین فاعل آن ارگاتیو „მან“ است. واژه „ის“ فاعلی (نامینیتیو) است و فاعل را در این بند نشان نمی‌دهد.",
+      "source_hash": "8eaf17dd22f408164ec57736d30252e59171d398ce2e0bcfc5810a46c4783fc7"
+    },
+    "content.translation_style": {
+      "translation": "واژه‌های گرجی در توضیحات به خط گرجی باقی می‌مانند؛ در صورت مفید بودن می‌توان یک معادل (gloss) فارسی اضافه کرد.",
+      "source_hash": "2ff4338418962fce0c8f6a9dbddd6d3364c61eb1dffded6ecc3ee23e3ae95bbf"
+    },
+    "content.legal_locator": {
+      "translation": "ماده 50(2)",
+      "source_hash": "2d0c09c846cc1a8f48696812064ca2f7b9cda9f58f01d1e9fd26e366ab521b17"
+    },
+    "content.history_locator": {
+      "translation": "بخش منطقه حفاظت شده موزه دومانیسی (დმანისი)، صفحه 10 فایل PDF (صفحه چاپی 3).",
+      "source_hash": "4910abf86720d9b829a862aea5a44416abe89c27abe8ce4dc82dceaa306d3787"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "failures": [
+    {
+      "id": "ui.all_questions",
+      "issues": [
+        "numbers or citations need review"
+      ]
+    },
+    {
+      "id": "ui.exam_instructions",
+      "issues": [
+        "numbers or citations need review"
+      ]
+    }
+  ]
+}
