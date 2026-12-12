@@ -83,6 +83,8 @@ Browse the Georgian questions by section, search by question text or ID, and fil
 
 Each question has a translation aid for its Georgian question and four options. It displays reviewed English or Persian inline translations. Persian follows right-to-left layout and uses Latin digits; Georgian source text remains left-to-right. The timed Real Exam blocks translation by default. Tapping or keyboard-activating a Georgian word with a reviewed glossary entry opens its meaning; words without an entry remain unchanged.
 
+On desktop, choose a one- or two-column question layout using the icon buttons. The selected layout is saved for later visits; mobile always displays one column. The buttons have localized accessible names and tooltips.
+
 ### Course
 
 Study short lessons built around concepts and wording that appear in the bank. Lessons link to the questions they help explain and include source information, so you can focus on the material most relevant to this exam.
