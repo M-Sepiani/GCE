@@ -1,5 +1,5 @@
 export type Section = 'language' | 'history' | 'law';
-export type Question = {id:string;section:Section;number_in_source:string|number;question_ka:string;options_ka:Record<string,string>;source_pdf:string;source_markdown:string;source_page:number|null;extraction_status:string};
+export type Question = {id:string;section:Section;number_in_source:string|number;question_ka:string;header_question_ka?:string;header_question_en?:string;header_question_fa?:string;options_ka:Record<string,string>;source_pdf:string;source_markdown:string;source_page:number|null;extraction_status:string};
 export type Answer = {id:string;correct:string|null;answer_origin:'official_key';status:'official_baseline'};
 export type Item = Question & {answer:Answer};
 export function seededRandom(seed:number){let t=seed>>>0;return()=>{t+=0x6D2B79F5;let x=t;x=Math.imul(x^x>>>15,x|1);x^=x+Math.imul(x^x>>>7,x|61);return ((x^x>>>14)>>>0)/4294967296}}

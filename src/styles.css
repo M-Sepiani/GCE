@@ -41,3 +41,6 @@
 .study-layout-control{display:flex;align-items:center;gap:8px;margin:-5px 0 14px;color:var(--muted);font-size:12px}.study-layout-control button{display:grid;place-items:center;min-width:32px;min-height:30.4px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);padding:5.6px 7.2px;cursor:pointer}.study-layout-control button:focus-visible{outline:3px solid #6f9c79;outline-offset:2px}.study-layout-control button[aria-pressed=true]{border-color:var(--green2);background:var(--mint);color:var(--green);font-weight:600}.bank-list.single-column{grid-template-columns:1fr}
 
 @media(max-width:720px){.study-layout-control button{min-width:40px;min-height:38px;padding:7px 9px}}
+
+.question-text{white-space:pre-line}.header-gloss-line{font-weight:600;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:8px}
+

@@ -137,7 +137,7 @@
         "გ": "you may use the product during the course of 3 years",
         "დ": "you may use the product also after 3 years."
       },
-      "source_hash": "d90e0ffd1f2be00fc952cf11797b23dcbb9d9177591933aab61e5b2de9de50c6"
+      "source_hash": "98ca976b6609bdc8351f5737511eebd16b3cb7797efadfecaa35dd83982a4be9"
     },
     "LANG-169": {
       "question": "– Hello. Today what a large selection of dairy products and meats you have!\n– Yes, this morning the firm brought in new products for us.\n– If so, weigh for me two kilos of beef and one chicken. I also want cheese, one head.\n– In our market yesterday a café opened. You can make use of it, they have delicious coffee.\n– Thanks for the information, I will know.\n– Here are your products. Pay the amount at the cash register.\n– Thank you, goodbye.",
@@ -3537,7 +3537,7 @@
         "გ": "The cost of printing an advertisement in the newspaper is 50 lari",
         "დ": "The cost of the advertising newspaper is 50 lari."
       },
-      "source_hash": "18411fb0b9e90d1206b78f4d4e76af9b6a8745f8ab96812af0e2825144e43755"
+      "source_hash": "85117aff552d6f157dea2dc05a5129cc21e9a77935b8e9d03e49c397a1e87358"
     },
     "LANG-147": {
       "question": "Entry of strangers into the building is impermissible!",
@@ -3707,7 +3707,7 @@
         "გ": "In the theater foyer",
         "დ": "At the theater entrance."
       },
-      "source_hash": "2f7970a565f81daf86be943b28c613f6ab3f09e86a23d3da877c2244740e2606"
+      "source_hash": "d2c6541d5b2e87761abfaa55e22ec430a4d26b88fd3e6f51eab309b20d9df1be"
     },
     "LANG-164": {
       "question": "- Hello. Are you the administrator?\n- Yes, I am listening.\n- Do you have a double room?\n- We do. For how many days do you intend to stay with us?\n- For five days. Where is it possible to park the car?\n- The hotel has a well-guarded parking lot.\n- That is good. Here are our passports.\n- Keep in mind that the price includes only breakfast. The lunch issue must be agreed upon with the manager. You may proceed to the room, the technical staff will meet you there.\n- Thank you very much.",
@@ -3777,7 +3777,7 @@
         "გ": "at the underground passage",
         "დ": "at the pedestrian crossing"
       },
-      "source_hash": "34460f00e28e069c26b212580a537ab92b86192e025d208acc3ca9bf4074461b"
+      "source_hash": "3a35f315a9ceebf6883a2bd498456dfc4d7ea0c5626a6db410429d505ccdc18d"
     },
     "LANG-172": {
       "question": "- Excuse me, could you tell me, is the stadium far from this metro station?\n- Not really, it is on the parallel street.\n- If you will not be troubled, tell me how to get there.\n- Walk straight. You will cross to the opposite side at the traffic light. Right there, on the corner, is a pharmacy. Go up the street and you will see the stadium on the right hand.\n- Thank you very much.\n- You are welcome.",
@@ -3887,7 +3887,7 @@
         "გ": "the use of Tbilisi airport's parking lot is free",
         "დ": "the name of Shota Rustaveli was assigned to the airport right upon building."
       },
-      "source_hash": "7a0f7ab0a67d54f6fb01e6c543613ea15f0c93653b3ce00672ba21baf70b146b"
+      "source_hash": "7403bcebc9703a08836f223ab3c8a0faae3e06ceb8a285ac6f9d8b73e9a10503"
     },
     "LANG-183": {
       "question": "Tbilisi Metro opened in 1966. Currently, in Tbilisi metro, there are 23 operating stations, out of these 16 are located on the Gldani-Varketili line, while 7 on the Saburtalo line. Most of the stations are very deep underground. The carriages are served by two depots: \"Nadzaladevi\" and \"Gldani\". Annually, the metro transports an average of 105.6 million people. 186 carriages are in operation. The travel fare is 1 lari, for students – 20 tetri, while for school students it is free. The metro works from 6 in the morning to 12 at night. The train runs every 4 minutes, and during peak hours – 2.5 minutes.",
@@ -3897,7 +3897,7 @@
         "გ": "only a small part of the metro stations is underground",
         "დ": "the metro train runs with a 4-minute interval during peak hours."
       },
-      "source_hash": "dd7159eb888d373dfed4f362d0f0157196b758a45064e1d037b113ef28afb0b1"
+      "source_hash": "450b5d612530564d00edd9e0308df226db6a8ddba0932600f19838134fd85618"
     },
     "LANG-184": {
       "question": "\"Borjomi\" is a mineral water of volcanic origin, which is very popular all over the world. It emerges on the Earth's surface from a depth of 10 km in a warm form, because, unlike many other mineral waters, it does not manage to cool down in the ground. Stone baths and clay pipes discovered by archaeologists confirm that in ancient times \"Borjomi\" was used not only for drinking, but also for taking a bath. Geologists and chemists constantly check the mineral water. These studies show that its temperature, chemical properties, and composition do not change. Today water is supplied from 9 boreholes by a 25-kilometer pipe to bottling factories.",
@@ -3917,7 +3917,7 @@
         "გ": "Mtkvari is mainly nourished by its tributaries",
         "დ": "Mtkvari is water-abundant at any time of the year."
       },
-      "source_hash": "e1a0dbd87dba010fae7023cd0768d1dfc103c96c5b1bad848822d34246e1561a"
+      "source_hash": "51d7f8fa87c2470e0c4eb81d153179f7b7585c8627c006309ffda63939b546d9"
     },
     "LANG-186": {
       "question": "The history of Batumi Botanical Garden begins from 1912, when Professor Andria Krasnov headed the garden's cultivation. Agronomist-decorator Iason Gordeziani made a special contribution to this work. More than two thousand species of plants thrive in the botanical garden. Among them, 104 are of Caucasian origin, while the rest are imported from various corners of the world. Not a few international programs are implemented in Batumi Botanical Garden in the direction of decorative gardening, plant protection, eco-education, or tourism. In 2012, the garden's centenary was celebrated with several events, among which an international scientific conference was held.",
@@ -3947,7 +3947,7 @@
         "გ": "Because of the Black Sea's climate, the sprouting of subtropical plants is difficult",
         "დ": "In the Black Sea coastal zone, it is noticeably cold in winter and hot in summer."
       },
-      "source_hash": "9099fade3a697df3940573faee69d4c6bb3e60efa9cc73832172a0aaa6332bb1"
+      "source_hash": "f47b188297acd7080421d86479501df48aab59108c69d466d813593db0200c7c"
     },
     "LANG-189": {
       "question": "Qvevri is a large clay vessel for making and storing wine, which is buried in the ground. Its manufacturing is a difficult and long process. The clay from which they make qvevri contains limestone and a small amount of precious metals. This strengthens qvevri's walls and prevents the multiplication of bacteria. In Georgia, the making of wine in qvevri started 8 thousand years ago. Georgians maintain this ancient tradition to this day. In 2013, UNESCO recognized the unique method of making wine in qvevri as the oldest and granted it the status of a world cultural heritage monument, which gave even more support to the popularization of Georgian wine.",
@@ -3967,7 +3967,7 @@
         "გ": "Different dishes are prepared in each corner of Georgia",
         "დ": "Georgian cuisine is mainly distinguished by plant dishes."
       },
-      "source_hash": "ec3104973df345c769ad31ddf6aa957f721d48c849a259eacc84554246ecef01"
+      "source_hash": "781d53ff1f0960080cc46a706a2990a33f77ca1317e004b1b02472a622d02b27"
     },
     "LANG-191": {
       "question": "Dmanisi is an ancient city in Kvemo Kartli. Archaeological excavations have been ongoing here since 1936. At first, ruins of a Middle Ages fortress, remnants of buildings, animal bones, stone tools were discovered, and later on, near Dmanisi, skulls of ancient humans were found. Their age was also determined—1.8 million years. The unique discovery changed the previously existing opinion that the earliest humans came to Eurasia from Africa. Today it is already recognized that Dmanisi is the homeland of the first Europeans. According to two skulls discovered in Dmanisi, the faces of these humans were restored. They were also chosen names: one was named Mzia, the other—Zezva.",
@@ -3977,7 +3977,7 @@
         "გ": "To this day, those who migrated from Africa to Eurasia are considered the first Europeans",
         "დ": "Archaeological works in the city of Dmanisi started several centuries ago."
       },
-      "source_hash": "380a191ace7915f19439996cbed7e3872d773417766021f15cf3d5a527d4ff0c"
+      "source_hash": "f2e01565dc23309d3b93c559db413ba2084e80b008afbc3ba30e164753895869"
     },
     "LANG-192": {
       "question": "A dendrological park is a place where plants are cultivated according to geographic, decorative, and other signs. There are eight such prominent parks in the world, among them one is in Guria, at the Shekvetili resort. It is special with its scale and unique collection of plants. Shekvetili Dendrological Park opened on July 15, 2020. On 18 hectares of the park, endemic breed trees searched out in Georgia's corners are cultivated. The collection consists of more than 200 giant specimens of 29 unique species. On the remaining 42 hectares, thousand-year-old exotic plants imported from all five continents of the world are represented.",
@@ -3997,7 +3997,7 @@
         "გ": "Sighnaghi is distinguished by its unique architecture",
         "დ": "The city was named Sighnaghi during the reign of King Erekle II."
       },
-      "source_hash": "d7b3d3bfa53ae293a39ed6cb6b92a93e339e9ab6b156721ba26ae5be1c1fc169"
+      "source_hash": "2f7eca7b31b3f4a712401aa0f27f7da39d3d225e8313e6d66a15c59a0fc154cb"
     },
     "LANG-194": {
       "question": "Rustaveli Avenue is Tbilisi residents' most beloved place. It was named Rustaveli in 1918—after the declaration of Georgia's independence, and before that it was called Golovin Prospect. It begins from Freedom Square and joins Kostava Street at the \"Rustaveli\" metro. Because of the abundance of state, cultural, and public institutions located here, this place is considered the center of the city. Its intensive development started from 1860. Gradually, not a few buildings were added to the prospect, some of which still adorn the city to this day. These structures are: the Pupils-Youth Palace, the Rustaveli Theater, the Art Gallery, the \"Tbilisi Marriott\" hotel, and others.",
@@ -4007,7 +4007,7 @@
         "გ": "All important buildings on Rustaveli Prospect were built in the 1860s",
         "დ": "The first intensive development of Rustaveli Prospect started from 1918."
       },
-      "source_hash": "2e85371211cc9ae323b21cc48d51790e752288adfe78c1d287015338b46b4fa5"
+      "source_hash": "47d6dca48d253809ba1be31a9de2bbf5286b3f16c3570223b70b73beb52eafc3"
     },
     "LANG-195": {
       "question": "Tbilisi's main square (Freedom Square) has an approximately two-hundred-year history. Still at the end of the 18th century, it represented the city's suburb and was called Garetubani. According to the plan compiled by Prince Vakhushti, gardens had been cultivated in this place and a single building stood. The intensive development of Garetubani began in the first quarter of the 19th century. One of the structures of this period is the Museum of Art. In the years 1847-1851, by the project of architect Giovanni Scudieri, the monumental buildings of the theatre and caravanserai were built, which burned down because of a fire that arose in 1874. In the 30s of the 20th century, many old buildings were demolished because of the square's reconstruction.",
@@ -4047,7 +4047,7 @@
         "გ": "After the \"Konka\", an electronic tram appeared on the streets of Tbilisi",
         "დ": "The stop of the \"Konka\" on the street depended on the desire of the passengers."
       },
-      "source_hash": "54b39caf98abd6c58e705f392497bdaf3cb29f63e09bdce4e8eccdb2b384a47a"
+      "source_hash": "a40dc03c21242f6c07cfa268e8f5499e87e241399a8587c94d157a468786e863"
     },
     "LANG-199": {
       "question": "On December 17, 1903, the first motorized flying apparatus built by the American brothers, Orville and Wilbur Wright, appeared in the sky. It spent 12 seconds in the air and safely landed on the ground. The brothers notified their father by telegram about the birth of a real airplane. From this day, the history of aviation began. In Georgia, a similar flying apparatus was built by Shalva Eristavi in 1835, but he could not manage to fly. In 1911, Anton Kldiashvili's notice about the creation of a flying apparatus model was published in \"Sakhalkho Gazeti\". He called on readers to build an airplane with joint forces, although then the broad public was little interested in aviation.",

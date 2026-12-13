@@ -14,6 +14,9 @@ type Props = {
   language: Locale;
   examActive?: boolean;
   allowExamTranslation?: boolean;
+  headerQuestionKa?: string;
+  headerQuestionEn?: string;
+  headerQuestionFa?: string;
 };
 
 type QuestionTranslation = { question: string; options: Record<string, string> };
@@ -65,7 +68,7 @@ function GlossaryText({ text, language, activeWord, onToggle, idPrefix }: {
   </>;
 }
 
-export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false }: Props) {
+export function TranslationAid({ questionId, questionKa, optionsKa, language, examActive = false, allowExamTranslation = false, headerQuestionKa, headerQuestionEn, headerQuestionFa }: Props) {
   const [open, setOpen] = useState(false);
   const [activeWord, setActiveWord] = useState<string | null>(null);
   const record = (language === 'fa' ? faData : enData).translations[questionId];
@@ -80,6 +83,7 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
     {!hasGloss && <span className="translation-note">{t('Translation unavailable.', language)}</span>}
     {open && record && <div id={`translation-${questionId}`} className="translation-interlinear" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>
       <div className="translation-aid-label">{t('Translation aid', language)}</div>
+      {headerQuestionKa && <div className="gloss-line header-gloss-line"><span lang="ka" dir="ltr">{headerQuestionKa}</span><span>{language === 'fa' ? headerQuestionFa : headerQuestionEn}</span></div>}
       <div className="gloss-line"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><span>{record.question}</span></div>
       {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr"><GlossaryText text={text} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-${letter}`} /></span><span>{record.options[letter]}</span></div>)}
     </div>}

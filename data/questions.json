@@ -3213,7 +3213,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 2,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-002",
@@ -3229,7 +3232,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 2,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-003",
@@ -3245,7 +3251,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 2,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-004",
@@ -3261,7 +3270,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 2,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-005",
@@ -3277,7 +3289,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 2,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-006",
@@ -3293,7 +3308,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "کدام کلمه را جایگزین کلمه خط‌کشیده می‌کنید؟"
   },
   {
     "id": "LANG-007",
@@ -3309,7 +3327,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "کدام کلمه را جایگزین کلمه خط‌کشیده می‌کنید؟"
   },
   {
     "id": "LANG-008",
@@ -3325,7 +3346,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "کدام کلمه را جایگزین کلمه خط‌کشیده می‌کنید؟"
   },
   {
     "id": "LANG-009",
@@ -3341,7 +3365,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "کدام کلمه را جایگزین کلمه خط‌کشیده می‌کنید؟"
   },
   {
     "id": "LANG-010",
@@ -3357,7 +3384,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "کدام کلمه را جایگزین کلمه خط‌کشیده می‌کنید؟"
   },
   {
     "id": "LANG-011",
@@ -3373,7 +3403,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 3,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვით შეცვლით ხაზგასმულ სიტყვას?",
+    "header_question_en": "Which word would you use to replace the underlined word?",
+    "header_question_fa": "با چه کلمه‌ای کلمه زیرخط‌دار را جایگزین می‌کنید؟"
   },
   {
     "id": "LANG-012",
@@ -3389,7 +3422,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-013",
@@ -3405,7 +3441,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-014",
@@ -3421,7 +3460,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-015",
@@ -3437,7 +3479,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-016",
@@ -3453,7 +3498,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-017",
@@ -3469,7 +3517,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 4,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-018",
@@ -3485,7 +3536,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-019",
@@ -3501,7 +3555,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-020",
@@ -3517,7 +3574,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-021",
@@ -3533,7 +3593,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-022",
@@ -3549,7 +3612,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-023",
@@ -3565,7 +3631,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 5,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-024",
@@ -3581,7 +3650,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-025",
@@ -3597,7 +3669,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-026",
@@ -3613,7 +3688,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-027",
@@ -3629,7 +3707,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-028",
@@ -3645,7 +3726,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-029",
@@ -3661,7 +3745,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 6,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-030",
@@ -3677,7 +3764,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება:",
+    "header_question_en": "Complete the sentence:",
+    "header_question_fa": "جمله را کامل کنید:"
   },
   {
     "id": "LANG-031",
@@ -3693,7 +3783,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-032",
@@ -3709,7 +3802,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-033",
@@ -3725,7 +3821,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-034",
@@ -3741,7 +3840,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-035",
@@ -3757,7 +3859,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 7,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-036",
@@ -3773,7 +3878,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-037",
@@ -3789,7 +3897,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-038",
@@ -3805,7 +3916,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "کدام واژه‌ها در جمله افتاده‌اند؟"
   },
   {
     "id": "LANG-039",
@@ -3821,7 +3935,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-040",
@@ -3837,7 +3954,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام واژه در جمله افتاده است؟"
   },
   {
     "id": "LANG-041",
@@ -3853,7 +3973,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 8,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-042",
@@ -3869,7 +3992,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 9,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-043",
@@ -3885,7 +4011,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 9,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-044",
@@ -3901,7 +4030,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 9,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-045",
@@ -3917,7 +4049,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 9,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-046",
@@ -3933,7 +4068,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 9,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-047",
@@ -3949,7 +4087,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 10,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-048",
@@ -3965,7 +4106,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 10,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-049",
@@ -3981,7 +4125,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 10,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-050",
@@ -3997,7 +4144,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 10,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "چه کلمه‌ای در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-051",
@@ -4013,7 +4163,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 10,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-052",
@@ -4029,7 +4182,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 11,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-053",
@@ -4045,7 +4201,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 11,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-054",
@@ -4061,7 +4220,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 11,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-055",
@@ -4077,7 +4239,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 11,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-056",
@@ -4093,7 +4258,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 11,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-057",
@@ -4109,7 +4277,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 12,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-058",
@@ -4125,7 +4296,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 12,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-059",
@@ -4141,7 +4315,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 12,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-060",
@@ -4157,7 +4334,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 12,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული დიალოგში?",
+    "header_question_en": "Which word is missing in the dialogue?",
+    "header_question_fa": "کدام کلمه در گفتگو جا افتاده است؟"
   },
   {
     "id": "LANG-061",
@@ -4173,7 +4353,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 12,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-062",
@@ -4189,7 +4372,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-063",
@@ -4205,7 +4391,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-064",
@@ -4221,7 +4410,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-065",
@@ -4237,7 +4429,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-066",
@@ -4253,7 +4448,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-067",
@@ -4269,7 +4467,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 13,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-068",
@@ -4285,7 +4486,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-069",
@@ -4301,7 +4505,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-070",
@@ -4317,7 +4524,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "کدام کلمه در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-071",
@@ -4333,7 +4543,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-072",
@@ -4349,7 +4562,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-073",
@@ -4365,7 +4581,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 14,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-074",
@@ -4381,7 +4600,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-075",
@@ -4397,7 +4619,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-076",
@@ -4413,7 +4638,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-077",
@@ -4429,7 +4657,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-078",
@@ -4445,7 +4676,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-079",
@@ -4461,7 +4695,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 15,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-080",
@@ -4477,7 +4714,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვებია გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which words are missing in the sentence?",
+    "header_question_fa": "چه کلماتی در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-081",
@@ -4493,7 +4733,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-082",
@@ -4509,7 +4752,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-083",
@@ -4525,7 +4771,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-084",
@@ -4541,7 +4790,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-085",
@@ -4557,7 +4809,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 16,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-086",
@@ -4573,7 +4828,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-087",
@@ -4589,7 +4847,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-088",
@@ -4605,7 +4866,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-089",
@@ -4621,7 +4885,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-090",
@@ -4637,7 +4904,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is incorrect?",
+    "header_question_fa": "کدام رابطه نادرست است؟"
   },
   {
     "id": "LANG-091",
@@ -4653,7 +4923,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-092",
@@ -4669,7 +4942,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 17,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-093",
@@ -4685,7 +4961,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-094",
@@ -4701,7 +4980,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-095",
@@ -4717,7 +4999,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-096",
@@ -4733,7 +5018,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-097",
@@ -4749,7 +5037,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-098",
@@ -4765,7 +5056,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-099",
@@ -4781,7 +5075,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 18,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-100",
@@ -4797,7 +5094,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი მიმართება არარისსწორი?",
+    "header_question_en": "Which relation is not correct?",
+    "header_question_fa": "کدام رابطه درست نیست؟"
   },
   {
     "id": "LANG-101",
@@ -4813,7 +5113,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ ნაცნობთან შეხვედრის დროს?",
+    "header_question_en": "What do we say when meeting an acquaintance?",
+    "header_question_fa": "هنگام ملاقات با یک آشنا چه می‌گوییم؟"
   },
   {
     "id": "LANG-102",
@@ -4829,7 +5132,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ სიხარულის გამოხატვის დროს?",
+    "header_question_en": "What do we say when expressing joy?",
+    "header_question_fa": "هنگام ابراز شادی چه می‌گوییم؟"
   },
   {
     "id": "LANG-103",
@@ -4845,7 +5151,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ ადამიანის მოკითხვის დროს?",
+    "header_question_en": "What do we say when greeting someone?",
+    "header_question_fa": "هنگام احوالپرسی با کسی چه می‌گوییم؟"
   },
   {
     "id": "LANG-104",
@@ -4861,7 +5170,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ ნებართვის აღების დროს?",
+    "header_question_en": "What do we say when asking for permission?",
+    "header_question_fa": "هنگام گرفتن اجازه چه می‌گوییم؟"
   },
   {
     "id": "LANG-105",
@@ -4877,7 +5189,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 19,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ დაეჭვების დროს?",
+    "header_question_en": "What do we say when in doubt?",
+    "header_question_fa": "هنگام تردید چه می‌گوییم؟"
   },
   {
     "id": "LANG-106",
@@ -4893,7 +5208,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ, როდესაც ვინმეს ვეთანხმებით?",
+    "header_question_en": "What do we say when we agree with someone?",
+    "header_question_fa": "وقتی با کسی موافق هستیم چه می‌گوییم؟"
   },
   {
     "id": "LANG-107",
@@ -4909,7 +5227,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ვამბობთ, როდესაც ვინმეს შექება გვინდა?",
+    "header_question_en": "What do we say when we want to praise someone?",
+    "header_question_fa": "وقتی می‌خواهیم کسی را تمجید کنیم چه می‌گوییم؟"
   },
   {
     "id": "LANG-108",
@@ -4925,7 +5246,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული?",
+    "header_question_en": "Which word is missing?",
+    "header_question_fa": "کدام کلمه جا افتاده است؟"
   },
   {
     "id": "LANG-109",
@@ -4941,7 +5265,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი ფრაზაა გამოტოვებული?",
+    "header_question_en": "Which phrase is missing?",
+    "header_question_fa": "کدام عبارت جا افتاده است؟"
   },
   {
     "id": "LANG-110",
@@ -4957,7 +5284,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი ფრაზაა გამოტოვებული?",
+    "header_question_en": "Which phrase is missing?",
+    "header_question_fa": "کدام عبارت جا افتاده است؟"
   },
   {
     "id": "LANG-111",
@@ -4973,7 +5303,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 20,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული?",
+    "header_question_en": "Which word is missing?",
+    "header_question_fa": "کدام کلمه جا افتاده است؟"
   },
   {
     "id": "LANG-112",
@@ -4989,7 +5322,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი ფრაზაა გამოტოვებული?",
+    "header_question_en": "Which phrase is missing?",
+    "header_question_fa": "کدام عبارت جا افتاده است؟"
   },
   {
     "id": "LANG-113",
@@ -5005,7 +5341,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი ფრაზაა გამოტოვებული?",
+    "header_question_en": "Which phrase is missing?",
+    "header_question_fa": "کدام عبارت جا افتاده است؟"
   },
   {
     "id": "LANG-114",
@@ -5021,7 +5360,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზაშია მოცემული რჩევა?",
+    "header_question_en": "In which phrase is advice given?",
+    "header_question_fa": "در کدام عبارت توصیه ارائه شده است؟"
   },
   {
     "id": "LANG-115",
@@ -5037,7 +5379,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ გაცნობის დროს?",
+    "header_question_en": "Which phrase do we use when introducing ourselves?",
+    "header_question_fa": "هنگام آشنایی از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-116",
@@ -5053,7 +5398,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ დამშვიდობების დროს?",
+    "header_question_en": "Which phrase do we use when saying goodbye?",
+    "header_question_fa": "هنگام خداحافظی از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-117",
@@ -5069,7 +5417,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 21,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ, როდესაც ბოდიშის მოხდა გვინდა?",
+    "header_question_en": "Which phrase do we use when we want to apologize?",
+    "header_question_fa": "هنگامی که می خواهیم عذرخواهی کنیم از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-118",
@@ -5085,7 +5436,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ თხოვნის დროს?",
+    "header_question_en": "Which phrase do we use when making a request?",
+    "header_question_fa": "هنگام درخواست کردن از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-119",
@@ -5101,7 +5455,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ, როდესაც ვინმეს დამშვიდება გვინდა?",
+    "header_question_en": "Which phrase do we use when we want to comfort someone?",
+    "header_question_fa": "هنگامی که می خواهیم کسی را آرام کنیم از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-120",
@@ -5117,7 +5474,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელ ფრაზას ვიყენებთ, როდესაც რამე მოგვწონს?",
+    "header_question_en": "Which phrase do we use when we like something?",
+    "header_question_fa": "هنگامی که چیزی را دوست داریم از چه عبارتی استفاده می کنیم؟"
   },
   {
     "id": "LANG-121",
@@ -5133,7 +5493,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-122",
@@ -5149,7 +5512,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-123",
@@ -5165,7 +5531,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 22,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-124",
@@ -5181,7 +5550,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-125",
@@ -5197,7 +5569,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-126",
@@ -5213,7 +5588,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-127",
@@ -5229,7 +5607,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-128",
@@ -5245,7 +5626,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-129",
@@ -5261,7 +5645,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 23,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-130",
@@ -5277,7 +5664,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი სიტყვაა გამოტოვებული წინადადებაში?",
+    "header_question_en": "Which word is missing in the sentence?",
+    "header_question_fa": "چه کلمه‌ای در جمله جا افتاده است؟"
   },
   {
     "id": "LANG-131",
@@ -5293,7 +5683,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-132",
@@ -5309,7 +5702,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-133",
@@ -5325,7 +5721,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-134",
@@ -5341,7 +5740,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-135",
@@ -5357,7 +5759,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 24,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-136",
@@ -5373,7 +5778,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 25,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-137",
@@ -5389,7 +5797,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 25,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-138",
@@ -5405,7 +5816,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 25,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-139",
@@ -5421,7 +5835,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 25,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-140",
@@ -5437,13 +5854,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 25,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "დაასრულეთ წინადადება.",
+    "header_question_en": "Complete the sentence.",
+    "header_question_fa": "جمله را کامل کنید."
   },
   {
     "id": "LANG-141",
     "section": "language",
     "number_in_source": "III.1.1",
-    "question_ka": "პროდუქტის შენახვის ვადა – 3 წელი.",
+    "question_ka": "პროდუქტის შენახვის ვადა\n– 3 წელი.",
     "options_ka": {
       "ა": "პროდუქტი აუცილებლად უნდა გამოიყენოთ 3 წლის შემდეგ",
       "ბ": "პროდუქტის შენახვის ვადა 3 წლის განმავლობაში დადგინდება",
@@ -5453,7 +5873,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 26,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-142",
@@ -5469,7 +5892,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 26,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-143",
@@ -5485,7 +5911,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 26,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-144",
@@ -5501,7 +5930,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 26,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-145",
@@ -5517,13 +5949,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 27,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-146",
     "section": "language",
     "number_in_source": "III.1.6",
-    "question_ka": "გაზეთში რეკლამის გამოქვეყნება – 50 ლარი.",
+    "question_ka": "გაზეთში რეკლამის გამოქვეყნება\n– 50 ლარი.",
     "options_ka": {
       "ა": "გაზეთი 50 ლარით აძვირებს რეკლამის ღირებულებას",
       "ბ": "გაზეთის დანიშნულება 50-ლარიანი რეკლამის გამოქვეყნებაა",
@@ -5533,7 +5968,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 27,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-147",
@@ -5549,7 +5987,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 27,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-148",
@@ -5565,7 +6006,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 27,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-149",
@@ -5581,7 +6025,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 27,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-150",
@@ -5597,7 +6044,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 28,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-151",
@@ -5613,7 +6063,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 28,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-152",
@@ -5629,7 +6082,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 28,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-153",
@@ -5645,7 +6101,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 28,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-154",
@@ -5661,7 +6120,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 28,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-155",
@@ -5677,7 +6139,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 29,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-156",
@@ -5693,7 +6158,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 29,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-157",
@@ -5709,7 +6177,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 29,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-158",
@@ -5725,7 +6196,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 29,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-159",
@@ -5741,7 +6215,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 29,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-160",
@@ -5757,7 +6234,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 30,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რას ნიშნავს მოცემული განცხადება?",
+    "header_question_en": "What does the given statement mean?",
+    "header_question_fa": "بیانیه داده شده به چه معناست؟"
   },
   {
     "id": "LANG-161",
@@ -5773,7 +6253,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 30,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-162",
@@ -5789,13 +6272,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 30,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-163",
     "section": "language",
     "number_in_source": "III.2.3",
-    "question_ka": "– უკაცრავად, ეს ადგილი ჩემია.\n– მე მგონი, გეშლებათ. აი ბილეთი.\n– ნახეთ, თქვენი ადგილი მე-12 რიგშია.\n– აბა, ეს რომელი რიგია? ნუთუ შემეშალა?\n– დიახ! აქ წერია – მე-10 რიგი.\n– მაპატიეთ. ახლავე გადავალ, სპექტაკლიც მალე იწყება.\n– არა უშავს.",
+    "question_ka": "– უკაცრავად, ეს ადგილი ჩემია.\n– მე მგონი, გეშლებათ. აი ბილეთი.\n– ნახეთ, თქვენი ადგილი მე-12 რიგშია.\n– აბა, ეს რომელი რიგია? ნუთუ შემეშალა?\n– დიახ! აქ წერია\n– მე-10 რიგი.\n– მაპატიეთ. ახლავე გადავალ, სპექტაკლიც მალე იწყება.\n– არა უშავს.",
     "options_ka": {
       "ა": "თეატრის გარდერობში",
       "ბ": "თეატრის დარბაზში",
@@ -5805,7 +6291,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 31,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-164",
@@ -5821,7 +6310,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 31,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "ვისთან მიმდინარეობს საუბარი?",
+    "header_question_en": "With whom is the conversation taking place?",
+    "header_question_fa": "گفتگو با چه کسی انجام می‌شود؟"
   },
   {
     "id": "LANG-165",
@@ -5837,7 +6329,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 31,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-166",
@@ -5853,7 +6348,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 32,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-167",
@@ -5869,7 +6367,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 32,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-168",
@@ -5885,7 +6386,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 32,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-169",
@@ -5901,7 +6405,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 33,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-170",
@@ -5917,13 +6424,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 33,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-171",
     "section": "language",
     "number_in_source": "III.2.11",
-    "question_ka": "– მარიამ, აჯობებს მიწისქვეშა გადასასვლელით ვისარგებლოთ, მეტროსთანაა.\n– აქვე „ზებრაა“ – საფეხმავლო გადასასვლელი, შუქნიშანიცაა. მეტროსთან რა გვინდა?\n– უი, შუქნიშანი ვერც კი შევნიშნე, ახლახან დაუმონტაჟებიათ. კარგია, თორემ ზოგი მძღოლი „ზებრას“\nყურადღებას არ აქცევდა და აქ ავარიაც არაერთხელ მომხდარა.\n– ჰო, მახსოვს რამდენიმე შემთხვევა.\n– აი, მწვანე აინთო, გადავიდეთ.\n– წავიდეთ. სახლამდე ასე უფრო მოკლე გზაა.",
+    "question_ka": "– მარიამ, აჯობებს მიწისქვეშა გადასასვლელით ვისარგებლოთ, მეტროსთანაა.\n– აქვე „ზებრაა“\n– საფეხმავლო გადასასვლელი, შუქნიშანიცაა. მეტროსთან რა გვინდა?\n– უი, შუქნიშანი ვერც კი შევნიშნე, ახლახან დაუმონტაჟებიათ. კარგია, თორემ ზოგი მძღოლი „ზებრას“\nყურადღებას არ აქცევდა და აქ ავარიაც არაერთხელ მომხდარა.\n– ჰო, მახსოვს რამდენიმე შემთხვევა.\n– აი, მწვანე აინთო, გადავიდეთ.\n– წავიდეთ. სახლამდე ასე უფრო მოკლე გზაა.",
     "options_ka": {
       "ა": "გაჩერებაზე",
       "ბ": "მეტროში",
@@ -5933,7 +6443,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 33,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-172",
@@ -5949,7 +6462,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 34,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-173",
@@ -5965,7 +6481,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 34,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "ვისთან მიმდინარეობს საუბარი?",
+    "header_question_en": "Who is the conversation with?",
+    "header_question_fa": "گفتگو با چه کسی انجام می‌شود؟"
   },
   {
     "id": "LANG-174",
@@ -5981,7 +6500,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 34,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-175",
@@ -5997,7 +6519,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 35,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "ვისთან მიმდინარეობს საუბარი?",
+    "header_question_en": "Who is the conversation with?",
+    "header_question_fa": "گفتگو با چه کسی انجام می‌شود؟"
   },
   {
     "id": "LANG-176",
@@ -6013,7 +6538,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 35,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "ვისთან მიმდინარეობს საუბარი?",
+    "header_question_en": "Who is the conversation with?",
+    "header_question_fa": "گفتگو با چه کسی انجام می‌شود؟"
   },
   {
     "id": "LANG-177",
@@ -6029,7 +6557,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 35,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "როდის მიმდინარეობს საუბარი?",
+    "header_question_en": "When is the conversation taking place?",
+    "header_question_fa": "گفتگو چه زمانی انجام می‌شود؟"
   },
   {
     "id": "LANG-178",
@@ -6045,7 +6576,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 36,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-179",
@@ -6061,7 +6595,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 36,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "ვისთან მიმდინარეობს საუბარი?",
+    "header_question_en": "Who is the conversation with?",
+    "header_question_fa": "گفتگو با چه کسی انجام می‌شود؟"
   },
   {
     "id": "LANG-180",
@@ -6077,7 +6614,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 36,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "სად მიმდინარეობს საუბარი?",
+    "header_question_en": "Where is the conversation taking place?",
+    "header_question_fa": "گفتگو کجا انجام می‌شود؟"
   },
   {
     "id": "LANG-181",
@@ -6093,13 +6633,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 37,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-182",
     "section": "language",
     "number_in_source": "III.3.2",
-    "question_ka": "თბილისში აეროპორტმა ფუნქციონირება  1923 წელს  დაიწყო. დღეს იგი  კავკასიის რეგიონის\nძირითადი კომერციული და სტრატეგიული ცენტრია. აქ უამრავი საერთაშორისო ტვირთი შემოდის და\nგადის. სამარშრუტო ხაზს – თბილისი-აეროპორტი-თბილისი – ემსახურება ავტობუსი, რომლის გაჩერებაც\nჩამოფრენის დარბაზის გასასვლელთანაა. ქალაქის ცენტრამდე მგზავრობას  20-30 წუთი სჭირდება.\nტერმინალის  მიმდებარე  ტერიტორიაზე  მდებარეობს  ავტოსადგომი,  რომელიც  გათვლილია  370\nავტომობილზე. ავტოსადგომით სარგებლობა ფასიანია. 2015 წელს აეროპორტს შოთა რუსთაველის სახელი\nეწოდა.",
+    "question_ka": "თბილისში აეროპორტმა ფუნქციონირება  1923 წელს  დაიწყო. დღეს იგი  კავკასიის რეგიონის\nძირითადი კომერციული და სტრატეგიული ცენტრია. აქ უამრავი საერთაშორისო ტვირთი შემოდის და\nგადის. სამარშრუტო ხაზს\n– თბილისი-აეროპორტი-თბილისი\n– ემსახურება ავტობუსი, რომლის გაჩერებაც\nჩამოფრენის დარბაზის გასასვლელთანაა. ქალაქის ცენტრამდე მგზავრობას  20-30 წუთი სჭირდება.\nტერმინალის  მიმდებარე  ტერიტორიაზე  მდებარეობს  ავტოსადგომი,  რომელიც  გათვლილია  370\nავტომობილზე. ავტოსადგომით სარგებლობა ფასიანია. 2015 წელს აეროპორტს შოთა რუსთაველის სახელი\nეწოდა.",
     "options_ka": {
       "ა": "აეროპორტის ავტოსადგომი ნებისმიერი რაოდენობის მანქანას იტევს",
       "ბ": "თბილისის აეროპორტი კავკასიის სტრატეგიული ცენტრია",
@@ -6109,13 +6652,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 37,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-183",
     "section": "language",
     "number_in_source": "III.3.3",
-    "question_ka": "თბილისის მეტროპოლიტენი 1966 წელს გაიხსნა. ამჟამად თბილისის მეტროში 23 მოქმედი სადგურია,\nაქედან 16 განლაგებულია გლდანი-ვარკეთილის, ხოლო 7 – საბურთალოს ხაზზე. სადგურების უმეტესობა\nძალიან ღრმად  არის  მიწის  ქვეშ.  ვაგონებს  ემსახურება ორი დეპო:  „ნაძალადევი“ და  „გლდანი“.\nყოველწლიურად მეტროს საშუალოდ 105,6 მილიონი ადამიანი გადაჰყავს. ექსპლოატაციაშია 186 ვაგონი.\nმგზავრობის საფასური 1 ლარია, სტუდენტებისთვის – 20 თეთრი, სკოლის მოსწავლეებისათვის კი უფასოა.\nმეტრო მუშაობს დილის 6 საათიდან ღამის 12 საათამდე. მატარებელი გადის ყოველ 4 წუთში, პიკის საათებში\nკი – 2,5 წუთში.",
+    "question_ka": "თბილისის მეტროპოლიტენი 1966 წელს გაიხსნა. ამჟამად თბილისის მეტროში 23 მოქმედი სადგურია,\nაქედან 16 განლაგებულია გლდანი-ვარკეთილის, ხოლო 7\n– საბურთალოს ხაზზე. სადგურების უმეტესობა\nძალიან ღრმად  არის  მიწის  ქვეშ.  ვაგონებს  ემსახურება ორი დეპო:  „ნაძალადევი“ და  „გლდანი“.\nყოველწლიურად მეტროს საშუალოდ 105,6 მილიონი ადამიანი გადაჰყავს. ექსპლოატაციაშია 186 ვაგონი.\nმგზავრობის საფასური 1 ლარია, სტუდენტებისთვის\n– 20 თეთრი, სკოლის მოსწავლეებისათვის კი უფასოა.\nმეტრო მუშაობს დილის 6 საათიდან ღამის 12 საათამდე. მატარებელი გადის ყოველ 4 წუთში, პიკის საათებში\nკი\n– 2,5 წუთში.",
     "options_ka": {
       "ა": "მეტროთი მგზავრობის ღირებულება სტუდენტებისთვის შედარებით დაბალია",
       "ბ": "მეტროპოლიტენის 23 სადგური ერთ ხაზზეა განლაგებული",
@@ -6125,7 +6671,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 37,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-184",
@@ -6141,13 +6690,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 38,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-185",
     "section": "language",
     "number_in_source": "III.3.5",
-    "question_ka": "მტკვარი საქართველოს მთავარი მდინარეა, რომელიც სათავეს თურქეთში იღებს. საქართველოს გარდა\nის კვეთს სამ ქვეყანას და ბოლოს კასპიის ზღვას ერთვის აზერბაიჯანის ტერიტორიაზე. მტკვარი თოვლით,\nწვიმითა და მიწისქვეშა წყლებით საზრდოობს. გაზაფხულზე მას წყლის სიუხვე ახასიათებს, ზაფხულსა და\nზამთარში – წყლის სიმცირე. მტკვარი მდიდარია თევზით. იგი ჩვენი ქვეყნისთვის განსაკუთრებით\nმნიშვნელოვანი ენერგეტიკული რესურსია. მასზე აგებულია რამდენიმე ჰესი. მტკვრისა და მისი შენაკადების\nწყალი საქართველოს ფარგლებში რწყავს 315 ათას ჰექტრამდე ფართობს. თბილისში მტკვრის წყალს\nტექნიკური დანიშნულებით იყენებენ.",
+    "question_ka": "მტკვარი საქართველოს მთავარი მდინარეა, რომელიც სათავეს თურქეთში იღებს. საქართველოს გარდა\nის კვეთს სამ ქვეყანას და ბოლოს კასპიის ზღვას ერთვის აზერბაიჯანის ტერიტორიაზე. მტკვარი თოვლით,\nწვიმითა და მიწისქვეშა წყლებით საზრდოობს. გაზაფხულზე მას წყლის სიუხვე ახასიათებს, ზაფხულსა და\nზამთარში\n– წყლის სიმცირე. მტკვარი მდიდარია თევზით. იგი ჩვენი ქვეყნისთვის განსაკუთრებით\nმნიშვნელოვანი ენერგეტიკული რესურსია. მასზე აგებულია რამდენიმე ჰესი. მტკვრისა და მისი შენაკადების\nწყალი საქართველოს ფარგლებში რწყავს 315 ათას ჰექტრამდე ფართობს. თბილისში მტკვრის წყალს\nტექნიკური დანიშნულებით იყენებენ.",
     "options_ka": {
       "ა": "მტკვარი სათავეს საქართველოს ტერიტორიაზე იღებს",
       "ბ": "მტკვარი ტექნიკური წყლით უზრუნველყოფს თბილისს",
@@ -6157,7 +6709,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 38,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-186",
@@ -6173,7 +6728,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 38,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-187",
@@ -6189,13 +6747,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 39,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-188",
     "section": "language",
     "number_in_source": "III.3.8",
-    "question_ka": "შავი ზღვა ატლანტის ოკეანის აუზს მიეკუთვნება. მისი ფართობი 422 000 კმ²-ია. ის საქართველოს\nდასავლეთით ესაზღვრება. მის ნაპირებთან გაშენებულია არაერთი ქალაქი და კურორტი. შავი ზღვის ფლორა\nდა ფაუნა მრავალფეროვანია. მასში გავრცელებულია წყალმცენარეთა 350 და ფაუნის 2500 სახეობა. ზღვაში\nბინადრობენ უნიკალური ჯიშის თევზები: ორაგული, კეფალი და სხვ. შავ ზღვას არა აქვს დიდი და მცირე\nმიმოქცევები. მისი მნიშვნელოვანი მახასიათებელია წყლის თანაბარი დონე. აქ წყლის ზედაპირი უმეტესად\nწყნარია. ზღვის გავლენით დასავლეთ საქართველოს საკმაოდ დიდ ნაწილში ზამთარი თბილია, ზაფხული\nკი – გრილი. ასეთი თავისებური კლიმატი ხელს უწყობს ამ რეგიონში სუბტროპიკული მცენარეების\nგაშენებას.",
+    "question_ka": "შავი ზღვა ატლანტის ოკეანის აუზს მიეკუთვნება. მისი ფართობი 422 000 კმ²-ია. ის საქართველოს\nდასავლეთით ესაზღვრება. მის ნაპირებთან გაშენებულია არაერთი ქალაქი და კურორტი. შავი ზღვის ფლორა\nდა ფაუნა მრავალფეროვანია. მასში გავრცელებულია წყალმცენარეთა 350 და ფაუნის 2500 სახეობა. ზღვაში\nბინადრობენ უნიკალური ჯიშის თევზები: ორაგული, კეფალი და სხვ. შავ ზღვას არა აქვს დიდი და მცირე\nმიმოქცევები. მისი მნიშვნელოვანი მახასიათებელია წყლის თანაბარი დონე. აქ წყლის ზედაპირი უმეტესად\nწყნარია. ზღვის გავლენით დასავლეთ საქართველოს საკმაოდ დიდ ნაწილში ზამთარი თბილია, ზაფხული\nკი\n– გრილი. ასეთი თავისებური კლიმატი ხელს უწყობს ამ რეგიონში სუბტროპიკული მცენარეების\nგაშენებას.",
     "options_ka": {
       "ა": "შავი ზღვის გავლენის გამო დასავლეთ საქართველოში თავისებური კლიმატია",
       "ბ": "შავი ზღვის განსაკუთრებული მახასიათებელია მცირე და დიდი მიმოქცევები",
@@ -6205,7 +6766,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 39,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-189",
@@ -6221,13 +6785,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 39,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-190",
     "section": "language",
     "number_in_source": "III.3.10",
-    "question_ka": "საქართველოს  კუთხეებს  ერთმანეთისაგან  განსხვავებული  ცხოვრების  წესი და სამზარეულო\nგამოარჩევს. მაგალითად, აღმოსავლეთ საქართველოში ძალიან უყვართ ხორცი, ცხიმიანი საკვები. დასავლეთ\nსაქართველოში პოპულარულია ნიგვზითა და წიწაკით შეზავებული მცენარეული საჭმელი – ფხალეული და\nრძის პროდუქტებისაგან დამზადებული კერძები. ღვინის სამშობლოში ვაზი თითქმის ყველგან ხარობს,\nგანსაკუთრებით – კახეთში. აქაური ტრადიციული კერძებია: მწვადი, ხაშლამა, ჩაქაფული. აჭარული\nსამზარეულო გამოირჩევა რძის პროდუქტებისგან დამზადებული კერძებით, რადგან მისი მოსახლეობა\nძირითადად მესაქონლეობას მისდევს.",
+    "question_ka": "საქართველოს  კუთხეებს  ერთმანეთისაგან  განსხვავებული  ცხოვრების  წესი და სამზარეულო\nგამოარჩევს. მაგალითად, აღმოსავლეთ საქართველოში ძალიან უყვართ ხორცი, ცხიმიანი საკვები. დასავლეთ\nსაქართველოში პოპულარულია ნიგვზითა და წიწაკით შეზავებული მცენარეული საჭმელი\n– ფხალეული და\nრძის პროდუქტებისაგან დამზადებული კერძები. ღვინის სამშობლოში ვაზი თითქმის ყველგან ხარობს,\nგანსაკუთრებით\n– კახეთში. აქაური ტრადიციული კერძებია: მწვადი, ხაშლამა, ჩაქაფული. აჭარული\nსამზარეულო გამოირჩევა რძის პროდუქტებისგან დამზადებული კერძებით, რადგან მისი მოსახლეობა\nძირითადად მესაქონლეობას მისდევს.",
     "options_ka": {
       "ა": "აჭარის ადგილობრივი მოსახლეობის ტრადიციული კერძებია ხაშლამა და ჩაქაფული",
       "ბ": "კახურ სამზარეულოში რძის პროდუქტებისაგან დამზადებული კერძები ჭარბობს",
@@ -6237,13 +6804,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 40,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-191",
     "section": "language",
     "number_in_source": "III.3.11",
-    "question_ka": "დმანისი  უძველესი  ქალაქია  ქვემო  ქართლში. არქეოლოგიური  გათხრები  აქ  1936 წლიდან\nმიმდინარეობს. თავდაპირველად აღმოაჩინეს შუა საუკუნეების ციხესიმაგრის ნანგრევები, შენობების\nნაშთები, ცხოველთა ძვლები, ქვის იარაღები, მოგვიანებით კი დმანისის მახლობლად იპოვეს უძველესი\nადამიანების თავის ქალები. დადგინდა მათი ასაკიც – 1,8 მილიონი წელი. უნიკალურმა აღმოჩენამ შეცვალა\nმანამდე არსებული მოსაზრება, რომ უძველესი ადამიანები ევრაზიაში აფრიკიდან მოვიდნენ. დღეს უკვე\nაღიარებულია, რომ დმანისი პირველი ევროპელების სამშობლოა. დმანისში აღმოჩენილი ორი თავის ქალის\nმიხედვით აღადგინეს ამ ადამიანების სახეები. მათ სახელებიც შეურჩიეს: ერთს მზია დაარქვეს, მეორეს –\nზეზვა.",
+    "question_ka": "დმანისი  უძველესი  ქალაქია  ქვემო  ქართლში. არქეოლოგიური  გათხრები  აქ  1936 წლიდან\nმიმდინარეობს. თავდაპირველად აღმოაჩინეს შუა საუკუნეების ციხესიმაგრის ნანგრევები, შენობების\nნაშთები, ცხოველთა ძვლები, ქვის იარაღები, მოგვიანებით კი დმანისის მახლობლად იპოვეს უძველესი\nადამიანების თავის ქალები. დადგინდა მათი ასაკიც\n– 1,8 მილიონი წელი. უნიკალურმა აღმოჩენამ შეცვალა\nმანამდე არსებული მოსაზრება, რომ უძველესი ადამიანები ევრაზიაში აფრიკიდან მოვიდნენ. დღეს უკვე\nაღიარებულია, რომ დმანისი პირველი ევროპელების სამშობლოა. დმანისში აღმოჩენილი ორი თავის ქალის\nმიხედვით აღადგინეს ამ ადამიანების სახეები. მათ სახელებიც შეურჩიეს: ერთს მზია დაარქვეს, მეორეს\n–\nზეზვა.",
     "options_ka": {
       "ა": "დმანისის მახლობლად აღმოჩენილია უძველესი ადამიანების ნაშთები",
       "ბ": "დმანისში აღმოჩენილი ადამიანების ნაშთების ასაკი დაუდგენელია",
@@ -6253,7 +6823,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 40,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-192",
@@ -6269,13 +6842,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 40,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-193",
     "section": "language",
     "number_in_source": "III.3.13",
-    "question_ka": "სიღნაღი საქართველოს ერთ-ერთი პოპულარული ტურისტული ქალაქია. ეს განაპირობა მისმა\nგანსაკუთრებულმა არქიტექტურამ და ბუნებრივმა მდებარეობამ. კახეთის ულამაზესი ქალაქი გაშენებულია\nმაღალბორცვიან ადგილას, საიდანაც ჩანს როგორც ალაზნის ველი, ისე – კავკასიონის მთები. სიღნაღი\nქალაქად მეფე ერეკლე II-ის დროს ჩამოყალიბდა. იგი შემორჩენილია თითქმის იმავე სახით, როგორიც 200\nწლის წინ იყო. მას გარს აკრავს გალავანი 28 კოშკით. დღეს სიღნაღს ქალაქ-მუზეუმს უწოდებენ. 2007 წელს\nჩატარებული სარესტავრაციო სამუშაოების დროს აქ გაიხსნა ეროვნული მუზეუმი, რომელშიც უამრავი\nმნიშვნელოვანი ექსპონატია გამოფენილი, მათ შორის ფიროსმანის ნამუშევრებიცაა.",
+    "question_ka": "სიღნაღი საქართველოს ერთ-ერთი პოპულარული ტურისტული ქალაქია. ეს განაპირობა მისმა\nგანსაკუთრებულმა არქიტექტურამ და ბუნებრივმა მდებარეობამ. კახეთის ულამაზესი ქალაქი გაშენებულია\nმაღალბორცვიან ადგილას, საიდანაც ჩანს როგორც ალაზნის ველი, ისე\n– კავკასიონის მთები. სიღნაღი\nქალაქად მეფე ერეკლე II-ის დროს ჩამოყალიბდა. იგი შემორჩენილია თითქმის იმავე სახით, როგორიც 200\nწლის წინ იყო. მას გარს აკრავს გალავანი 28 კოშკით. დღეს სიღნაღს ქალაქ-მუზეუმს უწოდებენ. 2007 წელს\nჩატარებული სარესტავრაციო სამუშაოების დროს აქ გაიხსნა ეროვნული მუზეუმი, რომელშიც უამრავი\nმნიშვნელოვანი ექსპონატია გამოფენილი, მათ შორის ფიროსმანის ნამუშევრებიცაა.",
     "options_ka": {
       "ა": "ამჟამად სიღნაღის გალავნის მხოლოდ მცირე ნაწილია შემორჩენილი",
       "ბ": "დღეს სიღნაღს დაკარგული აქვს თავისი ძველი იერსახე",
@@ -6285,13 +6861,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 41,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-194",
     "section": "language",
     "number_in_source": "III.3.14",
-    "question_ka": "რუსთაველის გამზირი თბილისელების უსაყვარლესი ადგილია. რუსთაველის სახელი მას 1918 წელს\n– საქართველოს დამოუკიდებლობის გამოცხადების შემდეგ – ეწოდა, მანამდე კი გოლოვინის პროსპექტი\nერქვა. იგი თავისუფლების მოედნიდან იწყება და კოსტავას ქუჩას მეტრო „რუსთაველთან“ უერთდება. აქ\nმდებარე სახელმწიფო, კულტურული და საზოგადოებრივი დაწესებულებების სიმრავლის გამო ეს ადგილი\nქალაქის ცენტრად მიიჩნევა. მისი ინტენსიური განაშენიანება 1860 წლიდან დაიწყო. თანდათან პროსპექტს\nშეემატა არაერთი შენობა, რომელთა ნაწილი დღემდე ამშვენებს ქალაქს. ეს ნაგებობებია: მოსწავლე-\nახალგაზრდობის სასახლე, რუსთაველის თეატრი, სამხატვრო გალერეა, სასტუმრო „თბილისი მერიოტი“ და\nსხვ.",
+    "question_ka": "რუსთაველის გამზირი თბილისელების უსაყვარლესი ადგილია. რუსთაველის სახელი მას 1918 წელს\n– საქართველოს დამოუკიდებლობის გამოცხადების შემდეგ\n– ეწოდა, მანამდე კი გოლოვინის პროსპექტი\nერქვა. იგი თავისუფლების მოედნიდან იწყება და კოსტავას ქუჩას მეტრო „რუსთაველთან“ უერთდება. აქ\nმდებარე სახელმწიფო, კულტურული და საზოგადოებრივი დაწესებულებების სიმრავლის გამო ეს ადგილი\nქალაქის ცენტრად მიიჩნევა. მისი ინტენსიური განაშენიანება 1860 წლიდან დაიწყო. თანდათან პროსპექტს\nშეემატა არაერთი შენობა, რომელთა ნაწილი დღემდე ამშვენებს ქალაქს. ეს ნაგებობებია: მოსწავლე-\nახალგაზრდობის სასახლე, რუსთაველის თეატრი, სამხატვრო გალერეა, სასტუმრო „თბილისი მერიოტი“ და\nსხვ.",
     "options_ka": {
       "ა": "პროსპექტს რუსთაველის სახელი დამოუკიდებლობის გამოცხადების შემდეგ მიენიჭა",
       "ბ": "რუსთაველის პროსპექტზე მხოლოდ კულტურული დაწესებულებებია განლაგებული",
@@ -6301,7 +6880,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 41,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-195",
@@ -6317,7 +6899,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 41,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება მოცემული ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the given text?",
+    "header_question_fa": "کدام جمله با محتوای متن داده شده مطابقت دارد؟"
   },
   {
     "id": "LANG-196",
@@ -6333,7 +6918,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 42,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება მოცემული ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the given text?",
+    "header_question_fa": "کدام جمله با محتوای متن داده شده مطابقت دارد؟"
   },
   {
     "id": "LANG-197",
@@ -6349,13 +6937,16 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 42,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება მოცემული ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the given text?",
+    "header_question_fa": "کدام جمله با محتوای متن داده شده مطابقت دارد؟"
   },
   {
     "id": "LANG-198",
     "section": "language",
     "number_in_source": "III.3.18",
-    "question_ka": "მგზავრების გადასაყვანად სწრაფი სატრანსპორტო საშუალებების შექმნის აუცილებლობა მსოფლიოში\nქალაქების მოსახლეობის ზრდამ განაპირობა. ამ საკითხზე საქართველოშიც მუშაობდნენ. თბილისის\nქუჩებში პირველი სარელსო ტრანსპორტი – ცხენიანი ტრამვაი, ე. წ. ,,კონკა“ – XIX საუკუნის 80-იან წლებში\nგამოჩნდა. ოთხივე მხრიდან ღია ვაგონს რკინის ბოძებზე დაყრდნობილი სახურავი ჰქონდა. შიგ იდგა\nსკამების რიგი. „კონკაში“ 20 კაცი ეტეოდა. ტრამვაის გაჩერებას ბილეთების გამყიდველი არეგულირებდა.\nახალი ტრანსპორტი უცხოელი მეწარმეებისათვის მოგების წყარო გახდა. 1904 წელს „კონკა“ ელექტრონული\nტრამვაით შეიცვალა. მოგვიანებით ქალაქში გამოჩნდა სხვა სახის სატრანსპორტო საშუალებებიც.",
+    "question_ka": "მგზავრების გადასაყვანად სწრაფი სატრანსპორტო საშუალებების შექმნის აუცილებლობა მსოფლიოში\nქალაქების მოსახლეობის ზრდამ განაპირობა. ამ საკითხზე საქართველოშიც მუშაობდნენ. თბილისის\nქუჩებში პირველი სარელსო ტრანსპორტი\n– ცხენიანი ტრამვაი, ე. წ. ,,კონკა“\n– XIX საუკუნის 80-იან წლებში\nგამოჩნდა. ოთხივე მხრიდან ღია ვაგონს რკინის ბოძებზე დაყრდნობილი სახურავი ჰქონდა. შიგ იდგა\nსკამების რიგი. „კონკაში“ 20 კაცი ეტეოდა. ტრამვაის გაჩერებას ბილეთების გამყიდველი არეგულირებდა.\nახალი ტრანსპორტი უცხოელი მეწარმეებისათვის მოგების წყარო გახდა. 1904 წელს „კონკა“ ელექტრონული\nტრამვაით შეიცვალა. მოგვიანებით ქალაქში გამოჩნდა სხვა სახის სატრანსპორტო საშუალებებიც.",
     "options_ka": {
       "ა": "თბილისის ქუჩებში „კონკა“ სხვა სახის ტრანსპორტთან ერთად მოძრაობდა",
       "ბ": "„კონკა“ ქართველი მეწარმეებისათვის მოგების წყარო გახდა",
@@ -6365,7 +6956,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 42,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება მოცემული ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the given text?",
+    "header_question_fa": "کدام جمله با محتوای متن داده شده مطابقت دارد؟"
   },
   {
     "id": "LANG-199",
@@ -6381,7 +6975,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 43,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LANG-200",
@@ -6397,7 +6994,10 @@
     "source_pdf": "Georgian_Language.pdf",
     "source_markdown": "Georgian_Language.md",
     "source_page": 43,
-    "extraction_status": "clean"
+    "extraction_status": "clean",
+    "header_question_ka": "რომელი წინადადება შეესაბამება ტექსტის შინაარსს?",
+    "header_question_en": "Which sentence corresponds to the content of the text?",
+    "header_question_fa": "کدام جمله با محتوای متن مطابقت دارد؟"
   },
   {
     "id": "LAW-001",
