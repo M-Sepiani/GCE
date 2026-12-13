@@ -48,3 +48,6 @@
 .question-header{margin:0 0 .45rem;font-size:.95rem;font-weight:650;line-height:1.55;color:var(--green2)}
 [data-theme='dark'] .question-header{color:#aac9af}
 
+
+.gloss-line>span{white-space:pre-line}
+
