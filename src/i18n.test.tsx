@@ -51,7 +51,7 @@ describe('app localization', () => {
     fireEvent.click(menu);
     const sidebar = container.querySelector('.sidebar') as HTMLElement;
     await waitFor(() => expect(sidebar.classList.contains('drawer-open')).toBe(true));
-    const close = container.querySelector('.sidebar-toggle') as HTMLButtonElement;
+    const close = container.querySelector('.drawer-close') as HTMLButtonElement;
     screen.getByRole('button', { name: 'Settings' }).focus();
     fireEvent.keyDown(document, { key: 'Tab' });
     expect(document.activeElement).toBe(close);
@@ -65,4 +65,5 @@ describe('app localization', () => {
     expect(t('Unregistered source text', 'fa')).toBe('Unregistered source text');
   });
 });
+
 

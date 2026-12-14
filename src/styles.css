@@ -57,3 +57,6 @@
 
 .sidebar-toggle{display:none}@media(min-width:721px){.sidebar-toggle{display:grid;place-items:center;align-self:flex-end;width:40px;height:40px;margin:-12px -8px 14px 0;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--green)}[dir='rtl'] .sidebar-toggle{margin-right:0;margin-left:-8px}}@media(max-width:720px){.sidebar-toggle{display:none}}
 
+
+@media(min-width:721px){.menu-button{display:none!important}.sidebar-toggle{align-self:center;margin:0 0 16px;width:40px;height:40px}}
+
