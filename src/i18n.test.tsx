@@ -47,11 +47,11 @@ describe('app localization', () => {
 
   it('traps drawer focus and returns focus to the menu button on Escape', async () => {
     const { container } = render(<App />);
-    const menu = screen.getByRole('button', { name: 'Toggle navigation' });
+    const menu = screen.getByRole('button', { name: 'Open navigation' });
     fireEvent.click(menu);
     const sidebar = container.querySelector('.sidebar') as HTMLElement;
     await waitFor(() => expect(sidebar.classList.contains('drawer-open')).toBe(true));
-    const close = container.querySelector('.drawer-close') as HTMLButtonElement;
+    const close = container.querySelector('.sidebar-toggle') as HTMLButtonElement;
     screen.getByRole('button', { name: 'Settings' }).focus();
     fireEvent.keyDown(document, { key: 'Tab' });
     expect(document.activeElement).toBe(close);
@@ -65,3 +65,4 @@ describe('app localization', () => {
     expect(t('Unregistered source text', 'fa')).toBe('Unregistered source text');
   });
 });
+
