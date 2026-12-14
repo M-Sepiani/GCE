@@ -47,7 +47,7 @@ describe('app localization', () => {
 
   it('traps drawer focus and returns focus to the menu button on Escape', async () => {
     const { container } = render(<App />);
-    const menu = screen.getByRole('button', { name: 'Open navigation' });
+    const menu = screen.getByRole('button', { name: 'Toggle navigation' });
     fireEvent.click(menu);
     const sidebar = container.querySelector('.sidebar') as HTMLElement;
     await waitFor(() => expect(sidebar.classList.contains('drawer-open')).toBe(true));

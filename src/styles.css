@@ -51,3 +51,6 @@
 
 .gloss-line>span{white-space:pre-line}
 
+
+@media(min-width:721px){.menu-button{display:grid;place-items:center;padding:8px;cursor:pointer}.sidebar{transition:width .2s ease}.main{transition:margin .2s ease}.sidebar-collapsed .sidebar{width:72px;padding-inline:12px}.sidebar-collapsed .sidebar .brand>div:last-child,.sidebar-collapsed .sidebar .side-label,.sidebar-collapsed .sidebar .side-bottom{display:none}.sidebar-collapsed .sidebar .nav-item{justify-content:center;padding-inline:8px;font-size:0}.sidebar-collapsed .sidebar .nav-item svg{width:20px;height:20px}.sidebar-collapsed .main{margin-left:72px}[dir='rtl'] .sidebar-collapsed .main{margin-left:0;margin-right:72px}}
+

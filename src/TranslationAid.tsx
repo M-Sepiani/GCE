@@ -7,6 +7,7 @@ import georgianGlossary from '../data/translations/glossary.ka.json';
 import { type AppLanguage, t } from './i18n';
 
 type Locale = AppLanguage;
+import type { ReactNode } from 'react';
 type Props = {
   questionId: string;
   questionKa: string;
@@ -33,6 +34,20 @@ export function applyTranslationOverrides(base: TranslationResource, overrides: 
 const enData = applyTranslationOverrides(english as TranslationResource, englishOverrides as TranslationOverrides);
 const faData = applyTranslationOverrides(persian as TranslationResource, persianOverrides as TranslationOverrides);
 const wordGlossary = georgianGlossary.entries as Record<string, { en: string; fa: string; sourceUrl: string }>;
+
+function renderUnderlinedTranslation(text: string): ReactNode {
+  const pattern = /<u>([\s\S]*?)<\/u>/gi;
+  const parts: ReactNode[] = [];
+  let offset = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text)) !== null) {
+    parts.push(text.slice(offset, match.index));
+    parts.push(<u key={`${match.index}-${match[1]}`}>{match[1]}</u>);
+    offset = match.index + match[0].length;
+  }
+  parts.push(text.slice(offset));
+  return parts;
+}
 
 function GlossaryText({ text, language, activeWord, onToggle, idPrefix }: {
   text: string;
@@ -84,7 +99,7 @@ export function TranslationAid({ questionId, questionKa, optionsKa, language, ex
     {open && record && <div id={`translation-${questionId}`} className="translation-interlinear" lang={language} dir={language === 'fa' ? 'rtl' : 'ltr'}>
       <div className="translation-aid-label">{t('Translation aid', language)}</div>
       {headerQuestionKa && <div className="gloss-line header-gloss-line"><span lang="ka" dir="ltr">{headerQuestionKa}</span><span>{language === 'fa' ? headerQuestionFa : headerQuestionEn}</span></div>}
-      <div className="gloss-line"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><span>{record.question}</span></div>
+      <div className="gloss-line"><span lang="ka" dir="ltr"><GlossaryText text={questionKa} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-question`} /></span><span>{renderUnderlinedTranslation(record.question)}</span></div>
       {Object.entries(optionsKa).map(([letter, text]) => <div className="gloss-line gloss-option" key={letter}><b lang="ka" dir="ltr">{letter}</b><span lang="ka" dir="ltr"><GlossaryText text={text} language={language} activeWord={activeWord} onToggle={setActiveWord} idPrefix={`${questionId}-${letter}`} /></span><span>{record.options[letter]}</span></div>)}
     </div>}
   </div>;
