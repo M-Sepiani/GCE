@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import { ArrowRight, BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, CalendarDays, GitBranch, Layers3, RotateCcw, UserRound, Users, Wrench } from 'lucide-react';
 import markdown from '../content/georgian-verbs-and-pronouns.md?raw';
 import './georgian-verb-course.css';
@@ -129,12 +129,15 @@ function PersonExplorer({ text, past = false, fa }: { text: string; past?: boole
   const [person, setPerson] = useState(0);
   if (!table) return <MarkdownBlocks text={text}/>;
   const choices = past ? table.rows.map(row => row[0]) : table.header.slice(1);
+  const personLabels = fa ? ['من', 'تو', 'او', 'ما', 'شما', 'آنها'] : ['I', 'You', 'Him / her', 'We', 'You (plural/polite)', 'Them'];
+  const standardLabels = fa ? ['من', 'تو', 'ما', 'شما', 'او', 'آنها'] : ['I', 'You', 'We', 'You (plural/polite)', 'He / she', 'They'];
   return <>
     {table.before && <MarkdownBlocks text={table.before}/>}
     <div className="verb-explorer">
       <div className="verb-explorer-label"><Users size={17}/> {fa ? 'شخص را انتخاب کنید' : 'Explore by person'}</div>
-      <div className="verb-person-buttons">{choices.map((choice, index) => <button type="button" key={choice} aria-pressed={person === index} onClick={() => setPerson(index)}>{choice}</button>)}</div>
+      <div className="verb-person-buttons">{choices.map((choice, index) => <button type="button" key={choice} aria-pressed={person === index} onClick={() => setPerson(index)}>{(past ? personLabels : standardLabels)[index]}</button>)}</div>
       <div className="verb-person-rows" aria-live="polite">
+        <div className="verb-person-current" lang="ka" dir="ltr">{past ? choices[person] : choices[person].split(' · ')[0]}</div>
         {(past ? table.header.slice(1) : table.rows.map(row => row[0])).map((label, index) =>
           <div className="verb-person-row" key={label}><span>{label}</span><code dir="ltr">{past ? table.rows[person][index + 1] : table.rows[index][person + 1]}</code></div>)}
       </div>
@@ -144,19 +147,21 @@ function PersonExplorer({ text, past = false, fa }: { text: string; past?: boole
   </>;
 }
 
-function EndingExplorer({ text }: { text: string }) {
+function EndingExplorer({ text, fa }: { text: string; fa: boolean }) {
   const table = tableFrom(text);
   const [selected, setSelected] = useState(0);
   if (!table) return <MarkdownBlocks text={text}/>;
+  const labels = ['Ongoing past', 'Another past pattern', 'Stem endings', 'Present forms', 'Prefixes', 'Future stem', 'Completed past', 'Should / may', 'May / if'];
+  const labelsFa = ['گذشته استمراری', 'الگوی دیگر گذشته', 'پایان بن', 'صورت‌های حال', 'پیشوندها', 'بن آینده', 'گذشته کامل', 'باید / شاید', 'شاید / اگر'];
   return <>
     {table.before && <MarkdownBlocks text={table.before}/>}
-    <div className="verb-ending-list">
-      {table.rows.map((row, i) => <div key={row[0]}>
-        <button type="button" aria-expanded={selected === i} onClick={() => setSelected(i)}>
-          <span lang="ka" dir="ltr">{inline(row[0])}</span><ChevronDown size={16}/>
-        </button>
-        {selected === i && <div className="verb-ending-detail">{inline(row[1])}</div>}
-      </div>)}
+    <div className="verb-ending-explorer">
+      <div className="verb-person-buttons">{table.rows.map((row, i) =>
+        <button type="button" key={row[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}>{(fa ? labelsFa : labels)[i]}</button>)}</div>
+      <div className="verb-ending-detail" aria-live="polite">
+        <div lang="ka" dir="ltr">{inline(table.rows[selected][0])}</div>
+        <p>{inline(table.rows[selected][1])}</p>
+      </div>
     </div>
     {table.after && <MarkdownBlocks text={table.after}/>}
   </>;
@@ -184,11 +189,12 @@ function VerbFormsLesson({ fa }: { fa: boolean }) {
     <MarkdownBlocks text={verbTopics.parts[0].body.split('\n').filter(line => !line.startsWith('- **')).join('\n')}/>
     <div className="verb-form-lab">
       <div className="verb-lab-head"><span><Clock3 size={17}/> {fa ? 'کاوش صورت فعل' : 'Verb form explorer'}</span><small>{index + 1} / {forms.length}</small></div>
+      <p className="verb-select-hint">{fa ? 'یک صورت را انتخاب کنید تا الگو و مثال آن را ببینید.' : 'Select a form to see its pattern and example.'}</p>
       <div className="verb-form-map" role="group" aria-label={fa ? 'صورت فعل' : 'Choose a form'}>
         {formGroups.map(group => <div className="verb-form-group" key={group.title}>
           <div className="verb-form-group-title"><group.icon size={16}/> {fa ? group.fa : group.title}</div>
           <div className="verb-form-tiles">{group.indexes.map(i => <button type="button" key={forms[i].title} aria-pressed={index === i} onClick={() => setIndex(i)}>
-            <strong>{forms[i].title.split(' · ')[0]}</strong><span lang="ka">{forms[i].title.split(' · ')[1]}</span>
+            <strong>{forms[i].title.split(' · ')[0]}</strong>
           </button>)}</div>
         </div>)}
       </div>
@@ -204,7 +210,7 @@ function VerbFormsLesson({ fa }: { fa: boolean }) {
     </div>
     {verbTopics.parts.slice(1).map((topic, i) => <ReferenceTopic key={topic.title} title={topic.title}>
       {i === 0 || i === 2 ? <PersonExplorer text={topic.body} past={i === 2} fa={fa}/>
-        : i === 1 ? <EndingExplorer text={topic.body}/>
+        : i === 1 ? <EndingExplorer text={topic.body} fa={fa}/>
         : <TopicCards text={topic.body}/>}
     </ReferenceTopic>)}
   </>;
@@ -215,28 +221,30 @@ function ClueExplorer({ text, kind, fa }: { text: string; kind: 'time' | 'relati
   const lines = text.split('\n').filter(line => line.startsWith('- '));
   const intro = text.split('\n').filter(line => !line.startsWith('- ')).join('\n').trim();
   const icons = kind === 'time' ? [CalendarDays, Clock3, ArrowRight, CalendarDays] : [UserRound, Users, ArrowRight, Wrench];
+  const line = lines[selected].slice(2);
+  const word = line.match(/\*\*(.*?)\*\*/)?.[1];
+  const [before, after] = line.split(' → ');
   return <>
     <MarkdownBlocks text={intro}/>
     {kind === 'time' && <div className="verb-timeline" role="group" aria-label={fa ? 'گذشته، حال، آینده' : 'Past, present, future'}>
       {(fa ? ['گذشته', 'حال', 'آینده'] : ['Past', 'Present', 'Future']).map((label, i) =>
         <button type="button" key={label} aria-pressed={selected === i} className={selected === i || selected === 3 ? 'active' : ''} onClick={() => setSelected(i)}>
-          <i/><span>{label}</span><small>{lines[i].match(/\*\*(.*?)\*\*/)?.[1]}</small>
+          <i/><span>{label}</span>
         </button>)}
-    </div>}
-    {kind === 'relative' && <div className="verb-relative-diagram" aria-hidden="true">
-      {['რომელიც', 'რომელმაც', 'რომელსაც', 'რომლითაც'].map((word, i) =>
-        <span key={word} className={selected === i ? 'active' : ''} lang="ka">{word}</span>)}
     </div>}
     <div className="verb-clue-grid">
       {lines.map((line, i) => {
         if (kind === 'time' && i < 3) return null;
         const Icon = icons[i];
-        const bold = [...line.matchAll(/\*\*(.*?)\*\*/g)];
-        const label = kind === 'time' ? bold[0]?.[1] : bold[0]?.[1];
+        const label = kind === 'time' ? (fa ? 'امروز' : 'Today') :
+          (fa ? ['انجام‌دهنده', 'انجام‌دهنده گذشته', 'گیرنده', 'ابزار'] : ['Doer', 'Completed action', 'Receiver', 'Tool'])[i];
         return <button type="button" key={line} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={20} aria-hidden="true"/><span>{label}</span></button>;
       })}
     </div>
-    <div className="verb-clue-result" aria-live="polite">{inline(lines[selected].slice(2))}</div>
+    <div className="verb-clue-result" aria-live="polite">
+      {word && <div className="verb-clue-word" lang="ka" dir="ltr">{word}</div>}
+      <div>{inline(kind === 'time' ? after : before)}</div>
+    </div>
   </>;
 }
 
@@ -245,6 +253,7 @@ function CaseExplorer({ text, fa }: { text: string; fa: boolean }) {
   const [selected, setSelected] = useState(0);
   if (!table) return <MarkdownBlocks text={text}/>;
   const icons = [UserRound, Check, ArrowRight, Users];
+  const labels = fa ? ['فاعلی حال', 'فاعلی گذشته', 'گیرنده', 'ملکی'] : ['Nominative', 'Ergative', 'Dative', 'Genitive'];
   const row = table.rows[selected];
   return <>
     <MarkdownBlocks text={table.before}/>
@@ -257,7 +266,7 @@ function CaseExplorer({ text, fa }: { text: string; fa: boolean }) {
       <div className={selected === 3 ? 'active' : ''}><Layers3 size={23}/><span>{fa ? 'مالک' : 'Owner'}</span></div>
     </div>
     <div className="verb-case-flow">
-      {table.rows.map((item, i) => { const Icon = icons[i]; return <button type="button" key={item[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={20}/><span>{item[0].split(' · ')[0]}</span></button>; })}
+      {table.rows.map((item, i) => { const Icon = icons[i]; return <button type="button" key={item[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={16}/><span>{labels[i]}</span></button>; })}
     </div>
     <div className="verb-clue-result" aria-live="polite">
       <strong>{row[0]}</strong>
@@ -279,7 +288,19 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
   const [step, setStep] = useState(0);
   const [questionIndex, setQuestionIndex] = useState(0);
   const [choices, setChoices] = useState<Record<string, string>>({});
+  const [drafts, setDrafts] = useState<Record<string, string>>({});
   const [showReferences, setShowReferences] = useState(false);
+  const lessonHeading = useRef<HTMLHeadingElement>(null);
+  const goToStep = (index: number, moveFocus = false) => {
+    setStep(index);
+    if (moveFocus) requestAnimationFrame(() => {
+      const heading = lessonHeading.current;
+      if (!heading) return;
+      heading.focus({ preventScroll: true });
+      if (heading.getBoundingClientRect().top < 0 || heading.getBoundingClientRect().bottom > window.innerHeight)
+        heading.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    });
+  };
   const fa = language === 'fa';
   const labels = fa ? headingsFa : headings;
   const question = questions[questionIndex];
@@ -292,26 +313,38 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
     <div className="verb-course-body">
       <div className="verb-course-intro"><BookOpen size={22} aria-hidden="true"/><p>{fa ? 'صورت فعل‌ها، زمان‌ها و ضمیرها را یاد بگیرید و با پرسش‌های آزمون تمرین کنید.' : 'Explore verb forms, time clues and pronouns, then practice with exam questions.'}</p></div>
       <div className="verb-progress" aria-label={fa ? 'بخش درس' : 'Course section'}>
-        {labels.map((label, index) => <button key={label} type="button" className={index === step ? 'selected' : ''} aria-current={index === step ? 'step' : undefined} onClick={() => setStep(index)}><span>{index + 1}</span>{label}</button>)}
+        {labels.map((label, index) => <button key={label} type="button" className={index === step ? 'selected' : ''} aria-current={index === step ? 'step' : undefined} onClick={() => goToStep(index)}><span>{index + 1}</span>{label}</button>)}
       </div>
       <div className="verb-lesson" key={step}>
-        <h3 className="verb-lesson-title">{step + 1}. {labels[step]}</h3>
+        <h3 className="verb-lesson-title" ref={lessonHeading} tabIndex={-1}>{step + 1}. {labels[step]}</h3>
         {step < 4 ? <VisualLesson step={step} fa={fa}/> : <>
-          <p>{fa ? 'پرسش‌ها و گزینه‌ها از متن آزمون هستند.' : 'Choose an option to see the answer and explanation from the course material.'}</p>
+          <p>{fa ? 'گزینه‌ای را انتخاب کنید و پاسخ را بررسی کنید.' : 'Choose an option, then check your answer to see the explanation.'}</p>
           <div className="verb-quiz">
             <div className="verb-quiz-meta"><span>{question?.id}</span><span>{answered}/{questions.length} · {fa ? 'پاسخ داده شده' : 'answered'}</span></div>
             {question && <>
               <div className="verb-quiz-prompt" lang="ka" dir="ltr"><MarkdownBlocks text={question.prompt}/></div>
-              <div className="verb-options" dir="ltr" lang="ka">{question.options.map(option => <button type="button" key={option.label} disabled={!!chosen}
-                className={chosen ? option.label === question.correct ? 'right' : chosen === option.label ? 'wrong' : '' : ''}
-                onClick={() => setChoices(previous => ({ ...previous, [question.id]: option.label }))}>
-                <b>{option.label})</b> {option.text}{chosen && option.label === question.correct && <Check size={16}/>}
-              </button>)}</div>
-              {chosen && <div role="status" className="verb-feedback"><MarkdownBlocks text={question.explanation}/></div>}
+              <fieldset className="verb-options" dir="ltr" lang="ka">
+                <legend className="verb-sr-only">{fa ? 'گزینه پاسخ' : 'Answer options'}</legend>
+                {question.options.map(option => <label key={option.label}
+                  className={chosen ? option.label === question.correct ? 'right' : chosen === option.label ? 'wrong' : '' : drafts[question.id] === option.label ? 'draft' : ''}>
+                  <input type="radio" name={question.id} checked={(chosen || drafts[question.id]) === option.label} disabled={!!chosen}
+                    onChange={() => setDrafts(previous => ({ ...previous, [question.id]: option.label }))}/>
+                  <b>{option.label})</b> <span>{option.text}</span>{chosen && option.label === question.correct && <Check size={16}/>}
+                </label>)}
+              </fieldset>
+              {!chosen && <button type="button" className="verb-check-answer" disabled={!drafts[question.id]}
+                onClick={() => setChoices(previous => ({ ...previous, [question.id]: drafts[question.id] }))}>
+                <Check size={16}/> {fa ? 'بررسی پاسخ' : 'Check answer'}
+              </button>}
+              {chosen && <div role="status" className="verb-feedback">
+                <strong>{chosen === question.correct ? (fa ? 'پاسخ درست' : 'Correct') : (fa ? 'پاسخ نادرست' : 'Incorrect')}</strong>
+                {chosen !== question.correct && <span> · {fa ? 'گزینه درست' : 'Correct answer'}: <b lang="ka">{question.correct})</b></span>}
+                <MarkdownBlocks text={question.explanation}/>
+              </div>}
               <div className="verb-quiz-actions">
                 <button type="button" disabled={questionIndex === 0} onClick={() => setQuestionIndex(i => i - 1)}>{fa ? 'قبلی' : 'Previous'}</button>
                 <button type="button" disabled={questionIndex === questions.length - 1} onClick={() => setQuestionIndex(i => i + 1)}>{fa ? 'بعدی' : 'Next'}</button>
-                <button type="button" onClick={() => { setChoices({}); setQuestionIndex(0); }}><RotateCcw size={15}/> {fa ? 'شروع دوباره' : 'Reset'}</button>
+                <button type="button" onClick={() => { setChoices({}); setDrafts({}); setQuestionIndex(0); }}><RotateCcw size={15}/> {fa ? 'شروع دوباره' : 'Reset'}</button>
               </div>
               {answered > 0 && <p className="verb-score">{fa ? 'پاسخ درست' : 'Correct'} {score}/{answered}</p>}
             </>}
@@ -319,8 +352,8 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
         </>}
       </div>
       <div className="verb-navigation">
-        <button type="button" disabled={step === 0} onClick={() => setStep(i => i - 1)}><ChevronLeft size={16}/> {fa ? 'بخش قبلی' : 'Previous section'}</button>
-        <button type="button" disabled={step === 4} onClick={() => setStep(i => i + 1)}>{fa ? 'بخش بعدی' : 'Next section'} <ChevronRight size={16}/></button>
+        <button type="button" disabled={step === 0} onClick={() => goToStep(step - 1, true)}><ChevronLeft size={16}/> {fa ? 'بخش قبلی' : 'Previous section'}</button>
+        <button type="button" disabled={step === 4} onClick={() => goToStep(step + 1, true)}>{fa ? 'بخش بعدی' : 'Next section'} <ChevronRight size={16}/></button>
       </div>
       <button type="button" className="verb-reference-toggle" aria-expanded={showReferences} onClick={() => setShowReferences(v => !v)}>{fa ? 'منابع دستور زبان' : 'Grammar references'}</button>
       {showReferences && <MarkdownBlocks text={references}/>}
