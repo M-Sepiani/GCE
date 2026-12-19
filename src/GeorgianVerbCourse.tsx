@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, CalendarDays, GitBranch, Layers3, RotateCcw, UserRound, Users, Wrench } from 'lucide-react';
 import markdown from '../content/georgian-verbs-and-pronouns.md?raw';
 import './georgian-verb-course.css';
 
@@ -72,6 +72,209 @@ const questions = [...lessons[4].matchAll(/^### (I\.\d+\.\d+)\s*\n([\s\S]*?)(?=^
   return { id: match[1], prompt, options, correct: answer?.[1], explanation: answer?.[2].trim() || '' };
 });
 
+// Keep the supplied Markdown as the source of every example and pattern.
+const splitTopics = (text: string) => {
+  const [intro, ...parts] = text.split(/^### /m);
+  return { intro: intro.trim(), parts: parts.map(part => {
+    const newline = part.indexOf('\n');
+    return { title: part.slice(0, newline).trim(), body: part.slice(newline + 1).trim() };
+  }) };
+};
+const verbTopics = splitTopics(lessons[0]);
+const formLines = verbTopics.parts[0].body.split('\n').filter(line => line.startsWith('- **'));
+const forms = formLines.map(line => {
+  const match = line.match(/^- \*\*(.*?)\*\* uses \*\*(.*?)\*\* (.*)$/);
+  if (!match) throw new Error('Unrecognized verb form in course material');
+  const [, title, pattern, rest] = match;
+  const start = rest.search(/[ა-ჰ]/);
+  const meaning = rest.slice(0, start).trim().replace(/^for /, '').replace(/\.$/, '');
+  const example = rest.slice(start);
+  const boundary = example.search(/[.!?] /);
+  return { title, pattern, meaning, georgian: example.slice(0, boundary + 1), translation: example.slice(boundary + 2) };
+});
+const formGroups = [
+  { title: 'Time and results', fa: 'زمان و نتیجه', indexes: [0, 1, 3, 6, 8, 9], icon: Clock3 },
+  { title: 'Mood and possibility', fa: 'وجه و امکان', indexes: [2, 4, 5, 7, 10], icon: GitBranch },
+];
+
+function PatternParts({ pattern }: { pattern: string }) {
+  return <div className="verb-patterns" lang="ka" dir="ltr">
+    {pattern.split(' / ').map((form, index) => {
+      const [prefix, suffix] = form.split('…');
+      return <div className="verb-pattern-group" key={form}>
+        {index > 0 && <span className="verb-pattern-or" aria-hidden="true">/</span>}
+        <code>{suffix === undefined ? form : <><span className="verb-prefix">{prefix}</span><span className="verb-stem">…</span><span className="verb-suffix">{suffix}</span></>}</code>
+      </div>;
+    })}
+  </div>;
+}
+
+function ReferenceTopic({ title, children }: { title: string; children: ReactNode }) {
+  return <details className="verb-topic"><summary><Layers3 size={17} aria-hidden="true"/><span>{title}</span><ChevronDown size={16}/></summary><div>{children}</div></details>;
+}
+
+function tableFrom(text: string) {
+  const lines = text.split('\n');
+  const start = lines.findIndex(line => line.trim().startsWith('|'));
+  if (start < 0) return null;
+  let end = start;
+  while (end < lines.length && lines[end].trim().startsWith('|')) end++;
+  const cells = (line: string) => line.trim().replace(/^\||\|$/g, '').split('|').map(cell => cell.trim());
+  return { before: lines.slice(0, start).join('\n').trim(), header: cells(lines[start]),
+    rows: lines.slice(start + 2, end).map(cells), after: lines.slice(end).join('\n').trim() };
+}
+
+function PersonExplorer({ text, past = false, fa }: { text: string; past?: boolean; fa: boolean }) {
+  const table = tableFrom(text);
+  const [person, setPerson] = useState(0);
+  if (!table) return <MarkdownBlocks text={text}/>;
+  const choices = past ? table.rows.map(row => row[0]) : table.header.slice(1);
+  return <>
+    {table.before && <MarkdownBlocks text={table.before}/>}
+    <div className="verb-explorer">
+      <div className="verb-explorer-label"><Users size={17}/> {fa ? 'شخص را انتخاب کنید' : 'Explore by person'}</div>
+      <div className="verb-person-buttons">{choices.map((choice, index) => <button type="button" key={choice} aria-pressed={person === index} onClick={() => setPerson(index)}>{choice}</button>)}</div>
+      <div className="verb-person-rows" aria-live="polite">
+        {(past ? table.header.slice(1) : table.rows.map(row => row[0])).map((label, index) =>
+          <div className="verb-person-row" key={label}><span>{label}</span><code dir="ltr">{past ? table.rows[person][index + 1] : table.rows[index][person + 1]}</code></div>)}
+      </div>
+    </div>
+    {table.after && <MarkdownBlocks text={table.after}/>}
+    <ReferenceTopic title={fa ? 'جدول کامل' : 'View the complete table'}><MarkdownBlocks text={text.split('\n').filter(line => line.trim().startsWith('|')).join('\n')}/></ReferenceTopic>
+  </>;
+}
+
+function EndingExplorer({ text }: { text: string }) {
+  const table = tableFrom(text);
+  const [selected, setSelected] = useState(0);
+  if (!table) return <MarkdownBlocks text={text}/>;
+  return <>
+    {table.before && <MarkdownBlocks text={table.before}/>}
+    <div className="verb-ending-list">
+      {table.rows.map((row, i) => <div key={row[0]}>
+        <button type="button" aria-expanded={selected === i} onClick={() => setSelected(i)}>
+          <span lang="ka" dir="ltr">{inline(row[0])}</span><ChevronDown size={16}/>
+        </button>
+        {selected === i && <div className="verb-ending-detail">{inline(row[1])}</div>}
+      </div>)}
+    </div>
+    {table.after && <MarkdownBlocks text={table.after}/>}
+  </>;
+}
+
+function TopicCards({ text }: { text: string }) {
+  const lines = text.split('\n').filter(line => line.startsWith('- '));
+  const intro = text.split('\n').filter(line => !line.startsWith('- ')).join('\n').trim();
+  const icons = [UserRound, Layers3, Users, GitBranch];
+  return <>
+    <MarkdownBlocks text={intro}/>
+    <div className="verb-topic-cards">{lines.map((line, i) => {
+      const Icon = icons[i % icons.length];
+      return <div key={line}><Icon size={20} aria-hidden="true"/><div>{inline(line.slice(2))}</div></div>;
+    })}</div>
+  </>;
+}
+
+function VerbFormsLesson({ fa }: { fa: boolean }) {
+  const [index, setIndex] = useState(0);
+  const form = forms[index];
+  return <>
+    <MarkdownBlocks text={verbTopics.intro}/>
+    <h3>{verbTopics.parts[0].title}</h3>
+    <MarkdownBlocks text={verbTopics.parts[0].body.split('\n').filter(line => !line.startsWith('- **')).join('\n')}/>
+    <div className="verb-form-lab">
+      <div className="verb-lab-head"><span><Clock3 size={17}/> {fa ? 'کاوش صورت فعل' : 'Verb form explorer'}</span><small>{index + 1} / {forms.length}</small></div>
+      <div className="verb-form-map" role="group" aria-label={fa ? 'صورت فعل' : 'Choose a form'}>
+        {formGroups.map(group => <div className="verb-form-group" key={group.title}>
+          <div className="verb-form-group-title"><group.icon size={16}/> {fa ? group.fa : group.title}</div>
+          <div className="verb-form-tiles">{group.indexes.map(i => <button type="button" key={forms[i].title} aria-pressed={index === i} onClick={() => setIndex(i)}>
+            <strong>{forms[i].title.split(' · ')[0]}</strong><span lang="ka">{forms[i].title.split(' · ')[1]}</span>
+          </button>)}</div>
+        </div>)}
+      </div>
+      <div className="verb-form-display" aria-live="polite">
+        <h4>{form.title}</h4>
+        <PatternParts pattern={form.pattern}/>
+        <div className="verb-pattern-legend"><span><i className="prefix"/> {fa ? 'پیشوند' : 'Prefix'}</span><span><i className="stem"/> {fa ? 'بن' : 'Stem'}</span><span><i className="suffix"/> {fa ? 'پسوند' : 'Suffix'}</span></div>
+        <p>{form.meaning}.</p>
+        <div className="verb-example"><small>{fa ? 'مثال در جمله' : 'In a sentence'}</small><div lang="ka" dir="ltr">{inline(form.georgian)}</div><p>{form.translation}</p></div>
+      </div>
+      <div className="verb-quiz-actions"><button type="button" disabled={index === 0} onClick={() => setIndex(i => i - 1)}><ChevronLeft size={16}/> {fa ? 'قبلی' : 'Previous form'}</button>
+        <button type="button" disabled={index === forms.length - 1} onClick={() => setIndex(i => i + 1)}>{fa ? 'بعدی' : 'Next form'} <ChevronRight size={16}/></button></div>
+    </div>
+    {verbTopics.parts.slice(1).map((topic, i) => <ReferenceTopic key={topic.title} title={topic.title}>
+      {i === 0 || i === 2 ? <PersonExplorer text={topic.body} past={i === 2} fa={fa}/>
+        : i === 1 ? <EndingExplorer text={topic.body}/>
+        : <TopicCards text={topic.body}/>}
+    </ReferenceTopic>)}
+  </>;
+}
+
+function ClueExplorer({ text, kind, fa }: { text: string; kind: 'time' | 'relative'; fa: boolean }) {
+  const [selected, setSelected] = useState(0);
+  const lines = text.split('\n').filter(line => line.startsWith('- '));
+  const intro = text.split('\n').filter(line => !line.startsWith('- ')).join('\n').trim();
+  const icons = kind === 'time' ? [CalendarDays, Clock3, ArrowRight, CalendarDays] : [UserRound, Users, ArrowRight, Wrench];
+  return <>
+    <MarkdownBlocks text={intro}/>
+    {kind === 'time' && <div className="verb-timeline" role="group" aria-label={fa ? 'گذشته، حال، آینده' : 'Past, present, future'}>
+      {(fa ? ['گذشته', 'حال', 'آینده'] : ['Past', 'Present', 'Future']).map((label, i) =>
+        <button type="button" key={label} aria-pressed={selected === i} className={selected === i || selected === 3 ? 'active' : ''} onClick={() => setSelected(i)}>
+          <i/><span>{label}</span><small>{lines[i].match(/\*\*(.*?)\*\*/)?.[1]}</small>
+        </button>)}
+    </div>}
+    {kind === 'relative' && <div className="verb-relative-diagram" aria-hidden="true">
+      {['რომელიც', 'რომელმაც', 'რომელსაც', 'რომლითაც'].map((word, i) =>
+        <span key={word} className={selected === i ? 'active' : ''} lang="ka">{word}</span>)}
+    </div>}
+    <div className="verb-clue-grid">
+      {lines.map((line, i) => {
+        if (kind === 'time' && i < 3) return null;
+        const Icon = icons[i];
+        const bold = [...line.matchAll(/\*\*(.*?)\*\*/g)];
+        const label = kind === 'time' ? bold[0]?.[1] : bold[0]?.[1];
+        return <button type="button" key={line} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={20} aria-hidden="true"/><span>{label}</span></button>;
+      })}
+    </div>
+    <div className="verb-clue-result" aria-live="polite">{inline(lines[selected].slice(2))}</div>
+  </>;
+}
+
+function CaseExplorer({ text, fa }: { text: string; fa: boolean }) {
+  const table = tableFrom(text);
+  const [selected, setSelected] = useState(0);
+  if (!table) return <MarkdownBlocks text={text}/>;
+  const icons = [UserRound, Check, ArrowRight, Users];
+  const row = table.rows[selected];
+  return <>
+    <MarkdownBlocks text={table.before}/>
+    <div className="verb-role-diagram" aria-hidden="true">
+      <div className={selected < 2 ? 'active' : ''}><UserRound size={23}/><span>{fa ? 'انجام‌دهنده' : 'Doer'}</span></div>
+      <ArrowRight size={19}/>
+      <div><Check size={23}/><span>{fa ? 'عمل' : 'Action'}</span></div>
+      <ArrowRight size={19}/>
+      <div className={selected === 2 ? 'active' : ''}><Users size={23}/><span>{fa ? 'گیرنده' : 'Receiver'}</span></div>
+      <div className={selected === 3 ? 'active' : ''}><Layers3 size={23}/><span>{fa ? 'مالک' : 'Owner'}</span></div>
+    </div>
+    <div className="verb-case-flow">
+      {table.rows.map((item, i) => { const Icon = icons[i]; return <button type="button" key={item[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={20}/><span>{item[0].split(' · ')[0]}</span></button>; })}
+    </div>
+    <div className="verb-clue-result" aria-live="polite">
+      <strong>{row[0]}</strong>
+      <div className="verb-case-values"><div><small>{fa ? 'ضمیر' : 'Pronoun'}</small><div lang="ka" dir="ltr">{inline(row[1])}</div></div>
+        <div><small>{fa ? 'پایان اسم' : 'Noun ending'}</small><div lang="ka" dir="ltr">{inline(row[2])}</div></div></div>
+    </div>
+    <MarkdownBlocks text={table.after}/>
+  </>;
+}
+
+function VisualLesson({ step, fa }: { step: number; fa: boolean }) {
+  if (step === 0) return <VerbFormsLesson fa={fa}/>;
+  if (step === 1) return <ClueExplorer text={lessons[1]} kind="time" fa={fa}/>;
+  if (step === 2) return <CaseExplorer text={lessons[2]} fa={fa}/>;
+  return <ClueExplorer text={lessons[3]} kind="relative" fa={fa}/>;
+}
+
 export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa' }) {
   const [step, setStep] = useState(0);
   const [questionIndex, setQuestionIndex] = useState(0);
@@ -93,7 +296,7 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
       </div>
       <div className="verb-lesson" key={step}>
         <h3 className="verb-lesson-title">{step + 1}. {labels[step]}</h3>
-        {step < 4 ? <MarkdownBlocks text={lessons[step]}/> : <>
+        {step < 4 ? <VisualLesson step={step} fa={fa}/> : <>
           <p>{fa ? 'پرسش‌ها و گزینه‌ها از متن آزمون هستند.' : 'Choose an option to see the answer and explanation from the course material.'}</p>
           <div className="verb-quiz">
             <div className="verb-quiz-meta"><span>{question?.id}</span><span>{answered}/{questions.length} · {fa ? 'پاسخ داده شده' : 'answered'}</span></div>

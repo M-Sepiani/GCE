@@ -52,3 +52,104 @@
   .verb-quiz { padding: 12px; }
 }
 
+.verb-form-lab, .verb-explorer, .verb-clue-result {
+  border: 1px solid var(--line); border-radius: 14px; padding: 18px;
+  background: color-mix(in srgb, var(--verb-accent) 4%, var(--surface)); margin: 16px 0;
+}
+.verb-lab-head, .verb-explorer-label {
+  display: flex; align-items: center; gap: 8px; color: var(--ink); font-weight: 700;
+}
+.verb-lab-head { justify-content: space-between; }
+.verb-lab-head span { display: flex; align-items: center; gap: 8px; }
+.verb-lab-head small { color: var(--muted); font-variant-numeric: tabular-nums; }
+.verb-form-map { display: grid; gap: 12px; margin: 16px 0; }
+.verb-form-group { display: grid; gap: 7px; }
+.verb-form-group-title { display: flex; align-items: center; gap: 7px; font-size: .8rem; font-weight: 700; color: var(--muted); }
+.verb-form-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 7px; }
+.verb-form-tiles button {
+  display: grid; align-content: center; gap: 3px; text-align: start; padding: 10px;
+  min-height: 53px; border: 1px solid var(--line); border-radius: 9px;
+  background: var(--surface); color: var(--ink); font: inherit;
+}
+.verb-form-tiles button span { font-size: .76rem; color: var(--muted); }
+.verb-form-tiles button[aria-pressed="true"] { border-color: var(--verb-accent); background: var(--verb-soft); color: #263d36; box-shadow: inset 0 -3px var(--verb-accent); }
+.verb-form-tiles button[aria-pressed="true"] span { color: #435b50; }
+.verb-form-display {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+}
+.verb-form-display h4 { font-size: 1.15rem; margin: 0 0 12px; color: var(--ink); }
+.verb-patterns, .verb-pattern-group, .verb-pattern-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.verb-pattern-group code { display: inline-flex; align-items: center; font: 600 1.2rem 'Noto Sans Georgian', monospace; }
+.verb-prefix, .verb-stem, .verb-suffix { padding: 5px 2px; border-bottom: 3px solid; }
+.verb-prefix { color: #387ab7; background: #e2effd; border-color: #387ab7; }
+.verb-stem { color: #526055; background: #e6ebe7; border-color: #78877c; }
+.verb-suffix { color: #8056a3; background: #f0e5fa; border-color: #8056a3; }
+.verb-pattern-or { color: var(--muted); font-weight: 700; }
+.verb-pattern-legend { gap: 14px; margin-top: 12px; color: var(--muted); font-size: .78rem; }
+.verb-pattern-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.verb-pattern-legend i { width: 10px; height: 10px; border-radius: 3px; }
+.verb-pattern-legend .prefix { background: #387ab7; }
+.verb-pattern-legend .stem { background: #78877c; }
+.verb-pattern-legend .suffix { background: #8056a3; }
+.verb-example { border-inline-start: 3px solid var(--verb-accent); padding-inline-start: 12px; margin-top: 14px; }
+.verb-example small { display: block; color: var(--muted); }
+.verb-example [lang="ka"] { font-size: 1.15rem; margin-top: 5px; }
+.verb-example [lang="ka"] strong { color: var(--ink); background: color-mix(in srgb, var(--verb-accent) 18%, var(--surface)); border-radius: 4px; padding: 2px 3px; }
+.verb-example p { color: var(--muted); }
+.verb-topic { border: 1px solid var(--line); border-radius: 10px; margin: 10px 0; }
+.verb-topic summary { display: flex; align-items: center; gap: 9px; padding: 12px; cursor: pointer; list-style: none; font-weight: 600; }
+.verb-topic summary::-webkit-details-marker { display: none; }
+.verb-topic summary span { flex: 1; }
+.verb-topic[open] summary > svg:last-child { transform: rotate(180deg); }
+.verb-topic > div { border-top: 1px solid var(--line); padding: 12px; }
+.verb-person-buttons, .verb-clue-grid, .verb-case-flow { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.verb-person-buttons button, .verb-clue-grid button, .verb-case-flow button {
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  padding: 9px 12px; border-radius: 9px; font: inherit;
+}
+.verb-clue-grid button, .verb-case-flow button { display: inline-flex; align-items: center; gap: 8px; text-align: start; }
+.verb-person-buttons button[aria-pressed="true"], .verb-clue-grid button[aria-pressed="true"], .verb-case-flow button[aria-pressed="true"] {
+  border-color: var(--verb-accent); background: var(--verb-soft); color: #263d36; font-weight: 700;
+}
+.verb-person-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.verb-person-row code { color: var(--ink); font-family: 'Noto Sans Georgian', monospace; }
+.verb-timeline { display: flex; justify-content: center; margin: 25px 0 18px; }
+.verb-timeline > button { position: relative; flex: 1; min-width: 0; text-align: center; display: grid; justify-items: center; gap: 7px; color: var(--muted); border: 0; background: transparent; padding: 3px; }
+.verb-timeline > button::before { content: ''; position: absolute; height: 3px; background: var(--line); top: 11px; width: 100%; }
+.verb-timeline > button:first-child::before { left: 50%; width: 50%; }
+.verb-timeline > button:last-child::before { right: 50%; width: 50%; }
+.verb-timeline i { position: relative; width: 19px; height: 19px; border-radius: 50%; background: var(--line); }
+.verb-timeline .active i { background: var(--verb-accent); box-shadow: 0 0 0 4px var(--verb-soft); }
+.verb-timeline .active { color: var(--ink); font-weight: 700; }
+.verb-timeline small { font-weight: 400; font-size: .75rem; overflow-wrap: anywhere; }
+.verb-relative-diagram, .verb-role-diagram, .verb-case-values { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+.verb-relative-diagram span, .verb-role-diagram > div, .verb-case-values > div {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 10px 14px;
+}
+.verb-relative-diagram .active, .verb-role-diagram .active { border-color: var(--verb-accent); background: var(--verb-soft); color: #263d36; font-weight: 700; }
+.verb-role-diagram > div { display: grid; justify-items: center; gap: 4px; min-width: 65px; }
+.verb-case-values > div { flex: 1; min-width: 100px; }
+.verb-case-values small { display: block; color: var(--muted); }
+.verb-case-values [lang="ka"] { font-size: 1.1rem; }
+.verb-ending-list { display: grid; gap: 7px; margin: 12px 0; }
+.verb-ending-list > div { border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.verb-ending-list button {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%;
+  padding: 10px 12px; background: var(--surface); color: var(--ink); border: 0; text-align: start;
+}
+.verb-ending-list button[aria-expanded="true"] { background: var(--verb-soft); color: #263d36; }
+.verb-ending-detail { padding: 12px; border-top: 1px solid var(--line); }
+.verb-topic-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 9px; margin: 12px 0; }
+.verb-topic-cards > div {
+  display: flex; align-items: flex-start; gap: 10px; padding: 12px;
+  background: color-mix(in srgb, var(--verb-accent) 4%, var(--surface)); border: 1px solid var(--line); border-radius: 9px;
+}
+.verb-topic-cards svg { flex: none; color: var(--verb-accent); margin-top: 2px; }
+@media (max-width: 720px) {
+  .verb-form-lab, .verb-explorer, .verb-clue-result { padding: 12px; }
+  .verb-form-display { padding: 12px; }
+  .verb-pattern-group code { font-size: 1rem; }
+  .verb-role-diagram { gap: 5px; }
+  .verb-role-diagram > div { min-width: 45px; padding: 8px; }
+}
+

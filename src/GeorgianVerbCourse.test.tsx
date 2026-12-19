@@ -1,15 +1,44 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, describe, expect, it } from 'vitest';
 import GeorgianVerbCourse from './GeorgianVerbCourse';
 
+afterEach(cleanup);
+
 describe('Georgian verb course', () => {
+  it('explores every form and preserves the displayed pattern text', () => {
+    const { container } = render(<GeorgianVerbCourse language="en"/>);
+    fireEvent.click(screen.getByText('Georgian verbs and pronouns'));
+    const tiles = Array.from(container.querySelectorAll<HTMLButtonElement>('.verb-form-tiles button'));
+    expect(tiles).toHaveLength(11);
+    for (const tile of tiles) {
+      fireEvent.click(tile);
+      expect(tile.getAttribute('aria-pressed')).toBe('true');
+      expect(container.querySelector('.verb-example [lang="ka"]')?.textContent).toMatch(/[ა-ჰ]/);
+      expect(container.querySelector('.verb-patterns')?.textContent).toContain('…');
+    }
+    expect(container.querySelector('.verb-patterns')?.textContent).toBe('გა-ე-…-ებ-ინ-ო-ს/გა-ე-…-ებ-ინ-ო-თ');
+    fireEvent.click(screen.getByText('Forms by person'));
+    fireEvent.click(screen.getByRole('button', { name: /შენ · you/ }));
+    expect(container.querySelector('.verb-person-rows')?.textContent).toContain('…-ებ');
+  });
+
+  it('explores time clues and relative pronouns', () => {
+    render(<GeorgianVerbCourse language="en"/>);
+    fireEvent.click(screen.getByText('Georgian verbs and pronouns'));
+    fireEvent.click(screen.getByRole('button', { name: /2 Time words/ }));
+    fireEvent.click(screen.getByRole('button', { name: /ხვალ/ }));
+    expect(screen.getByText(/tomorrow \/ the day after tomorrow/)).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /4 Relative pronouns/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'რომლითაც' }));
+    expect(screen.getByText(/it is the tool used/)).toBeTruthy();
+  });
   it('navigates the material and checks all six sourced questions', () => {
     render(<GeorgianVerbCourse language="en"/>);
     fireEvent.click(screen.getByText('Georgian verbs and pronouns'));
     expect(screen.getByText('What each form means in a sentence')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /3 Pronouns and cases/ }));
-    expect(screen.getByText(/Doer in a common present/)).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Doer in a common present/ })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /5 Practice questions/ }));
     expect(screen.getByText('I.1.1')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /ბ\) მან/ }));
