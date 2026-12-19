@@ -1,0 +1,54 @@
+.course-track { min-width: 0; }
+.course-track:has(.verb-course) { grid-column: 1 / -1; }
+.verb-course { min-width: 0; --verb-accent: #356e59; --verb-soft: #e8f2ed; --verb-border: #b7d2c4; }
+.verb-course[data-step="1"] { --verb-accent: #396da0; --verb-soft: #e5effa; --verb-border: #a9c5e1; }
+.verb-course[data-step="2"] { --verb-accent: #805ca0; --verb-soft: #f0e9f8; --verb-border: #cbb6df; }
+.verb-course[data-step="3"] { --verb-accent: #966a2e; --verb-soft: #f8efdf; --verb-border: #dfc59a; }
+.verb-course[data-step="4"] { --verb-accent: #a05548; --verb-soft: #f9eae5; --verb-border: #dfb9ad; }
+.verb-course-body { padding: 18px; border-top: 1px solid var(--line); }
+.verb-course-intro, .verb-course-intro p { margin: 0; }
+.verb-course-intro { display: flex; align-items: flex-start; gap: 12px; color: var(--green); margin-bottom: 18px; }
+.verb-course-intro svg { flex-shrink: 0; }
+.verb-course-intro p { color: var(--ink); line-height: 1.6; }
+.verb-progress { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.verb-progress button, .verb-navigation button, .verb-quiz-actions button, .verb-reference-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 9px; padding: 9px 12px; cursor: pointer; font: inherit;
+}
+.verb-progress button span { display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: var(--line); font-size: 12px; }
+.verb-progress button.selected { background: var(--verb-soft); border-color: var(--verb-border); color: #263d36; font-weight: 700; }
+.verb-progress button.selected span { background: var(--verb-accent); color: white; }
+.verb-lesson { line-height: 1.65; }
+.verb-lesson-title { border-inline-start: 4px solid var(--verb-accent); padding-inline-start: 12px; color: var(--ink); }
+.verb-lesson h3 { margin: 20px 0 8px; }
+.verb-lesson p { margin: 10px 0; color: var(--ink); font-size: .94rem; }
+.verb-notes { padding-inline-start: 22px; }
+.verb-notes li { padding: 5px 0; }
+.verb-lesson strong { color: var(--green); }
+.verb-table-scroll { max-width: 100%; overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 10px; }
+.verb-table-scroll table { width: 100%; border-collapse: collapse; text-align: start; font-size: .9rem; }
+.verb-table-scroll th { background: #dcece3; color: #234936; text-align: start; }
+.verb-table-scroll th, .verb-table-scroll td { padding: 10px 12px; border-bottom: 1px solid var(--line); min-width: 90px; vertical-align: top; }
+.verb-table-scroll tbody tr:nth-child(even) { background: color-mix(in srgb, var(--green) 5%, var(--surface)); }
+.verb-navigation, .verb-quiz-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+.verb-navigation { justify-content: space-between; border-top: 1px solid var(--line); padding-top: 16px; }
+.verb-course button:disabled { opacity: .48; cursor: default; }
+.verb-reference-toggle { margin-top: 14px; }
+.verb-quiz { border: 1px solid var(--line); border-radius: 12px; padding: 16px; background: var(--surface); }
+.verb-quiz-meta { display: flex; justify-content: space-between; gap: 8px; color: var(--green); font-size: .85rem; font-weight: 700; }
+.verb-quiz-prompt { font-family: 'Noto Sans Georgian', sans-serif; font-size: 1.05rem; }
+.verb-options { display: grid; gap: 8px; }
+.verb-options button { display: flex; gap: 9px; align-items: center; text-align: start; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.verb-options button:not(:disabled):hover { border-color: var(--verb-accent); }
+.verb-options button.right { background: #dcefe1; border-color: #4a8961; color: #204e30; opacity: 1; }
+.verb-options button.wrong { background: #f9e3df; border-color: #bd6b60; color: #762f25; opacity: 1; }
+.verb-feedback { border-inline-start: 3px solid var(--verb-accent); padding-inline-start: 12px; margin-top: 12px; }
+.verb-score { font-weight: 700; }
+@media (max-width: 720px) {
+  .track-grid { grid-template-columns: minmax(0, 1fr); }
+  .verb-course-body { padding: 12px; }
+  .verb-progress button { padding: 7px 9px; font-size: .85rem; }
+  .verb-quiz { padding: 12px; }
+}
+
