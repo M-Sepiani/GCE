@@ -6,6 +6,22 @@ import GeorgianVerbCourse from './GeorgianVerbCourse';
 afterEach(cleanup);
 
 describe('Georgian verb course', () => {
+  it('renders Persian explanations while keeping Georgian forms intact', () => {
+    const { container } = render(<GeorgianVerbCourse language="fa"/>);
+    fireEvent.click(screen.getByText('فعل‌ها و ضمیرهای گرجی'));
+    expect(screen.getByText('معنی هر صورت در جمله')).toBeTruthy();
+    const tiles = Array.from(container.querySelectorAll<HTMLButtonElement>('.verb-form-tiles button'));
+    for (const tile of tiles) {
+      fireEvent.click(tile);
+      expect(container.querySelector('.verb-patterns')?.textContent).toContain('…');
+      expect(container.querySelector('.verb-example [lang="ka"]')?.textContent).toMatch(/[ა-ჰ]/);
+    }
+    expect(container.querySelector('.verb-patterns')?.textContent).toBe('გა-ე-…-ებ-ინ-ო-ს/გა-ე-…-ებ-ინ-ო-თ');
+    for (const button of Array.from(container.querySelectorAll<HTMLButtonElement>('.verb-progress button'))) fireEvent.click(button);
+    const text = (container.textContent || '').replaceAll('Georgian_Language.pdf', '').replaceAll('PDF', '');
+    expect(text.match(/[A-Za-z]{2,}/g) || []).toEqual([]);
+  });
+
   it('explores every form and preserves the displayed pattern text', () => {
     const { container } = render(<GeorgianVerbCourse language="en"/>);
     fireEvent.click(screen.getByText('Georgian verbs and pronouns'));

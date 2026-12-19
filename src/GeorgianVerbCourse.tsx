@@ -1,6 +1,7 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { createContext, useContext, useRef, useState, type ReactNode } from 'react';
 import { ArrowRight, BookOpen, Check, ChevronDown, ChevronLeft, ChevronRight, Clock3, CalendarDays, GitBranch, Layers3, RotateCcw, UserRound, Users, Wrench } from 'lucide-react';
 import markdown from '../content/georgian-verbs-and-pronouns.md?raw';
+import { translateCourseText } from './georgian-verb-course-fa';
 import './georgian-verb-course.css';
 
 const headings = ['Verb forms', 'Time words', 'Pronouns and cases', 'Relative pronouns', 'Practice questions'];
@@ -8,8 +9,10 @@ const headingsFa = ['صورت‌های فعل', 'واژه‌های زمانی', 
 const sections = markdown.split(/^## /m).slice(1);
 const lessons = sections.slice(0, 5).map(section => section.slice(section.indexOf('\n') + 1).trim());
 const references = sections[5]?.slice(sections[5].indexOf('\n') + 1).trim() || '';
+const PersianCourse = createContext(false);
 
-function inline(text: string): ReactNode[] {
+function inline(text: string, fa = false): ReactNode[] {
+  text = translateCourseText(text, fa);
   const pattern = /(\*\*[^*]+\*\*|\*[^*]+\*|<u>[^<]+<\/u>|\[[^\]]+\]\(https?:\/\/[^\s]+?\))/g;
   const result: ReactNode[] = [];
   let end = 0;
@@ -31,6 +34,7 @@ function inline(text: string): ReactNode[] {
 }
 
 function MarkdownBlocks({ text }: { text: string }) {
+  const fa = useContext(PersianCourse);
   const lines = text.split('\n');
   const blocks: ReactNode[] = [];
   const cells = (line: string) => line.trim().replace(/^\||\|$/g, '').split('|').map(cell => cell.trim());
@@ -39,7 +43,7 @@ function MarkdownBlocks({ text }: { text: string }) {
     const key = i;
     if (!line) { i++; continue; }
     if (line.startsWith('### ')) {
-      blocks.push(<h3 key={key}>{inline(line.slice(4))}</h3>);
+      blocks.push(<h3 key={key}>{inline(line.slice(4), fa)}</h3>);
       i++;
     } else if (line.startsWith('|') && lines[i + 1]?.trim().startsWith('|---')) {
       const header = cells(line);
@@ -47,18 +51,18 @@ function MarkdownBlocks({ text }: { text: string }) {
       const rows: string[][] = [];
       while (i < lines.length && lines[i].trim().startsWith('|')) rows.push(cells(lines[i++]));
       blocks.push(<div className="verb-table-scroll" key={key} tabIndex={0}><table>
-        <thead><tr>{header.map((cell, j) => <th key={j} scope="col">{inline(cell)}</th>)}</tr></thead>
-        <tbody>{rows.map((row, j) => <tr key={j}>{row.map((cell, k) => <td key={k}>{inline(cell)}</td>)}</tr>)}</tbody>
+        <thead><tr>{header.map((cell, j) => <th key={j} scope="col">{inline(cell, fa)}</th>)}</tr></thead>
+        <tbody>{rows.map((row, j) => <tr key={j}>{row.map((cell, k) => <td key={k}>{inline(cell, fa)}</td>)}</tr>)}</tbody>
       </table></div>);
     } else if (line.startsWith('- ')) {
       const items: string[] = [];
       while (i < lines.length && lines[i].trim().startsWith('- ')) items.push(lines[i++].trim().slice(2));
-      blocks.push(<ul key={key} className="verb-notes">{items.map((item, j) => <li key={j}>{inline(item)}</li>)}</ul>);
+      blocks.push(<ul key={key} className="verb-notes">{items.map((item, j) => <li key={j}>{inline(item, fa)}</li>)}</ul>);
     } else {
       const paragraph: string[] = [];
       while (i < lines.length && lines[i].trim() && !/^(### |\||- )/.test(lines[i].trim())) paragraph.push(lines[i++].trim());
       if (!paragraph.length) { paragraph.push(lines[i++].trim()); }
-      blocks.push(<p key={key}>{inline(paragraph.join(' '))}</p>);
+      blocks.push(<p key={key}>{inline(paragraph.join(' '), fa)}</p>);
     }
   }
   return <>{blocks}</>;
@@ -81,6 +85,7 @@ const splitTopics = (text: string) => {
   }) };
 };
 const verbTopics = splitTopics(lessons[0]);
+const quizIntro = splitTopics(lessons[4]).intro;
 const formLines = verbTopics.parts[0].body.split('\n').filter(line => line.startsWith('- **'));
 const forms = formLines.map(line => {
   const match = line.match(/^- \*\*(.*?)\*\* uses \*\*(.*?)\*\* (.*)$/);
@@ -110,7 +115,8 @@ function PatternParts({ pattern }: { pattern: string }) {
 }
 
 function ReferenceTopic({ title, children }: { title: string; children: ReactNode }) {
-  return <details className="verb-topic"><summary><Layers3 size={17} aria-hidden="true"/><span>{title}</span><ChevronDown size={16}/></summary><div>{children}</div></details>;
+  const fa = useContext(PersianCourse);
+  return <details className="verb-topic"><summary><Layers3 size={17} aria-hidden="true"/><span>{translateCourseText(title, fa)}</span><ChevronDown size={16}/></summary><div>{children}</div></details>;
 }
 
 function tableFrom(text: string) {
@@ -139,7 +145,7 @@ function PersonExplorer({ text, past = false, fa }: { text: string; past?: boole
       <div className="verb-person-rows" aria-live="polite">
         <div className="verb-person-current" lang="ka" dir="ltr">{past ? choices[person] : choices[person].split(' · ')[0]}</div>
         {(past ? table.header.slice(1) : table.rows.map(row => row[0])).map((label, index) =>
-          <div className="verb-person-row" key={label}><span>{label}</span><code dir="ltr">{past ? table.rows[person][index + 1] : table.rows[index][person + 1]}</code></div>)}
+          <div className="verb-person-row" key={label}><span>{translateCourseText(label, fa)}</span><code dir="ltr">{past ? table.rows[person][index + 1] : table.rows[index][person + 1]}</code></div>)}
       </div>
     </div>
     {table.after && <MarkdownBlocks text={table.after}/>}
@@ -159,8 +165,8 @@ function EndingExplorer({ text, fa }: { text: string; fa: boolean }) {
       <div className="verb-person-buttons">{table.rows.map((row, i) =>
         <button type="button" key={row[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}>{(fa ? labelsFa : labels)[i]}</button>)}</div>
       <div className="verb-ending-detail" aria-live="polite">
-        <div lang="ka" dir="ltr">{inline(table.rows[selected][0])}</div>
-        <p>{inline(table.rows[selected][1])}</p>
+        <div dir="auto">{inline(table.rows[selected][0], fa)}</div>
+        <p>{inline(table.rows[selected][1], fa)}</p>
       </div>
     </div>
     {table.after && <MarkdownBlocks text={table.after}/>}
@@ -168,6 +174,7 @@ function EndingExplorer({ text, fa }: { text: string; fa: boolean }) {
 }
 
 function TopicCards({ text }: { text: string }) {
+  const fa = useContext(PersianCourse);
   const lines = text.split('\n').filter(line => line.startsWith('- '));
   const intro = text.split('\n').filter(line => !line.startsWith('- ')).join('\n').trim();
   const icons = [UserRound, Layers3, Users, GitBranch];
@@ -175,7 +182,7 @@ function TopicCards({ text }: { text: string }) {
     <MarkdownBlocks text={intro}/>
     <div className="verb-topic-cards">{lines.map((line, i) => {
       const Icon = icons[i % icons.length];
-      return <div key={line}><Icon size={20} aria-hidden="true"/><div>{inline(line.slice(2))}</div></div>;
+      return <div key={line}><Icon size={20} aria-hidden="true"/><div>{inline(line.slice(2), fa)}</div></div>;
     })}</div>
   </>;
 }
@@ -185,7 +192,7 @@ function VerbFormsLesson({ fa }: { fa: boolean }) {
   const form = forms[index];
   return <>
     <MarkdownBlocks text={verbTopics.intro}/>
-    <h3>{verbTopics.parts[0].title}</h3>
+    <h3>{translateCourseText(verbTopics.parts[0].title, fa)}</h3>
     <MarkdownBlocks text={verbTopics.parts[0].body.split('\n').filter(line => !line.startsWith('- **')).join('\n')}/>
     <div className="verb-form-lab">
       <div className="verb-lab-head"><span><Clock3 size={17}/> {fa ? 'کاوش صورت فعل' : 'Verb form explorer'}</span><small>{index + 1} / {forms.length}</small></div>
@@ -194,16 +201,16 @@ function VerbFormsLesson({ fa }: { fa: boolean }) {
         {formGroups.map(group => <div className="verb-form-group" key={group.title}>
           <div className="verb-form-group-title"><group.icon size={16}/> {fa ? group.fa : group.title}</div>
           <div className="verb-form-tiles">{group.indexes.map(i => <button type="button" key={forms[i].title} aria-pressed={index === i} onClick={() => setIndex(i)}>
-            <strong>{forms[i].title.split(' · ')[0]}</strong>
+            <strong>{translateCourseText(forms[i].title.split(' · ')[0], fa)}</strong>
           </button>)}</div>
         </div>)}
       </div>
       <div className="verb-form-display" aria-live="polite">
-        <h4>{form.title}</h4>
+        <h4>{translateCourseText(form.title, fa)}</h4>
         <PatternParts pattern={form.pattern}/>
         <div className="verb-pattern-legend"><span><i className="prefix"/> {fa ? 'پیشوند' : 'Prefix'}</span><span><i className="stem"/> {fa ? 'بن' : 'Stem'}</span><span><i className="suffix"/> {fa ? 'پسوند' : 'Suffix'}</span></div>
-        <p>{form.meaning}.</p>
-        <div className="verb-example"><small>{fa ? 'مثال در جمله' : 'In a sentence'}</small><div lang="ka" dir="ltr">{inline(form.georgian)}</div><p>{form.translation}</p></div>
+        <p>{translateCourseText(form.meaning, fa)}.</p>
+        <div className="verb-example"><small>{fa ? 'مثال در جمله' : 'In a sentence'}</small><div lang="ka" dir="ltr">{inline(form.georgian)}</div><p>{translateCourseText(form.translation, fa)}</p></div>
       </div>
       <div className="verb-quiz-actions"><button type="button" disabled={index === 0} onClick={() => setIndex(i => i - 1)}><ChevronLeft size={16}/> {fa ? 'قبلی' : 'Previous form'}</button>
         <button type="button" disabled={index === forms.length - 1} onClick={() => setIndex(i => i + 1)}>{fa ? 'بعدی' : 'Next form'} <ChevronRight size={16}/></button></div>
@@ -243,7 +250,7 @@ function ClueExplorer({ text, kind, fa }: { text: string; kind: 'time' | 'relati
     </div>
     <div className="verb-clue-result" aria-live="polite">
       {word && <div className="verb-clue-word" lang="ka" dir="ltr">{word}</div>}
-      <div>{inline(kind === 'time' ? after : before)}</div>
+      <div>{inline(kind === 'time' ? after : before, fa)}</div>
     </div>
   </>;
 }
@@ -269,7 +276,7 @@ function CaseExplorer({ text, fa }: { text: string; fa: boolean }) {
       {table.rows.map((item, i) => { const Icon = icons[i]; return <button type="button" key={item[0]} aria-pressed={selected === i} onClick={() => setSelected(i)}><Icon size={16}/><span>{labels[i]}</span></button>; })}
     </div>
     <div className="verb-clue-result" aria-live="polite">
-      <strong>{row[0]}</strong>
+      <strong>{translateCourseText(row[0], fa)}</strong>
       <div className="verb-case-values"><div><small>{fa ? 'ضمیر' : 'Pronoun'}</small><div lang="ka" dir="ltr">{inline(row[1])}</div></div>
         <div><small>{fa ? 'پایان اسم' : 'Noun ending'}</small><div lang="ka" dir="ltr">{inline(row[2])}</div></div></div>
     </div>
@@ -307,7 +314,7 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
   const chosen = question && choices[question.id];
   const answered = questions.filter(q => choices[q.id]).length;
   const score = questions.filter(q => choices[q.id] === q.correct).length;
-  return <details className="lesson-accordion verb-course" data-step={step}>
+  return <PersianCourse.Provider value={fa}><details className="lesson-accordion verb-course" data-step={step} lang={fa ? 'fa' : 'en'}>
     <summary><span><strong>{fa ? 'فعل‌ها و ضمیرهای گرجی' : 'Georgian verbs and pronouns'}</strong>
       <small>{fa ? 'درس تعاملی دستور زبان' : 'Interactive grammar course'}</small></span><ChevronDown size={18}/></summary>
     <div className="verb-course-body">
@@ -318,6 +325,7 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
       <div className="verb-lesson" key={step}>
         <h3 className="verb-lesson-title" ref={lessonHeading} tabIndex={-1}>{step + 1}. {labels[step]}</h3>
         {step < 4 ? <VisualLesson step={step} fa={fa}/> : <>
+          <MarkdownBlocks text={quizIntro}/>
           <p>{fa ? 'گزینه‌ای را انتخاب کنید و پاسخ را بررسی کنید.' : 'Choose an option, then check your answer to see the explanation.'}</p>
           <div className="verb-quiz">
             <div className="verb-quiz-meta"><span>{question?.id}</span><span>{answered}/{questions.length} · {fa ? 'پاسخ داده شده' : 'answered'}</span></div>
@@ -358,5 +366,5 @@ export default function GeorgianVerbCourse({ language }: { language: 'en' | 'fa'
       <button type="button" className="verb-reference-toggle" aria-expanded={showReferences} onClick={() => setShowReferences(v => !v)}>{fa ? 'منابع دستور زبان' : 'Grammar references'}</button>
       {showReferences && <MarkdownBlocks text={references}/>}
     </div>
-  </details>;
+  </details></PersianCourse.Provider>;
 }
